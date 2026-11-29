@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T20:28:42Z",
+ "updated": "2026-11-29T07:51:04Z",
  "count": 328,
  "tags": {
   "入管・摘発": 219,
@@ -98,6 +98,8 @@
    "enriched": "ok",
    "enriched_v": 3,
    "body": "KOTA KINABALU: Immigration personnel in the state continue to arrest and raid suspected undocumented migrant dens across the state, with their latest operation seeing a total of 122 people nabbed throughout this week.\n\nThe undocumented migrants were arrested in a series of 15 raids from Nov 20 to Nov 26, the Sabah Immigration Department said in a statement.\n\nIt said that those arrested, including 35 children, were among 333 individuals inspected in various strategic locations.\n\nIt said that from this number, Filipinos made up the largest share of arrests with 91 people, followed by 29 Indonesians and two Pakistanis.\n\nMeanwhile, the department said they also deported a total of 480 undocumented migrants, including 46 children, to their home countries of the Philippines (419 people), Indonesia (50), Pakistan (10) and one to Taiwan on Thursday.\n\nIt said this makes the total number of people deported thus far 10,498 from a total of 221 series of deportation exercises since early this year.\n\nIt said the Filipinos aged between five months old and 62 were sent out from the Sandakan Jetty to Zamboanga City, Philippines, of whom 44 were children.\n\nAs for the Indonesians, they were deported via the Tawau Jetty to Nunukan, and comprised 48 adults and two children.\n\nThe 10 Pakistani men and a Taiwanese woman were repatriated from the Sandakan Immigration Depot via air routes, the department said.\n\nIn this respect, the Sabah Immigration Department hopes for better cooperation with the Filipino and Indonesian embassies or consulates so that all deportation processes can be conducted more quickly and efficiently.\n\n“We are determined to ensure that all deportation procedures are conducted properly, safely and in accordance with enforced laws,” it added.\n\nIt said the department will continue conducting operations and raids to rid the country of undocumented migrants while warning all employers and the public against harbouring, hiring or protecting the undocumented.\n\nAny information of undocumented migrants can be shared through the Public Complaints Management System (SISPAA) at https://spab.gov.my or the online enquiry system (SPO) at https://eapp.imi.gov.my.",
+   "body_ja": "コタキナバル：同州の入国管理職員は引き続き、州内の不法移民の巣窟と思われる人々の逮捕と強制捜査を行っており、最新の作戦では今週を通じて合計122人が逮捕された。\n\nサバ州入国管理局は声明で、不法移民らは11月20日から11月26日までの15回にわたる一連の強制捜査で逮捕されたと発表した。\n\n同報告書によると、さまざまな戦略的拠点で検査を受けた333人のうち、35人の子供を含む逮捕者が含まれていたという。\n\nこの数字から、逮捕者のうちフィリピン人が91人で最も多くを占め、次いでインドネシア人29人、パキスタン人2人となったと発表した。\n\n一方、同省は木曜、子ども46人を含む不法移民計480人を母国のフィリピン（419人）、インドネシア（50人）、パキスタン（10人）、そして1人を台湾に強制送還したと発表した。\n\nこれにより、今年初めから合計221回の一連の強制送還演習により、これまでに強制送還された人の総数は1万498人となったという。\n\n同紙によると、生後５カ月から６２歳までのフィリピン人がサンダカン桟橋からフィリピンのサンボアンガ市に送られ、うち４４人が子どもだった。\n\nインドネシア人に関しては、大人 48 名と子供 2 名で構成され、タワウ桟橋を経由してヌヌカンに強制送還されました。\n\n同省によると、パキスタン人男性１０人と台湾人女性１人はサンダカン入国管理所から空路で送還された。\n\nこの点において、サバ州入国管理局は、すべての強制送還手続きがより迅速かつ効率的に行われるよう、フィリピンおよびインドネシアの大使館または領事館とのより良い協力を望んでいます。\n\n「私たちは、すべての強制送還手続きが適切かつ安全に、施行法に従って確実に実施されることを決意している」と付け加えた。\n\n同省は、不法移民を国内から排除するための作戦と強制捜査を継続するとともに、すべての雇用主と国民に対し、不法滞在者の収容、雇用、保護に対して警告すると述べた。\n\n不法移民に関するあらゆる情報は、公的苦情管理システム (SISPAA) (https://spab.gov.my) またはオンライン照会システム (SPO) (https://eapp.imi.gov.my) を通じて共有できます。",
+   "summary_ja2": "コタキナバル：同州の入国管理職員は引き続き、州内の不法移民の巣窟と思われる人々の逮捕と強制捜査を行っており、最新の作戦では今週を通じて合計122人が逮捕された。この数字から、逮捕者のうちフィリピン人が91人で最も多くを占め、次いでインドネシア人29人、パキスタン人2人となったと発表した。",
    "summary_ja": "コタキナバル：同州の入国管理職員は引き続き、州内の不法移民の巣窟と思われる人々の逮捕と強制捜査を行っており、最新の作戦では今週を通じて合計122人が逮捕された。",
    "impact": 0,
    "issues": [
@@ -135,9 +137,7 @@
      "kind": "送還",
      "raw": "46 children"
     }
-   ],
-   "body_ja": "コタキナバル：同州の入国管理職員は引き続き、州内の不法移民の巣窟と思われる人々の逮捕と強制捜査を行っており、最新の作戦では今週を通じて合計122人が逮捕された。\n\nサバ州入国管理局は声明で、不法移民らは11月20日から11月26日までの15回にわたる一連の強制捜査で逮捕されたと発表した。\n\n同報告書によると、さまざまな戦略的拠点で検査を受けた333人のうち、35人の子供を含む逮捕者が含まれていたという。\n\nこの数字から、逮捕者のうちフィリピン人が91人で最も多くを占め、次いでインドネシア人29人、パキスタン人2人となったと発表した。\n\n一方、同省は木曜、子ども46人を含む不法移民計480人を母国のフィリピン（419人）、インドネシア（50人）、パキスタン（10人）、そして1人を台湾に強制送還したと発表した。\n\nこれにより、今年初めから合計221回の一連の強制送還演習により、これまでに強制送還された人の総数は1万498人となったという。\n\n同紙によると、生後５カ月から６２歳までのフィリピン人がサンダカン桟橋からフィリピンのサンボアンガ市に送られ、うち４４人が子どもだった。\n\nインドネシア人に関しては、大人 48 名と子供 2 名で構成され、タワウ桟橋を経由してヌヌカンに強制送還されました。\n\n同省によると、パキスタン人男性１０人と台湾人女性１人はサンダカン入国管理所から空路で送還された。\n\nこの点において、サバ州入国管理局は、すべての強制送還手続きがより迅速かつ効率的に行われるよう、フィリピンおよびインドネシアの大使館または領事館とのより良い協力を望んでいます。\n\n「私たちは、すべての強制送還手続きが適切かつ安全に、施行法に従って確実に実施されることを決意している」と付け加えた。\n\n同省は、不法移民を国内から排除するための作戦と強制捜査を継続するとともに、すべての雇用主と国民に対し、不法滞在者の収容、雇用、保護に対して警告すると述べた。\n\n不法移民に関するあらゆる情報は、公的苦情管理システム (SISPAA) (https://spab.gov.my) またはオンライン照会システム (SPO) (https://eapp.imi.gov.my) を通じて共有できます。",
-   "summary_ja2": "コタキナバル：同州の入国管理職員は引き続き、州内の不法移民の巣窟と思われる人々の逮捕と強制捜査を行っており、最新の作戦では今週を通じて合計122人が逮捕された。この数字から、逮捕者のうちフィリピン人が91人で最も多くを占め、次いでインドネシア人29人、パキスタン人2人となったと発表した。"
+   ]
   },
   {
    "title": "Refugee card holders barred from Sabah, Sarawak and Labuan — Home Ministry",
@@ -164,6 +164,37 @@
    "body_ja": "質問、フィードバック、またはアカウントに関するサポートが必要ですか?\n\nクアラルンプール（11月20日）：政府が1月1日に発行を開始した難民登録証明書（DPP）カードの保持者は、サバ州、サラワク州、ラブアン連邦直轄領への入国が禁止されている。\n\n議会の公式ウェブサイトに掲載された書面による回答で内務省（KDN）は、1963年の移民規則第14規則に基づいて特別パスが発行されたカード所有者は、登録されている州にのみ滞在することが許可されていると述べた。\n\n同省は、他州への移動には各州の入国管理局長の書面による承認が必要だと述べた。\n\n同省によると、DPPプログラムは国連難民高等弁務官事務所（UNHCR）の難民登録機能を段階的に引き継ぐために導入された。\n\n「このプログラムにより、政府は身元確認、セキュリティプロフィール、位置情報を網羅する公式の生体認証データベースを開発できるようになり、それによってこのグループの存在の管理と監視が強化される」と回答書は述べている。\n\n同省は、ロヒンギャの最新の数、犯罪への関与、UNHCRカード偽造の苦情、再定住場所、ロヒンギャを管理・管理する政府の措置についてのスハイザン・カイアト（PH-プーライ）の質問に答えた。\n\nKDNは、DPPプログラムが新たな到着者の引き寄せ要因となるのを防ぐため、2023年1月1日より前に国内に滞在していた難民のみがプログラムの対象となる資格があると述べた。\n\n同日付以降に不法入国した難民や亡命希望者は考慮されず、入国管理法に直面すると述べた。\n\n「KDNは、DPPカードは旅行証明書ではないと述べている。政府は、DPPカードの保有には国内法と規定された条件の遵守が条件であると強調している。\n\n「法律またはこれらの条件に違反した個人は、現行の規定および法的手続きに基づき、通行証の取り消しや国外退去を含む強制措置を受けることになります。 DPPプログラムは永住権を付与するものではなく、マレーシア市民権への道ではない」と回答書は述べた。\n\nKDNによると、昨年9月30日の時点で、UNHCRの記録にマレーシアで22万7,414人の難民と亡命希望者が登録されており、このうち90.2％にあたる20万5,273人がミャンマー出身で、その中には13万2,400人のロヒンギャ民族が含まれている。\n\n同省によると、マレーシア半島におけるUNHCRカード所有者の割合が最も高いのはセランゴール州で33％（7万4,028人）、次いでクアラルンプールの21％（4万7,333人）、ペナン州の11％（2万5,357人）となった。\n\nKDNによると、昨年10月31日の時点で、拘束されたミャンマー人計1万1208人のうち、ロヒンギャ民族6294人が半島各地の入国者収容所でも記録されている。\n\nKDNによると、王立マレーシア警察（PDRM）の統計では、2022年から8月までにミャンマー難民が関与した主要犯罪事件は199件記録されており、2022年は52件、2023年は43件、2024年は37件、2025年は29件、そして今年8月時点で38件となっている。\n\nさらに、PDRMはクアラルンプールでのUNHCRカード偽造事件を1件のみ記録しており、6人のミャンマー人が関与しており、全員が法廷で起訴されている。\n\nコンテンツは Publisher からのスナップショットです。正確な情報については、元のコンテンツを参照してください。変更がございましたらお問い合わせください。",
    "summary_ja2": "質問、フィードバック、またはアカウントに関するサポートが必要ですか?  クアラルンプール（11月20日）：政府が1月1日に発行を開始した難民登録証明書（DPP）カードの保持者は、サバ州、サラワク州、ラブアン連邦直轄領への入国が禁止されている。同省は、ロヒンギャの最新の数、犯罪への関与、UNHCRカード偽造の苦情、再定住場所、ロヒンギャを管理・管理する政府の措置についてのスハイザン・カイアト（PH-プーライ）の質問に答えた。",
    "summary_ja": "政府が1月1日に発行を開始した難民登録文書（DPP）カードの所持者は、サバ州、サラワク州、ラブアン連邦直轄領への入国が禁止されている。",
+   "impact": 4,
+   "issues": [
+    "摘発・収容・送還",
+    "難民・UNHCR"
+   ],
+   "figures": []
+  },
+  {
+   "title": "Refugee cardholders face entry ban to S’wak, Sabah and Labuan",
+   "summary": "By DayakDaily Team KUALA LUMPUR, Nov 20: Holders of the Refugee Registration Document (DPP) Card face an entry ban to Sarawak, Sabah and the Federal Territory of Labuan under movement restrictions …",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNcGVTWHgtMGFieFZnT1JXSjdFZERkeE5WYUJ5UEM0Y0czYVVxR0NjX3dwdkFtUHBldWg0QkZvN0xXNHpBNVU2dW1GRjI3Z0pjaGY3VS1GeVg3eUtxOEVOZ0hyanlxMnFhVk0yZEthSlNxTFJqN1EzS05oMnRleEY4d0xGNWF0YS02U0FR?oc=5",
+   "source": "DayakDaily",
+   "date": "2026-11-20T08:00:00Z",
+   "lang": "en",
+   "origin": "news",
+   "query": "Sabah refugee",
+   "id": "e0f35f368484",
+   "tags": [
+    "難民"
+   ],
+   "title_ja": "難民カード保有者はスワック、サバ、ラブアンへの入国禁止に直面する",
+   "first_seen": "2026-11-20T07:39:06Z",
+   "url_real": "https://dayakdaily.com/refugee-cardholders-face-entry-ban-to-swak-sabah-and-labuan/",
+   "image": "https://i0.wp.com/dayakdaily.com/wp-content/uploads/2026/11/IMG_7052-scaled.jpeg?fit=1200%2C900&ssl=1",
+   "site_name": "DayakDaily",
+   "enriched": "ok",
+   "enriched_v": 3,
+   "body": "KUALA LUMPUR, Nov 20: Holders of the Refugee Registration Document (DPP) Card face an entry ban to Sarawak, Sabah and the Federal Territory of Labuan under movement restrictions introduced by the government on Jan 1 this year.\n\nThe Ministry of Home Affairs (KDN), in a written parliamentary reply, said cardholders issued a Special Pass under Regulation 14 of the Immigration Regulations 1963 are only allowed to remain in the State where they are registered.\n\nAny movement to another State requires prior written approval from the respective State Immigration Director.\n\nThe DPP programme was introduced to gradually take over refugee registration functions previously carried out by the United Nations High Commissioner for Refugees (UNHCR).\n\n“The programme enables the government to develop an official biometric database covering identity verification, security profiles and location information, thereby strengthening control and monitoring of the whereabouts of these individuals,” the ministry said.\n\nHowever, eligibility for the programme is limited to refugees who were already in Malaysia before Jan 1, 2023, to prevent it from becoming a pull factor for new arrivals.\n\nKDN said refugees and asylum seekers who entered the country illegally after that date would not be considered for the programme and would face immigration enforcement action.\n\nThe ministry also stressed that the DPP Card is not a travel document and does not grant permanent resident status or provide a pathway to Malaysian citizenship.\n\nCardholders are required to comply with the country’s laws and conditions imposed under the programme. Violations may result in enforcement action, including cancellation of their passes and deportation in accordance with the law.\n\nKDN was responding to a question from Suhaizan Kaiat (PH-Pulai) on the latest number of Rohingya in Malaysia, their involvement in criminal activities, complaints involving forged UNHCR cards, their locations and the government’s measures to manage them.\n\nBased on UNHCR records as at Sept 30, a total of 227,414 registered refugees and asylum seekers were in Malaysia, of whom 205,273, or 90.2 per cent, were from Myanmar, including 132,400 Rohingya.\n\nSelangor recorded the highest proportion of UNHCR cardholders in Peninsular Malaysia at 33 per cent (74,028 people), followed by Kuala Lumpur at 21 per cent (47,333) and Penang at 11 per cent (25,357).\n\nAs at Oct 31, a total of 6,294 Rohingya were recorded at Immigration Detention Depots throughout Peninsular Malaysia, out of 11,208 detained Myanmar nationals.\n\nMeanwhile, Royal Malaysia Police (PDRM) statistics recorded 199 index crime cases involving Myanmar refugees from 2022 to August this year.\n\nThe breakdown comprised 52 cases in 2022, 43 in 2023, 37 in 2024, 29 in 2025 and 38 as at August this year.\n\nPDRM also recorded one case involving the forgery of UNHCR cards in Kuala Lumpur, involving six Myanmar nationals, all of whom have been charged in court. — Bernama",
+   "body_ja": "クアラルンプール、11月20日：難民登録証明書（DPP）カードの保有者は、今年1月1日に政府が導入した移動制限に基づき、サラワク州、サバ州、ラブアン連邦直轄領への入国禁止に直面している。\n\n内務省（KDN）は書面による議会答弁で、1963年の入国管理規則第14条に基づいて特別パスを発行されたカード所有者は、登録されている州にのみ滞在することが許可されると述べた。\n\n他の州への移動には、それぞれの州の入国管理局長からの事前の書面による承認が必要です。\n\nDPP プログラムは、これまで国連難民高等弁務官事務所 (UNHCR) が行っていた難民登録機能を段階的に引き継ぐために導入されました。\n\n同省は、「このプログラムにより、政府は身元確認、セキュリティプロフィール、位置情報を網羅する公式の生体認証データベースを開発することができ、それによってこれらの個人の居場所の管理と監視が強化される」と述べた。\n\nただし、このプログラムの参加資格は、新たに到着する人にとっての誘因とならないよう、2023年1月1日以前にすでにマレーシアに滞在していた難民に限定されている。\n\nKDNは、その日以降に不法入国した難民や亡命希望者はプログラムの対象とはみなされず、移民法執行の対象となると述べた。\n\n同省はまた、DPPカードは旅行証明書ではなく、永住権を付与したり、マレーシア市民権への道を提供したりするものではないと強調した。\n\nカード所有者は、プログラムに基づいて課される国の法律および条件に従う必要があります。違反した場合は、法律に従ってパスの取り消しや強制送還などの強制措置が講じられる場合があります。\n\nKDNは、マレーシアにおけるロヒンギャの最新の数、犯罪活動への関与、偽造UNHCRカードに関する苦情、ロヒンギャの所在地、ロヒンギャを管理する政府の措置についてのスハイザン・カイアット(PH-プーライ)の質問に答えた。\n\n9月30日時点のUNHCR記録に基づくと、合計22万7,414人の登録難民と亡命希望者がマレーシアにおり、そのうち20万5,273人（90.2パーセント）がミャンマー出身で、その中には13万2,400人のロヒンギャが含まれている。\n\nマレー半島でUNHCRカード所有者の割合が最も高かったのはセランゴール州で33パーセント（7万4,028人）、次いでクアラルンプールの21パーセント（4万7,333人）、ペナンの11パーセント（2万5,357人）となった。\n\n10月31日現在、マレー半島全域の入国管理所で拘束されているミャンマー人1万1,208人のうち、ロヒンギャは合計6,294人であると記録されている。\n\n一方、王立マレーシア警察（PDRM）の統計によると、2022年から今年8月までにミャンマー難民が関与した犯罪事件は199件記録されている。\n\n内訳は2022年が52件、2023年が43件、2024年が37件、2025年が29件、今年8月時点で38件となっている。\n\nPDRM はまた、クアラルンプールでの UNHCR カード偽造に関わる 1 件の事件を記録しており、6 人のミャンマー人が関与しており、全員が法廷で起訴されている。 — ベルナマ",
+   "summary_ja2": "クアラルンプール、11月20日：難民登録証明書（DPP）カードの保有者は、今年1月1日に政府が導入した移動制限に基づき、サラワク州、サバ州、ラブアン連邦直轄領への入国禁止に直面している。KDNは、マレーシアにおけるロヒンギャの最新の数、犯罪活動への関与、偽造UNHCRカードに関する苦情、ロヒンギャの所在地、ロヒンギャを管理する政府の措置についてのスハイザン・カイアット(PH-プーライ)の質問に答えた。",
+   "summary_ja": "DayakDaily Team クアラルンプール、11 月 20 日: 難民登録証明書 (DPP) カードの所有者は、移動制限の下でサラワク州、サバ州、およびラブアン連邦直轄領への入国禁止に直面しています…",
    "impact": 4,
    "issues": [
     "摘発・収容・送還",
@@ -202,37 +233,6 @@
    "enriched": "ok",
    "enriched_v": 3,
    "summary_ja2": "同省は、ロヒンギャの最新の数、犯罪への関与、UNHCRカード偽造の苦情、再定住場所、ロヒンギャを管理・管理する政府の措置についてのスハイザン・カイアト（PH-プーライ）の質問に答えた。KDNによると、昨年9月30日の時点でUNHCRの記録にマレーシアに登録されている難民と亡命希望者は22万7,414人で、このうち90.2％にあたる20万5,273人がミャンマー出身で、その中には13万2,400人のロヒンギャ民族が含まれている。"
-  },
-  {
-   "title": "Refugee cardholders face entry ban to S’wak, Sabah and Labuan",
-   "summary": "By DayakDaily Team KUALA LUMPUR, Nov 20: Holders of the Refugee Registration Document (DPP) Card face an entry ban to Sarawak, Sabah and the Federal Territory of Labuan under movement restrictions …",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNcGVTWHgtMGFieFZnT1JXSjdFZERkeE5WYUJ5UEM0Y0czYVVxR0NjX3dwdkFtUHBldWg0QkZvN0xXNHpBNVU2dW1GRjI3Z0pjaGY3VS1GeVg3eUtxOEVOZ0hyanlxMnFhVk0yZEthSlNxTFJqN1EzS05oMnRleEY4d0xGNWF0YS02U0FR?oc=5",
-   "source": "DayakDaily",
-   "date": "2026-11-20T05:59:37Z",
-   "lang": "en",
-   "origin": "news",
-   "query": "Sabah refugee",
-   "id": "e0f35f368484",
-   "tags": [
-    "難民"
-   ],
-   "title_ja": "難民カード保有者はスワック、サバ、ラブアンへの入国禁止に直面する",
-   "first_seen": "2026-11-20T07:39:06Z",
-   "url_real": "https://dayakdaily.com/refugee-cardholders-face-entry-ban-to-swak-sabah-and-labuan/",
-   "image": "https://i0.wp.com/dayakdaily.com/wp-content/uploads/2026/11/IMG_7052-scaled.jpeg?fit=1200%2C900&ssl=1",
-   "site_name": "DayakDaily",
-   "enriched": "ok",
-   "enriched_v": 3,
-   "body": "KUALA LUMPUR, Nov 20: Holders of the Refugee Registration Document (DPP) Card face an entry ban to Sarawak, Sabah and the Federal Territory of Labuan under movement restrictions introduced by the government on Jan 1 this year.\n\nThe Ministry of Home Affairs (KDN), in a written parliamentary reply, said cardholders issued a Special Pass under Regulation 14 of the Immigration Regulations 1963 are only allowed to remain in the State where they are registered.\n\nAny movement to another State requires prior written approval from the respective State Immigration Director.\n\nThe DPP programme was introduced to gradually take over refugee registration functions previously carried out by the United Nations High Commissioner for Refugees (UNHCR).\n\n“The programme enables the government to develop an official biometric database covering identity verification, security profiles and location information, thereby strengthening control and monitoring of the whereabouts of these individuals,” the ministry said.\n\nHowever, eligibility for the programme is limited to refugees who were already in Malaysia before Jan 1, 2023, to prevent it from becoming a pull factor for new arrivals.\n\nKDN said refugees and asylum seekers who entered the country illegally after that date would not be considered for the programme and would face immigration enforcement action.\n\nThe ministry also stressed that the DPP Card is not a travel document and does not grant permanent resident status or provide a pathway to Malaysian citizenship.\n\nCardholders are required to comply with the country’s laws and conditions imposed under the programme. Violations may result in enforcement action, including cancellation of their passes and deportation in accordance with the law.\n\nKDN was responding to a question from Suhaizan Kaiat (PH-Pulai) on the latest number of Rohingya in Malaysia, their involvement in criminal activities, complaints involving forged UNHCR cards, their locations and the government’s measures to manage them.\n\nBased on UNHCR records as at Sept 30, a total of 227,414 registered refugees and asylum seekers were in Malaysia, of whom 205,273, or 90.2 per cent, were from Myanmar, including 132,400 Rohingya.\n\nSelangor recorded the highest proportion of UNHCR cardholders in Peninsular Malaysia at 33 per cent (74,028 people), followed by Kuala Lumpur at 21 per cent (47,333) and Penang at 11 per cent (25,357).\n\nAs at Oct 31, a total of 6,294 Rohingya were recorded at Immigration Detention Depots throughout Peninsular Malaysia, out of 11,208 detained Myanmar nationals.\n\nMeanwhile, Royal Malaysia Police (PDRM) statistics recorded 199 index crime cases involving Myanmar refugees from 2022 to August this year.\n\nThe breakdown comprised 52 cases in 2022, 43 in 2023, 37 in 2024, 29 in 2025 and 38 as at August this year.\n\nPDRM also recorded one case involving the forgery of UNHCR cards in Kuala Lumpur, involving six Myanmar nationals, all of whom have been charged in court. — Bernama",
-   "body_ja": "クアラルンプール、11月20日：難民登録証明書（DPP）カードの保有者は、今年1月1日に政府が導入した移動制限に基づき、サラワク州、サバ州、ラブアン連邦直轄領への入国禁止に直面している。\n\n内務省（KDN）は書面による議会答弁で、1963年の入国管理規則第14条に基づいて特別パスを発行されたカード所有者は、登録されている州にのみ滞在することが許可されると述べた。\n\n他の州への移動には、それぞれの州の入国管理局長からの事前の書面による承認が必要です。\n\nDPP プログラムは、これまで国連難民高等弁務官事務所 (UNHCR) が行っていた難民登録機能を段階的に引き継ぐために導入されました。\n\n同省は、「このプログラムにより、政府は身元確認、セキュリティプロフィール、位置情報を網羅する公式の生体認証データベースを開発することができ、それによってこれらの個人の居場所の管理と監視が強化される」と述べた。\n\nただし、このプログラムの参加資格は、新たに到着する人にとっての誘因とならないよう、2023年1月1日以前にすでにマレーシアに滞在していた難民に限定されている。\n\nKDNは、その日以降に不法入国した難民や亡命希望者はプログラムの対象とはみなされず、移民法執行の対象となると述べた。\n\n同省はまた、DPPカードは旅行証明書ではなく、永住権を付与したり、マレーシア市民権への道を提供したりするものではないと強調した。\n\nカード所有者は、プログラムに基づいて課される国の法律および条件に従う必要があります。違反した場合は、法律に従ってパスの取り消しや強制送還などの強制措置が講じられる場合があります。\n\nKDNは、マレーシアにおけるロヒンギャの最新の数、犯罪活動への関与、偽造UNHCRカードに関する苦情、ロヒンギャの所在地、ロヒンギャを管理する政府の措置についてのスハイザン・カイアット(PH-プーライ)の質問に答えた。\n\n9月30日時点のUNHCR記録に基づくと、合計22万7,414人の登録難民と亡命希望者がマレーシアにおり、そのうち20万5,273人（90.2パーセント）がミャンマー出身で、その中には13万2,400人のロヒンギャが含まれている。\n\nマレー半島でUNHCRカード所有者の割合が最も高かったのはセランゴール州で33パーセント（7万4,028人）、次いでクアラルンプールの21パーセント（4万7,333人）、ペナンの11パーセント（2万5,357人）となった。\n\n10月31日現在、マレー半島全域の入国管理所で拘束されているミャンマー人1万1,208人のうち、ロヒンギャは合計6,294人であると記録されている。\n\n一方、王立マレーシア警察（PDRM）の統計によると、2022年から今年8月までにミャンマー難民が関与した犯罪事件は199件記録されている。\n\n内訳は2022年が52件、2023年が43件、2024年が37件、2025年が29件、今年8月時点で38件となっている。\n\nPDRM はまた、クアラルンプールでの UNHCR カード偽造に関わる 1 件の事件を記録しており、6 人のミャンマー人が関与しており、全員が法廷で起訴されている。 — ベルナマ",
-   "summary_ja2": "クアラルンプール、11月20日：難民登録証明書（DPP）カードの保有者は、今年1月1日に政府が導入した移動制限に基づき、サラワク州、サバ州、ラブアン連邦直轄領への入国禁止に直面している。KDNは、マレーシアにおけるロヒンギャの最新の数、犯罪活動への関与、偽造UNHCRカードに関する苦情、ロヒンギャの所在地、ロヒンギャを管理する政府の措置についてのスハイザン・カイアット(PH-プーライ)の質問に答えた。",
-   "summary_ja": "DayakDaily Team クアラルンプール、11 月 20 日: 難民登録証明書 (DPP) カードの所有者は、移動制限の下でサラワク州、サバ州、およびラブアン連邦直轄領への入国禁止に直面しています…",
-   "impact": 4,
-   "issues": [
-    "摘発・収容・送還",
-    "難民・UNHCR"
-   ],
-   "figures": []
   },
   {
    "title": "Refugee card holders barred from Sabah, Sarawak and Labuan, says Home Ministry - Parliament | Dewan Rakyat News",
@@ -1591,7 +1591,7 @@
   {
    "title": "800 undocumented Filipinos deported from Sandakan Port",
    "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNQzdNbUI3UU9ITGwydlhaMFZDZW9vMVF5QW96THZicnJ3VjhhOVRYOHNNMnQtVFo5T1JVV3cwV2xfRVhzUkV1dWdlMkd3T3VzdmhUSklSWDlQbThQQnR2Q3Jsc2wwLUJVQXNvRkFrOVRpSVY2b3JWWkpseV9PTEpUU3BKQ3VqblZPUFhyd2FxT1hwUGJoZHFYdnYyZG52ckRu?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOS3NsS1lSRS1FUkxaOXlsVzUxLVVvcEFxN2hELWR4aXV1SGJBdzNla1NRSy00c0hVMEhzTmp6amJua2hiLVYwQVQtZUN4b3l0VjdHUlcwNTF1a0ZYYlhxTFRhcVJncmVlU3F1aG5XelExbVd4OEx4UXdweWQ4UTZ6cDlBZlFzY2JwalJuTHY1RDBWUEszdlk4TEFmQUlBYVhuUHZUZGlZY3paQjFuanROMXRUaGxNc1JZWTl1STF1NlIxdERFZ1IwN3BPVDlCYlZ1c2c?oc=5",
    "source": "Daily Express Malaysia",
    "date": "2026-10-29T07:00:00Z",
    "lang": "en",
@@ -4403,7 +4403,7 @@
    "date": "2026-08-15T07:00:00Z",
    "lang": "en",
    "origin": "news",
-   "query": "Sabah stateless",
+   "query": "\"Bajau Laut\"",
    "id": "ac41a714b632",
    "tags": [
     "バジャウ"
@@ -4877,7 +4877,7 @@
    "date": "2026-07-29T07:00:00Z",
    "lang": "en",
    "origin": "news",
-   "query": "Sabah stateless",
+   "query": "Sabah citizenship children",
    "id": "daa6dcacda33",
    "tags": [
     "市民権"
@@ -5220,7 +5220,7 @@
    "title_ja": "サバ州入国管理局（JIM）は、過密な収容施設とサバ州のフィリピン国民の死亡に関するソーシャルメディアでのウイルスの主張に関して、正式に否定を発表した。報道は、出回っている画像がジム・サバからのものではないことを明らかにしている",
    "first_seen": "2026-08-30T21:24:05Z",
    "url_real": "https://www.facebook.com/MalaysiaGazette/videos/jim-sabah-nafi-depot-tahanan-sesak-warga-filipina-mati-mgflash-katanya-semua-tah/1569617291421160/",
-   "image": "https://scontent-ord5-2.xx.fbcdn.net/v/t15.5256-10/755867915_2236356793576228_7363731188607789367_n.jpg?_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=596eb7&_nc_ohc=jBY8PmSiWUQQ7kNvwGbvNX6&_nc_oc=AdqR1eHN3HXF7IGNHKAzDDlsL-lwakoKVbJIbfFtAZM8No27RVlKXgOxQrnx6MChKW8&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&_nc_gid=PZxGB28aB2wjdapsJOBpSw&_nc_ss=79389&oh=00_AQVjVNeE_onDYuBkHRr2wGId7UF1CPvSiqsFxfvrzIXebA&oe=6B11066D",
+   "image": "https://scontent-iad3-2.xx.fbcdn.net/v/t15.5256-10/755867915_2236356793576228_7363731188607789367_n.jpg?_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=596eb7&_nc_ohc=jBY8PmSiWUQQ7kNvwHjxvyu&_nc_oc=AdqjqtxtcQRffyOOaIjB1_My-ZwgFRndii8nfbfOxYVPj7ziZUgCIMw4wOyAkqhmwx8&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&_nc_gid=3vQ4I2t-q9g77pColZniTQ&_nc_ss=79389&oh=00_AQVkFmAz23Z0Zop1tbDJ-3B13xkuyLu3eFPK3QTk-qb0mw&oe=6B11AF2D",
    "image_alt": "405K views · 4.3K reactions | JIM Sabah Nafi Depot Tahanan Sesak, Warga Filipina Mati  #MGFlash \n\nKatanya, semua tahanan warganegara Filipina yang ditempatkan di Depot Tahanan Imigresen Sabah berada dalam keadaan baik sementara menunggu proses penghantaran pulang ke negara asal. \n\n#malaysiagazette #depottahananimigeresen | Malaysia Gazette",
    "enriched": "nobody",
    "enriched_v": 3,
@@ -6737,7 +6737,7 @@
    "title_ja": "マレーシア国際人道支援機関（MHO）は政府に対し、サバ州の無国籍者専用の身分証明書を直ちに作成し、無国籍者が社会から疎外され続けることを防ぐよう要請した。",
    "first_seen": "2026-10-09T18:28:03Z",
    "url_real": "https://www.facebook.com/MalaysiaGazette/posts/pertubuhan-kemanusiaan-masyarakat-antarabangsa-malaysia-mho-menggesa-kerajaan-se/1512165217621511/",
-   "image": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.99422-6/728819957_27245781978365036_6367236425848268632_n.png?stp=dst-jpg_tt6&cstp=mx1200x1500&ctp=p600x600&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=cae128&_nc_ohc=ZBEY8YM318gQ7kNvwG-s_yz&_nc_oc=AdqpggUrEI_IcQmybSktHRjORGBS0_a7-B5xVVjtdPAA1in0Fw0NG3IFcTVv8jsOzeM&_nc_zt=14&_nc_ht=scontent-ord5-1.xx&_nc_gid=w988QzQUx8-0ahxmJxHNSg&_nc_ss=79389&oh=00_AQUIQUZY6ESgu8Nql_Su8PFga12zsmMGbhY6L6WOqgubEQ&oe=6B110F6F",
+   "image": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.99422-6/728819957_27245781978365036_6367236425848268632_n.png?stp=dst-jpg_tt6&cstp=mx1200x1500&ctp=p600x600&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=cae128&_nc_ohc=ZBEY8YM318gQ7kNvwFfYUAH&_nc_oc=AdrfS01mbuPuJ6H-NQoDU9jjcTk7Iw_pwgWmTA_bD2aUH8PVfk79Fyw56z8QBH0VNK4&_nc_zt=14&_nc_ht=scontent-iad6-1.xx&_nc_gid=AZlyBAksZm_M_QuLQAMA-w&_nc_ss=79389&oh=00_AQWzNZsBpc_EuW03J7eyHEBvgMFwpMkfx1ToPvtzPhTJhw&oe=6B11B82F",
    "image_alt": "Malaysia Gazette",
    "enriched": "nobody",
    "enriched_v": 3,
@@ -6955,7 +6955,7 @@
    "date": "2026-06-19T07:00:00Z",
    "lang": "ms",
    "origin": "news",
-   "query": "Sabah tanpa kewarganegaraan",
+   "query": "pelarian Sabah",
    "id": "6a10fabbc1df",
    "tags": [
     "ロヒンギャ"
@@ -7084,7 +7084,7 @@
    "date": "2026-06-18T07:00:00Z",
    "lang": "en",
    "origin": "news",
-   "query": "Sabah stateless",
+   "query": "Sabah refugee",
    "id": "1b830e9c6293",
    "tags": [
     "ロヒンギャ"
@@ -7471,7 +7471,7 @@
    "date": "2026-06-09T07:00:00Z",
    "lang": "ms",
    "origin": "news",
-   "query": "MyKAS OR IMM13 Sabah",
+   "query": "pelarian Sabah",
    "id": "f9b143804ae2",
    "tags": [
     "市民権"
@@ -7541,9 +7541,9 @@
    "query": "Sabah stateless",
    "id": "c6a783112977",
    "tags": [
+    "無国籍",
     "子ども",
-    "政策・政治",
-    "無国籍"
+    "政策・政治"
    ],
    "title_ja": "サバ州の無国籍の子供たちにスポットライトを当てる議会シンポジウム",
    "first_seen": "2026-08-09T01:55:15Z",
@@ -7701,11 +7701,11 @@
    "date": "2026-05-29T07:00:00Z",
    "lang": "en",
    "origin": "news",
-   "query": "Sabah stateless",
+   "query": "Sabah refugee",
    "id": "235eef1ff0e0",
    "tags": [
-    "入管・摘発",
-    "難民"
+    "難民",
+    "入管・摘発"
    ],
    "title_ja": "「難民と不法移民を混同しないでください」―サバ州には感情的な単純化ではなく、正直な議論が必要です",
    "first_seen": "2026-08-09T01:55:15Z",
@@ -8051,7 +8051,7 @@
    "date": "2026-05-22T07:00:00Z",
    "lang": "en",
    "origin": "news",
-   "query": "Sabah stateless",
+   "query": "Sabah IMM13 OR MyKAS",
    "id": "05daa62078e8",
    "tags": [
     "市民権"
@@ -8105,11 +8105,11 @@
    "date": "2026-05-21T07:00:00Z",
    "lang": "en",
    "origin": "news",
-   "query": "Sabah stateless",
+   "query": "Sabah IMM13 OR MyKAS",
    "id": "3bc557de9775",
    "tags": [
-    "市民権",
-    "無国籍"
+    "無国籍",
+    "市民権"
    ],
    "title_ja": "無国籍サバ州人に対するMyKaの規則を緩和、MHOが政府に指示",
    "first_seen": "2026-08-09T01:55:15Z",
@@ -8141,7 +8141,7 @@
    "date": "2026-05-21T07:00:00Z",
    "lang": "en",
    "origin": "news",
-   "query": "Sabah stateless",
+   "query": "Sabah IMM13 OR MyKAS",
    "id": "3425ed469cea",
    "tags": [
     "市民権",
@@ -8172,7 +8172,7 @@
    "date": "2026-05-21T07:00:00Z",
    "lang": "ms",
    "origin": "news",
-   "query": "Sabah tanpa kewarganegaraan",
+   "query": "MyKAS OR IMM13 Sabah",
    "id": "32e62c602edb",
    "tags": [
     "無国籍",
@@ -8476,7 +8476,7 @@
    "date": "2026-05-10T07:00:00Z",
    "lang": "ms",
    "origin": "news",
-   "query": "Sabah tanpa kewarganegaraan",
+   "query": "MyKAS OR IMM13 Sabah",
    "id": "f47bcc456512",
    "tags": [
     "無国籍",
@@ -8774,7 +8774,7 @@
    "date": "2026-04-30T07:00:00Z",
    "lang": "en",
    "origin": "news",
-   "query": "Sabah stateless",
+   "query": "Sabah IMM13 OR MyKAS",
    "id": "f49d6c29eb15",
    "tags": [
     "市民権"
@@ -9596,12 +9596,12 @@
    "date": "2026-04-06T07:00:00Z",
    "lang": "en",
    "origin": "news",
-   "query": "Sabah stateless",
+   "query": "\"Bajau Laut\"",
    "id": "2a750d42659b",
    "tags": [
-    "バジャウ",
+    "無国籍",
     "子ども",
-    "無国籍"
+    "バジャウ"
    ],
    "title_ja": "バジャウ族の無国籍少年、サバ州生まれを証明し保釈認められた",
    "first_seen": "2026-08-11T13:55:43Z",
@@ -12143,5 +12143,5 @@
    "figures": []
   }
  ],
- "enriched_at": "2026-11-28T20:31:08Z"
+ "enriched_at": "2026-11-29T07:53:26Z"
 }
