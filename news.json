@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T08:09:50Z",
+ "updated": "2026-12-04T08:12:20Z",
  "count": 331,
  "tags": {
   "入管・摘発": 219,
@@ -38,6 +38,7 @@
   "tvsabahnews.com": 4,
   "Harian Metro": 4,
   "Sabah Post": 4,
+  "Sabah Kini2": 3,
   "Nabalu News": 3,
   "Buletin TV3": 3,
   "The Edge Malaysia": 2,
@@ -45,7 +46,6 @@
   "Sabah News": 2,
   "Utusan Malaysia": 2,
   "Utusan Borneo": 2,
-  "Sabah Kini2": 2,
   "PressReader": 2,
   "The Vibes": 2,
   "DayakDaily": 1,
@@ -65,7 +65,6 @@
   "AFP Fact Check": 1,
   "facebook.com": 1,
   "Migrant Times": 1,
-  "sabahkini2.org": 1,
   "Facebook": 1,
   "YouTube": 1,
   "Change.org": 1,
@@ -73,7 +72,7 @@
   "Options, The Edge": 1,
   "negrosnowdaily.com": 1,
   "MindaNews": 1,
-  "Majlis Keselamatan Negara": 1,
+  "Majlis Keselamatan Negara (MKN)": 1,
   "Philstar.com": 1,
   "Gempak": 1
  },
@@ -124,8 +123,15 @@
     "市民権"
    ],
    "title_ja": "",
-   "summary_ja": "",
    "first_seen": "2026-12-02T03:21:07Z",
+   "url_real": "https://tvsabahnews.com/lahir-di-malaysia-tanpa-identiti-sah-mho-rayu-pengeluaran-mykas/",
+   "image": "https://tvsabahnews.com/wp-content/uploads/2026/12/c40426ba-87f9-4556-a700-8c0d1d4f81d6.jpeg",
+   "image_alt": "Lahir di Malaysia tanpa identiti sah, MHO rayu pengeluaran MyKAS",
+   "site_name": "TV Sabah | News Portals",
+   "enriched": "ok",
+   "enriched_v": 3,
+   "body": "KUALA LUMPUR: Lahir dan membesar di Malaysia tanpa dokumen pengenalan diri yang sah mendorong Pertubuhan Kemanusiaan Masyarakat Antarabangsa Malaysia (MHO) merayu kerajaan mempertimbangkan pengeluaran Kad Pengenalan Pemastautin Sementara (MyKAS), khususnya untuk golongan terbabit di Sabah.\n\nSetiausaha Agung MHO, Datuk Hishamuddin Hashim berkata, ketiadaan dokumen pengenalan diri menyukarkan mereka mendapatkan akses pendidikan, pekerjaan, rawatan kesihatan dan perkhidmatan kewangan.\n\n“Isu ini bukan sekadar mengenai sekeping kad pengenalan. Ia melibatkan maruah manusia dan keperluan seseorang untuk mempunyai identiti yang dapat dikenal pasti secara rasmi.\n\n“Individu yang dilahirkan di Malaysia tetapi tidak mempunyai dokumen pengenalan diri tidak seharusnya terus dibiarkan berada dalam keadaan tanpa kepastian, khususnya bila usaha mendapatkan pengesahan dari kedutaan asing juga tidak berhasil,” katanya dalam kenyataan hari ini.\n\nBeliau berkata, sebahagian daripada golongan itu sudah berusaha mendapatkan pengesahan identiti atau kewarganegaraan melalui kedutaan asing, namun gagal kerana rekod yang dikemukakan tidak dapat disahkan.\n\nHishamuddin menjelaskan, rayuan itu bukan tuntutan pemberian kewarganegaraan secara automatik, sebaliknya cadangan menggunakan mekanisme pengenalan diri sementara yang diperuntukkan di bawah Peraturan 5(3)(c)(ii), Peraturan-Peraturan Pendaftaran Negara 1990.\n\nPeruntukan itu membolehkan pengeluaran kad pengenalan berjalur hijau dengan perkataan ‘Pemastautin Sementara’ untuk individu yang lahir di Malaysia tetapi taraf kewarganegaraannya tidak dapat ditentukan.\n\nSehubungan itu, MHO memohon Kementerian Dalam Negeri (KDN) dan Jabatan Pendaftaran Negara (JPN) menilai permohonan secara kes demi kes dengan mengambil kira latar belakang kehidupan pemohon dan usaha mendapatkan pengesahan dari kedutaan asing.\n\nPertubuhan itu turut mencadangkan JPN menerima bukti sokongan alternatif seperti rekod hospital, persekolahan dan pengesahan komuniti sekiranya dokumen rasmi sukar diperoleh.\n\nPada masa sama, JPN disaran memperkemas garis panduan dan prosedur operasi standard (SOP) pengeluaran MyKAS di samping menyediakan mekanisme semakan semula supaya pemohon dapat mengetahui alasan keputusan dan mengemukakan rayuan.",
+   "summary_ja": "",
    "impact": 3,
    "issues": [
     "身分証・在留資格",
@@ -135,15 +141,7 @@
     "教育アクセス",
     "医療アクセス"
    ],
-   "figures": [],
-   "url_real": "https://tvsabahnews.com/lahir-di-malaysia-tanpa-identiti-sah-mho-rayu-pengeluaran-mykas/",
-   "image": "https://tvsabahnews.com/wp-content/uploads/2026/12/c40426ba-87f9-4556-a700-8c0d1d4f81d6.jpeg",
-   "image_alt": "Lahir di Malaysia tanpa identiti sah, MHO rayu pengeluaran MyKAS",
-   "site_name": "TV Sabah | News Portals",
-   "body": "KUALA LUMPUR: Lahir dan membesar di Malaysia tanpa dokumen pengenalan diri yang sah mendorong Pertubuhan Kemanusiaan Masyarakat Antarabangsa Malaysia (MHO) merayu kerajaan mempertimbangkan pengeluaran Kad Pengenalan Pemastautin Sementara (MyKAS), khususnya untuk golongan terbabit di Sabah.\n\nSetiausaha Agung MHO, Datuk Hishamuddin Hashim berkata, ketiadaan dokumen pengenalan diri menyukarkan mereka mendapatkan akses pendidikan, pekerjaan, rawatan kesihatan dan perkhidmatan kewangan.\n\n“Isu ini bukan sekadar mengenai sekeping kad pengenalan. Ia melibatkan maruah manusia dan keperluan seseorang untuk mempunyai identiti yang dapat dikenal pasti secara rasmi.\n\n“Individu yang dilahirkan di Malaysia tetapi tidak mempunyai dokumen pengenalan diri tidak seharusnya terus dibiarkan berada dalam keadaan tanpa kepastian, khususnya bila usaha mendapatkan pengesahan dari kedutaan asing juga tidak berhasil,” katanya dalam kenyataan hari ini.\n\nBeliau berkata, sebahagian daripada golongan itu sudah berusaha mendapatkan pengesahan identiti atau kewarganegaraan melalui kedutaan asing, namun gagal kerana rekod yang dikemukakan tidak dapat disahkan.\n\nHishamuddin menjelaskan, rayuan itu bukan tuntutan pemberian kewarganegaraan secara automatik, sebaliknya cadangan menggunakan mekanisme pengenalan diri sementara yang diperuntukkan di bawah Peraturan 5(3)(c)(ii), Peraturan-Peraturan Pendaftaran Negara 1990.\n\nPeruntukan itu membolehkan pengeluaran kad pengenalan berjalur hijau dengan perkataan ‘Pemastautin Sementara’ untuk individu yang lahir di Malaysia tetapi taraf kewarganegaraannya tidak dapat ditentukan.\n\nSehubungan itu, MHO memohon Kementerian Dalam Negeri (KDN) dan Jabatan Pendaftaran Negara (JPN) menilai permohonan secara kes demi kes dengan mengambil kira latar belakang kehidupan pemohon dan usaha mendapatkan pengesahan dari kedutaan asing.\n\nPertubuhan itu turut mencadangkan JPN menerima bukti sokongan alternatif seperti rekod hospital, persekolahan dan pengesahan komuniti sekiranya dokumen rasmi sukar diperoleh.\n\nPada masa sama, JPN disaran memperkemas garis panduan dan prosedur operasi standard (SOP) pengeluaran MyKAS di samping menyediakan mekanisme semakan semula supaya pemohon dapat mengetahui alasan keputusan dan mengemukakan rayuan.",
-   "body_ja": "",
-   "enriched": "ok",
-   "enriched_v": 3
+   "figures": []
   },
   {
    "title": "Immigration raids see 122 undocumented migrants nabbed in Sabah",
@@ -215,7 +213,7 @@
    "date": "2026-11-20T08:00:00Z",
    "lang": "en",
    "origin": "news",
-   "query": "Sabah refugee",
+   "query": "Sabah UNHCR OR asylum",
    "id": "fb9b513855b6",
    "tags": [
     "難民",
@@ -811,66 +809,6 @@
    "summary_ja2": "サンダカン：サバ州マレーシア移民局（JIM）は本日、750人のフィリピン人不法移民（PATI）を母国に送還した。今年これまでにサバJIMが送還した不法移民の総数は9,224人に達した。また、特にプランテーション部門における不法移民の流入を抑制するために、すべての雇用主に対し、州政府の外国人労働者デジタル登録プログラムに参加するよう求めた。"
   },
   {
-   "title": "71 undocumented migrants detained in Ranau and Sandakan",
-   "summary": "By: Nurul Fazliana Norman",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxObmsyWHg2ZnZRdkY0MTdDcVU3V2dfeG1oQUU3WkFtTkY3c3U4MGRSWWRISTdyc3M2ZG90Sy1EYW1rMlE2RVEzdC02VWgydTRZR1d0Rk5kaGlLMXhkMjE4M2RwalUyQ0duTGVEMVhnR2E2ZXRqelVEVm9OR29uMFFPV3pIZHlhbkk?oc=5",
-   "source": "TV Sabah News",
-   "date": "2026-11-12T14:24:56Z",
-   "lang": "en",
-   "origin": "news",
-   "query": "Sabah undocumented",
-   "id": "b75ba12039b2",
-   "tags": [
-    "入管・摘発"
-   ],
-   "title_ja": "ラナウとサンダカンで不法移民71人が拘束",
-   "first_seen": "2026-11-13T07:04:42Z",
-   "url_real": "https://tvsabahnews.com/71-undocumented-migrants-detained-in-ranau-and-sandakan/",
-   "image": "https://tvsabahnews.com/wp-content/uploads/2026/11/IMG_4189.jpeg",
-   "image_alt": "71 undocumented migrants detained in Ranau and Sandakan",
-   "site_name": "TV Sabah | News Portals",
-   "enriched": "ok",
-   "enriched_v": 3,
-   "body": "KOTA KINABALU: A total of 71 undocumented migrants were detained by the Sabah Malaysian Immigration Department (JIM) in two separate enforcement operations in Ranau and Sandakan yesterday.\n\nThe operations saw 107 individuals inspected, with 21 undocumented migrants detained in Ranau following public complaints, while another 50 were detained through Ops Sapu in Sandakan.\n\nIn Ranau, 14 immigration officers together with RELA Ranau members raided three locations following public complaints about the presence of suspicious foreigners.\n\nFrom inspections of 24 individuals, 21 Filipinos were detained.\n\nIn Sandakan, Ops Sapu was carried out at 1.35am with 15 enforcement officers targeting five squatter settlement locations.\n\nThe locations were Kampung Ulu Dusun Batu 30, Jalan Labuk; Kampung Bimbim Batu 16; Kampung Gum-Gum Kuari 7 and Kuari 2 as well as Flat Taman Sejati Batu 7, Jalan Airport.\n\nIn the operation, 83 individuals were inspected and 50 undocumented migrants, including 25 children, were detained.\n\nOverall, the 71 individuals detained comprised 68 Filipinos and three Indonesians.\n\nAll were detained under Section 6(1)(c) of the Immigration Act 1959/63 for investigation and further action.",
-   "body_ja": "コタキナバル：昨日、ラナウとサンダカンでの2回の別々の強制捜査により、合計71人の不法移民がサバ州マレーシア入国管理局（JIM）によって拘留された。\n\nこの作戦では107人が検査され、うち不法移民21人が公的告訴を受けてラナウで拘束され、さらに50人がサンダカンのオプサプを通じて拘束された。\n\nラナウでは、不審な外国人の存在に関する国民の苦情を受けて、14人の入国管理官とRELAラナウのメンバーが3か所を捜索した。\n\n24人を検査した結果、21人のフィリピン人が拘束された。\n\nサンダカンでは午前1時35分、不法占拠者の居住地5か所を対象に15人の執行官によるオプサプが実施された。\n\n場所は、Jalan LabukのKampung Ulu Dusun Batu 30でした。カンプン ビンビン バトゥ 16; Kampung Gum-Gum Kuari 7 と Kuari 2、およびフラット タマン セジャティ バトゥ 7、ジャラン空港。\n\nこの作戦では83人が検査され、子供25人を含む不法移民50人が拘束された。\n\n全体として、拘束された 71 人のうち、68 人がフィリピン人、3 人がインドネシア人であった。\n\n全員が1959/63年移民法第6条(1)(c)に基づき、捜査と更なる措置のために拘留された。",
-   "summary_ja2": "コタキナバル：昨日、ラナウとサンダカンでの2回の別々の強制捜査により、合計71人の不法移民がサバ州マレーシア入国管理局（JIM）によって拘留された。この作戦では107人が検査され、うち不法移民21人が公的告訴を受けてラナウで拘束され、さらに50人がサンダカンのオプサプを通じて拘束された。この作戦では83人が検査され、子供25人を含む不法移民50人が拘束された。",
-   "summary_ja": "著者: ヌルル・ファズリアナ・ノーマン",
-   "impact": 0,
-   "issues": [],
-   "figures": [
-    {
-     "n": 71,
-     "kind": "拘束",
-     "raw": "71 undocumented"
-    },
-    {
-     "n": 107,
-     "kind": "拘束",
-     "raw": "107 individu"
-    },
-    {
-     "n": 21,
-     "kind": "拘束",
-     "raw": "21 undocumented"
-    },
-    {
-     "n": 24,
-     "kind": "拘束",
-     "raw": "24 individu"
-    },
-    {
-     "n": 83,
-     "kind": "拘束",
-     "raw": "83 individu"
-    },
-    {
-     "n": 50,
-     "kind": "拘束",
-     "raw": "50 undocumented"
-    }
-   ]
-  },
-  {
    "title": "71 PATI ditahan di Ranau dan Sandakan",
    "summary": "Oleh: Nurul Fazliana Norman",
    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5XV2VKLThWbjZPaW9WNUxEMHpybDRYdDBJNWkzLWF5LTVacWxVMWpUOUNhWWJod0t5ZmdtMUZUelI4MWFPcU0yRVoyak9JX3ZUYjRQOHBKN2hWT1UzbHRfZ1F3aHlKeU9MZDJCZkZVbw?oc=5",
@@ -929,6 +867,66 @@
      "n": 50,
      "kind": "拘束",
      "raw": "50 PATI"
+    }
+   ]
+  },
+  {
+   "title": "71 undocumented migrants detained in Ranau and Sandakan",
+   "summary": "By: Nurul Fazliana Norman",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxObmsyWHg2ZnZRdkY0MTdDcVU3V2dfeG1oQUU3WkFtTkY3c3U4MGRSWWRISTdyc3M2ZG90Sy1EYW1rMlE2RVEzdC02VWgydTRZR1d0Rk5kaGlLMXhkMjE4M2RwalUyQ0duTGVEMVhnR2E2ZXRqelVEVm9OR29uMFFPV3pIZHlhbkk?oc=5",
+   "source": "TV Sabah News",
+   "date": "2026-11-12T08:00:00Z",
+   "lang": "en",
+   "origin": "news",
+   "query": "Sabah undocumented",
+   "id": "b75ba12039b2",
+   "tags": [
+    "入管・摘発"
+   ],
+   "title_ja": "ラナウとサンダカンで不法移民71人が拘束",
+   "first_seen": "2026-11-13T07:04:42Z",
+   "url_real": "https://tvsabahnews.com/71-undocumented-migrants-detained-in-ranau-and-sandakan/",
+   "image": "https://tvsabahnews.com/wp-content/uploads/2026/11/IMG_4189.jpeg",
+   "image_alt": "71 undocumented migrants detained in Ranau and Sandakan",
+   "site_name": "TV Sabah | News Portals",
+   "enriched": "ok",
+   "enriched_v": 3,
+   "body": "KOTA KINABALU: A total of 71 undocumented migrants were detained by the Sabah Malaysian Immigration Department (JIM) in two separate enforcement operations in Ranau and Sandakan yesterday.\n\nThe operations saw 107 individuals inspected, with 21 undocumented migrants detained in Ranau following public complaints, while another 50 were detained through Ops Sapu in Sandakan.\n\nIn Ranau, 14 immigration officers together with RELA Ranau members raided three locations following public complaints about the presence of suspicious foreigners.\n\nFrom inspections of 24 individuals, 21 Filipinos were detained.\n\nIn Sandakan, Ops Sapu was carried out at 1.35am with 15 enforcement officers targeting five squatter settlement locations.\n\nThe locations were Kampung Ulu Dusun Batu 30, Jalan Labuk; Kampung Bimbim Batu 16; Kampung Gum-Gum Kuari 7 and Kuari 2 as well as Flat Taman Sejati Batu 7, Jalan Airport.\n\nIn the operation, 83 individuals were inspected and 50 undocumented migrants, including 25 children, were detained.\n\nOverall, the 71 individuals detained comprised 68 Filipinos and three Indonesians.\n\nAll were detained under Section 6(1)(c) of the Immigration Act 1959/63 for investigation and further action.",
+   "body_ja": "コタキナバル：昨日、ラナウとサンダカンでの2回の別々の強制捜査により、合計71人の不法移民がサバ州マレーシア入国管理局（JIM）によって拘留された。\n\nこの作戦では107人が検査され、うち不法移民21人が公的告訴を受けてラナウで拘束され、さらに50人がサンダカンのオプサプを通じて拘束された。\n\nラナウでは、不審な外国人の存在に関する国民の苦情を受けて、14人の入国管理官とRELAラナウのメンバーが3か所を捜索した。\n\n24人を検査した結果、21人のフィリピン人が拘束された。\n\nサンダカンでは午前1時35分、不法占拠者の居住地5か所を対象に15人の執行官によるオプサプが実施された。\n\n場所は、Jalan LabukのKampung Ulu Dusun Batu 30でした。カンプン ビンビン バトゥ 16; Kampung Gum-Gum Kuari 7 と Kuari 2、およびフラット タマン セジャティ バトゥ 7、ジャラン空港。\n\nこの作戦では83人が検査され、子供25人を含む不法移民50人が拘束された。\n\n全体として、拘束された 71 人のうち、68 人がフィリピン人、3 人がインドネシア人であった。\n\n全員が1959/63年移民法第6条(1)(c)に基づき、捜査と更なる措置のために拘留された。",
+   "summary_ja2": "コタキナバル：昨日、ラナウとサンダカンでの2回の別々の強制捜査により、合計71人の不法移民がサバ州マレーシア入国管理局（JIM）によって拘留された。この作戦では107人が検査され、うち不法移民21人が公的告訴を受けてラナウで拘束され、さらに50人がサンダカンのオプサプを通じて拘束された。この作戦では83人が検査され、子供25人を含む不法移民50人が拘束された。",
+   "summary_ja": "著者: ヌルル・ファズリアナ・ノーマン",
+   "impact": 0,
+   "issues": [],
+   "figures": [
+    {
+     "n": 71,
+     "kind": "拘束",
+     "raw": "71 undocumented"
+    },
+    {
+     "n": 107,
+     "kind": "拘束",
+     "raw": "107 individu"
+    },
+    {
+     "n": 21,
+     "kind": "拘束",
+     "raw": "21 undocumented"
+    },
+    {
+     "n": 24,
+     "kind": "拘束",
+     "raw": "24 individu"
+    },
+    {
+     "n": 83,
+     "kind": "拘束",
+     "raw": "83 individu"
+    },
+    {
+     "n": 50,
+     "kind": "拘束",
+     "raw": "50 undocumented"
     }
    ]
   },
@@ -1659,7 +1657,7 @@
   {
    "title": "800 undocumented Filipinos deported from Sandakan Port",
    "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNQzdNbUI3UU9ITGwydlhaMFZDZW9vMVF5QW96THZicnJ3VjhhOVRYOHNNMnQtVFo5T1JVV3cwV2xfRVhzUkV1dWdlMkd3T3VzdmhUSklSWDlQbThQQnR2Q3Jsc2wwLUJVQXNvRkFrOVRpSVY2b3JWWkpseV9PTEpUU3BKQ3VqblZPUFhyd2FxT1hwUGJoZHFYdnYyZG52ckRu?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOS3NsS1lSRS1FUkxaOXlsVzUxLVVvcEFxN2hELWR4aXV1SGJBdzNla1NRSy00c0hVMEhzTmp6amJua2hiLVYwQVQtZUN4b3l0VjdHUlcwNTF1a0ZYYlhxTFRhcVJncmVlU3F1aG5XelExbVd4OEx4UXdweWQ4UTZ6cDlBZlFzY2JwalJuTHY1RDBWUEszdlk4TEFmQUlBYVhuUHZUZGlZY3paQjFuanROMXRUaGxNc1JZWTl1STF1NlIxdERFZ1IwN3BPVDlCYlZ1c2c?oc=5",
    "source": "Daily Express Malaysia",
    "date": "2026-10-29T07:00:00Z",
    "lang": "en",
@@ -4366,7 +4364,7 @@
   {
    "title": "KL, Manila bincang percepat penghantaran pulang lebih 5,000 PATI Filipina di Sabah - Tok Mat",
    "summary": "MANILA: Malaysia dan Filipina hari ini membincangkan langkah mempercepat proses penghantaran pulang lebih 5,000 pendatang tanpa izin (PATI) dari Filipina yang berada di empat pusat tahanan di Sabah.",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPcGVOanRpRGtGYVNXQmlmT0NVeGNBa0lMQWZ5dHZwa0JmdktuVWVrWl80VmIxWGowcWJ0dkJ5d1Y3ZnVOblREakJ0MEJwSVk1QVNiOExsRWZnWVlkUjJUeWw1YWtqM1BMQjRJazRWVEpQbmJhWFlkVWJleTBLOVktakJac0kwSTVhLXh2MkpBTVpjZGJMTWJxbUJ2Y0hGa1hHcXhkNWs1Q0hEMnM0SzZlM3JHV3RXVG50dTNfdnVB0gHDAUFVX3lxTE5GUVkxamY1TkpyeFhOS3FCQjVqQ2djalZsSC1hM25fVWtKOE1ORUs0eXBBcDFmaVhUb2xMU01hZ1JBMUI1M3V2UTg5eHI4UUotR0h4MEFPMmNjZ3Fmb1pDaFhtRHg5ZEZveEtxMkxKMUNtTlBadjVjckFYa0E5NUdtZjhuQ1VyY3dIeDJfQVU3d1Rhd2dpemdzWFViVmY0dW1JRHFXTUViSjJDVkJ6QVoxZjIzRVJUUnFnZFVJa25GTkxZdw?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPTHZiM1ZwTjVTMm5TcnlZTnpqU25zXzNNblpwczNTNUlRUGYxdVdkZl9melJXUVBYOEJudGxEd1I0bklsMDV1Qnh3MFpUQ3RLNzlCLWJRak10ZTRmUjZwaXFtOWxNWjZCcGxyN3FNSGlHRGNJX05fWXktN1Nadl91VFh4TGl5TzdBcDJWSTVsZ29OV0wyWEFTY1Bwb1B6V3ozR3VTbXIzek1qZXVHQjNpTWl3cmxoYU83Q2VmVUtwZDhYWWZxcE5fRjh0ZzJraFhQ0gHDAUFVX3lxTE5GUVkxamY1TkpyeFhOS3FCQjVqQ2djalZsSC1hM25fVWtKOE1ORUs0eXBBcDFmaVhUb2xMU01hZ1JBMUI1M3V2UTg5eHI4UUotR0h4MEFPMmNjZ3Fmb1pDaFhtRHg5ZEZveEtxMkxKMUNtTlBadjVjckFYa0E5NUdtZjhuQ1VyY3dIeDJfQVU3d1Rhd2dpemdzWFViVmY0dW1JRHFXTUViSjJDVkJ6QVoxZjIzRVJUUnFnZFVJa25GTkxZdw?oc=5",
    "source": "Berita Harian",
    "date": "2026-08-18T07:00:00Z",
    "lang": "ms",
@@ -5288,7 +5286,7 @@
    "title_ja": "サバ州入国管理局（JIM）は、過密な収容施設とサバ州のフィリピン国民の死亡に関するソーシャルメディアでのウイルスの主張に関して、正式に否定を発表した。報道は、出回っている画像がジム・サバからのものではないことを明らかにしている",
    "first_seen": "2026-08-30T21:24:05Z",
    "url_real": "https://www.facebook.com/MalaysiaGazette/videos/jim-sabah-nafi-depot-tahanan-sesak-warga-filipina-mati-mgflash-katanya-semua-tah/1569617291421160/",
-   "image": "https://scontent-iad3-2.xx.fbcdn.net/v/t15.5256-10/755867915_2236356793576228_7363731188607789367_n.jpg?_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=596eb7&_nc_ohc=huDXwN8jmrEQ7kNvwF8n9AH&_nc_oc=AdrhGxX9A6bXwK64swHaAzGB-5D1Hn394qkgqpbvULbGPzFQ2F2VA5nexDP-3yigXCU&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&_nc_gid=kR4SKwUEOaSIpszpr30ivg&_nc_ss=79389&oh=00_AQX0ZLvLkk3flhumTC8VzizGZF2CiKNnOV9S1fhNaMQdPQ&oe=6B16F52D",
+   "image": "https://scontent-iad3-2.xx.fbcdn.net/v/t15.5256-10/755867915_2236356793576228_7363731188607789367_n.jpg?_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=596eb7&_nc_ohc=huDXwN8jmrEQ7kNvwE4hd8V&_nc_oc=AdrtTJAQt4OqML_zR7QkelPvfwZwstJwhwCAJESGLa4NDsijialJisbcvMYDZ4a_xXU&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&_nc_gid=HDA5CHu26aJfZbKaaoa-Ag&_nc_ss=79389&oh=00_AQWARyP0x4AodL6vY5wOcSK-9eE7zDKUAarqKLthxoGxaA&oe=6B1846AD",
    "image_alt": "405K views · 4.2K reactions | JIM Sabah Nafi Depot Tahanan Sesak, Warga Filipina Mati  #MGFlash \n\nKatanya, semua tahanan warganegara Filipina yang ditempatkan di Depot Tahanan Imigresen Sabah berada dalam keadaan baik sementara menunggu proses penghantaran pulang ke negara asal. \n\n#malaysiagazette #depottahananimigeresen | Malaysia Gazette",
    "enriched": "nobody",
    "enriched_v": 3,
@@ -6508,8 +6506,8 @@
   {
    "title": "JIM Sabah hantar pulang 351 PATI ke Indonesia, Filipina",
    "summary": "Menurut beliau, pada masa sama, seramai 138 warga Filipina dari Depot Imigresen Tawau dipindahkan melalui Pelabuhan Lahad Datu ke Pelabuhan Bongao, Tawi-Tawi menggunakan feri komersial.",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPcjE2TGw5SmhxZDVyd1JsTkdjNVlRbUJZcHZHb05Zbk9YQmtNRGZvWktpd21ZbHdGVG9FRW8tWVFhdHk1UWhCS25mTnkyMXRBTUdFTGJLdjNwMmV0OFUzcFpGanpRUEFITU1NeVFNdlJ3MFlmZU16V1Zzd0VTZ05RSnotMjNvUkNIbjFFd1UyX1hwdms4cW4ya2Nvdw?oc=5",
-   "source": "sabahkini2.org",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOOTQ3UjJWX1dUNXR4b0dFa0pPYUY5eGRZVnFyZHU4cXZDR3d4cEJLbGNNaXo4SVpPUktmdnowZmpjQWVHQ2RxUnRPX2NJR1JKWTJSMktIZFlVNl9sZGJDUml1cjJlNm80bURFdmRJUjViNk9mZVBiRWxQYVZVLTcya0RuQnBpTVBTaFFvMkdXVDB4SEZuWFZmUV9PZw?oc=5",
+   "source": "Sabah Kini2",
    "date": "2026-06-26T07:00:00Z",
    "lang": "ms",
    "origin": "news",
@@ -6599,7 +6597,7 @@
   {
    "title": "351 PATI diusir pulang ke negara asal",
    "summary": "Tawau: Seramai 351 pendatang asing tanpa izin (PATI) warga Indonesia dan Filipina dihantar pulang ke negara asal menerusi Program Pemindahan Tahanan PATI Siri 7/2026, menjadikan keseluruhan 3,990 PATI sudah diusir dari Sabah setakat enam bulan pertama tahun ini.",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNbjdyT0lkSjY0eTdfSHVvd3BLRWJqQmxIcDVtdnpLcU9XLVZmNGx2a2ZFTmxaMWpJV2J6WTRJT28zNERYOTlhenhKM09xWkZldW5xREhMaHo5eDZiSkRsLXlxRWlKZ3ZCbDZGZUNsLW5JNU5WcXJ2c182ZXc3cVpBd1djNEJtQUJSVjA2NHM4VGxkZy1XWER1endlSm9rMHlBa0FyVNIBlwFBVV95cUxQNzIyMlJRQ1NvdHhDVTVOVGVnZXNleElnTkdJcXRlaHoxWWhBaW1QRmIwUUM3bEZncG5FMm1OdmNxVHFPQklOT1RTQlZJNUpZZ1JxeThiMjdhcWRRTDNHakhIRi0xdU1IcF9NMFBxRzNBWE1qN3kzc0dqd1NlbE15bGFtbGwxTkNnNGtoWkFDTDBab1dSTzVr?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPM3NBTTZ1RUlsNVk1bENGWDZISXphZDVMUjBONklzU1R5WFVMWE82Wm5SUVhhNTdVblpXMF91N3VIODk4LVRKOG5hdE5UR2JwRlpMNjBzRjBna05FNUQ1SmJiUmFibWNjZVZVVzVLM1ZkY2hhYzN1ak9XcjF1eEtkRUJweG10NmxRb2wtemF0QjBmd9IBlwFBVV95cUxQNzIyMlJRQ1NvdHhDVTVOVGVnZXNleElnTkdJcXRlaHoxWWhBaW1QRmIwUUM3bEZncG5FMm1OdmNxVHFPQklOT1RTQlZJNUpZZ1JxeThiMjdhcWRRTDNHakhIRi0xdU1IcF9NMFBxRzNBWE1qN3kzc0dqd1NlbE15bGFtbGwxTkNnNGtoWkFDTDBab1dSTzVr?oc=5",
    "source": "Harian Metro",
    "date": "2026-06-25T07:00:00Z",
    "lang": "ms",
@@ -6805,7 +6803,7 @@
    "title_ja": "マレーシア国際人道支援機関（MHO）は政府に対し、サバ州の無国籍者専用の身分証明書を直ちに作成し、無国籍者が社会から疎外され続けることを防ぐよう要請した。",
    "first_seen": "2026-10-09T18:28:03Z",
    "url_real": "https://www.facebook.com/MalaysiaGazette/posts/pertubuhan-kemanusiaan-masyarakat-antarabangsa-malaysia-mho-menggesa-kerajaan-se/1512165217621511/",
-   "image": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.99422-6/728819957_27245781978365036_6367236425848268632_n.png?stp=dst-jpg_tt6&cstp=mx1200x1500&ctp=p600x600&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=cae128&_nc_ohc=djDem4HlFyAQ7kNvwEdOY5d&_nc_oc=Adoo4fbI7Sg1oeatx8-OPW4X--TZp0XOVcx9reWdNQowR-dEc5vudRIUDhZfLjhLK9s&_nc_zt=14&_nc_ht=scontent-iad6-1.xx&_nc_gid=7a1MSnHeQ2UVuay_WjPyQw&_nc_ss=79389&oh=00_AQVmdwxhq2qTu1Hv8LUEMweTNmjZAqU2mNunkmDFi7gMkw&oe=6B16FE2F",
+   "image": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.99422-6/728819957_27245781978365036_6367236425848268632_n.png?stp=dst-jpg_tt6&cstp=mx1200x1500&ctp=p600x600&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=cae128&_nc_ohc=ihQLXmilWtkQ7kNvwEKqnUq&_nc_oc=AdpQGyJY_MwC50qBCjsf6R2zZ1w0Yd5s2Md51W89TS1BtKTymsKRZBQJyGQ_xWOYUs4&_nc_zt=14&_nc_ht=scontent-iad6-1.xx&_nc_gid=AUtz3HymntMYDxuPlRAKpg&_nc_ss=79389&oh=00_AQVUbP95DJUM5vwZNY7JDjQrIht7VWedw-UI_eqjCsjV3w&oe=6B184FAF",
    "image_alt": "Malaysia Gazette",
    "enriched": "nobody",
    "enriched_v": 3,
@@ -7023,7 +7021,7 @@
    "date": "2026-06-19T07:00:00Z",
    "lang": "ms",
    "origin": "news",
-   "query": "Sabah tanpa kewarganegaraan",
+   "query": "kanak-kanak tanpa kewarganegaraan Sabah",
    "id": "6a10fabbc1df",
    "tags": [
     "ロヒンギャ"
@@ -7192,7 +7190,7 @@
    ],
    "title_ja": "IMM13: サバ州と未だ解決されていない50年前のスキャンダル",
    "first_seen": "2026-09-18T05:02:32Z",
-   "url_real": "https://www.youtube.com/watch?si=UfEjwn6yWvQdZ5t7&v=pbftxPKPDSk&feature=youtu.be",
+   "url_real": "https://www.youtube.com/watch?v=pbftxPKPDSk",
    "enriched": "thin",
    "enriched_v": 3,
    "summary_ja2": "YouTube でお気に入りの動画や音楽を楽しみ、オリジナルのコンテンツをアップロードして友だちや家族、世界中の人たちと共有しましょう。",
@@ -7611,7 +7609,7 @@
    "tags": [
     "市民権"
    ],
-   "title_ja": "",
+   "title_ja": "請願 · サバ州の IMM13 保有者に即時行動を要求します。彼らをフィリピンに送り返してください！ - マレーシア",
    "first_seen": "2026-12-01T02:56:45Z",
    "url_real": "https://www.change.org/p/demand-immediate-action-imm13-holders-in-sabah-send-them-back-to-philippines",
    "image": "https://assets.change.org/photos/1/el/hp/ULElHpDQAIkroQh-1600x900-noPad.jpg?1780666022",
@@ -7619,7 +7617,7 @@
    "enriched": "ok",
    "enriched_v": 3,
    "body": "The IMM13 issue has been a long-standing concern for the citizens and residents of Sabah. This document relates to a special pass issued to Filipino refugees who fled to Sabah during the late 1970s. Over the years, as the socio-political landscape evolved, the IMM13 pass holders have found themselves in a legal and administrative limbo, facing uncertainties about their status and future in Sabah.\n\nThe consequences of ignoring this issue are significant. Firstly, unresolved immigration status contributes to the strain on Sabah's public resources, including health care and education systems, which are already under pressure to serve the needs of their growing population. Furthermore, the lack of legal clarity endangers effective governance and sustainable development in the region, as thousands of residents live under the constant threat of deportation or statelessness.\n\nMoreover, the prolonged existence of such unresolved matters erodes public trust in the legal and administrative systems of Sabah. It also poses potential challenges to international relations, particularly with neighbouring countries like the Philippines, affecting peace and cooperation in the region.\n\nTo address this critical issue, we urge the relevant authorities to undertake a comprehensive review of the policies surrounding IMM13 holders. This should include a transparent and fair process that offers a clear path to either regularisation of status or repatriation in line with international human rights standards. Additionally, a multi-stakeholder approach involving government officials, legal experts, community leaders, and representatives from the IMM13 community is crucial to develop effective solutions that accommodate both the needs of the state and the rights of the individuals involved.\n\nImmediate action is necessary not only to clear the backlog but to ensure the human rights of all people residing in Sabah are safeguarded. Failure to act not only risks further strain on limited resources but also ignores a matter central to the fabric of Sabah's diverse communities.\n\nWe call upon the government to prioritize the review and resolution of the IMM13 issue. It is time for decisive action to bring about lasting change and security for all residents of Sabah. Sign this petition to urge a fair and timely resolution.",
-   "summary_ja": "",
+   "summary_ja": "サバ州のIMM13保有者に即時行動を要求する。彼らをフィリピンに送り返してください！",
    "impact": 3,
    "issues": [
     "身分証・在留資格",
@@ -7628,7 +7626,8 @@
     "医療アクセス",
     "難民・UNHCR"
    ],
-   "figures": []
+   "figures": [],
+   "summary_ja2": "サバ州のIMM13保有者に即時行動を要求する。彼らをフィリピンに送り返してください！"
   },
   {
    "title": "Parliamentary symposium to spotlight Sabah's stateless children",
@@ -7804,8 +7803,8 @@
    "query": "Sabah refugee",
    "id": "235eef1ff0e0",
    "tags": [
-    "難民",
-    "入管・摘発"
+    "入管・摘発",
+    "難民"
    ],
    "title_ja": "「難民と不法移民を混同しないでください」―サバ州には感情的な単純化ではなく、正直な議論が必要です",
    "first_seen": "2026-08-09T01:55:15Z",
@@ -8807,11 +8806,11 @@
    "date": "2026-05-05T07:00:00Z",
    "lang": "ms",
    "origin": "news",
-   "query": "MyKAS OR IMM13 Sabah",
+   "query": "Sabah tanpa kewarganegaraan",
    "id": "917dcdd3c5f6",
    "tags": [
-    "無国籍",
-    "市民権"
+    "市民権",
+    "無国籍"
    ],
    "title_ja": "MHO、サバ州の「無国籍」グループに対するMyKasの条件を緩和し、KDNとJPNが管理するよう要請",
    "first_seen": "2026-08-09T01:55:15Z",
@@ -9985,7 +9984,7 @@
    "date": "2026-03-30T07:00:00Z",
    "lang": "ms",
    "origin": "news",
-   "query": "Sabah tanpa kewarganegaraan",
+   "query": "kanak-kanak tanpa kewarganegaraan Sabah",
    "id": "3da4d889d037",
    "tags": [
     "入管・摘発",
@@ -10913,7 +10912,7 @@
    "title": "77 PATI DITAHAN DALAM OPERASI IMIGRESEN DI KOTA KINABALU, KENINGAU",
    "summary": "Laman Web MKN 77 PATI DITAHAN DALAM OPERASI IMIGRESEN DI KOTA KINABALU, KENINGAU KOTA KINABALU: Jabatan Imigresen Malaysia (JIM) Sabah terus memperhebat penguatkuasaan apabila 77 pendatang asing tanpa izin (PATI) ditahan dalam beberapa",
    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQbUNGby1BYThILWw1aV9CLXR4OUZyYkg4MnZuT1ZNRVExNlVZTElSWHFzaW9OOVZlci1NNk9Ga1NGd0RKVG5OZ1VycGl0WEc5SVFnUUkwU1RtLXhwSEVrdnA4THNCTVNUYXpHbjByQU10ZHNLSFF5c1BzQTEyTURQMTVtWjFDWlR6WlU2cFUtVGJFYjh4aFpleGE3OTVHZWxkYndudFdjX3V4aDQ?oc=5",
-   "source": "Majlis Keselamatan Negara",
+   "source": "Majlis Keselamatan Negara (MKN)",
    "date": "2026-01-28T08:00:00Z",
    "lang": "ms",
    "origin": "news",
@@ -12243,5 +12242,5 @@
    "figures": []
   }
  ],
- "enriched_at": "2026-12-03T08:12:10Z"
+ "enriched_at": "2026-12-04T08:14:45Z"
 }
