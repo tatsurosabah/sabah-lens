@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T21:06:02Z",
+ "updated": "2026-12-05T08:15:19Z",
  "count": 331,
  "tags": {
   "入管・摘発": 219,
@@ -98,6 +98,8 @@
    "enriched": "ok",
    "enriched_v": 3,
    "body": "KUALA LUMPUR: Being born and raised in Malaysia without valid identification documents has prompted the Malaysia International Humanitarian Organisation (MHO) to appeal to the government to consider issuing Temporary Resident Identity Cards (MyKAS), particularly for those affected in Sabah.\n\nMHO Secretary-General Datuk Hishamuddin Hashim said the lack of identification documents makes it difficult for them to access education, employment, healthcare, and financial services.\n\n“This issue is not merely about a piece of identity card. It involves human dignity and a person’s need to have an officially recognisable identity.\n\n“Individuals born in Malaysia who do not possess identification documents should not continue to be left in a state of uncertainty, especially when efforts to obtain verification from foreign embassies have also been unsuccessful,” he said in a statement today.\n\nHe added that some of these individuals had attempted to obtain identity or citizenship verification through foreign embassies, but failed as the submitted records could not be verified.\n\nHishamuddin explained that the appeal is not a demand for automatic citizenship, but rather a proposal to utilise the temporary identification mechanism provided under Regulation 5(3)(c)(ii) of the National Registration Regulations 1990.\n\nThe provision allows for the issuance of a green-striped identity card bearing the words ‘Temporary Resident’ (Pemastautin Sementara) for individuals born in Malaysia whose citizenship status cannot be determined.\n\nIn this regard, MHO urged the Home Ministry (KDN) and the National Registration Department (JPN) to evaluate applications on a case-by-case basis, taking into account the applicants’ life backgrounds and efforts to obtain verification from foreign embassies.\n\nThe organisation also suggested that JPN accept alternative supporting evidence such as hospital records, school records, and community verification if official documents are difficult to obtain.\n\nAt the same time, JPN is urged to streamline its guidelines and standard operating procedures (SOPs) for MyKAS issuance, alongside providing a review mechanism so applicants can know the reasons for a decision and submit an appeal.",
+   "body_ja": "クアラルンプール：有効な身分証明書を持たずにマレーシアで生まれ育ったことから、マレーシア国際人道機関（MHO）は、特にサバ州で影響を受けている人々に対して、一時居住者IDカード（MyKAS）の発行を検討するよう政府に訴えた。\n\nMHOのダトゥク・ヒシャムディン・ハシム事務総長は、身分証明書の欠如により教育、雇用、医療、金融サービスへのアクセスが困難になっていると述べた。\n\n「この問題は、単なる身分証明書の問題ではありません。人間の尊厳と、公的に認められるアイデンティティを持つ必要性が関係しています。\n\n同氏は本日の声明で、「マレーシアで生まれ、身分証明書を持たない個人は、特に外国大使館から認証を得る努力も失敗している場合には、不確実な状態に放置されるべきではない」と述べた。\n\n同氏は、これらの個人の一部は外国大使館を通じて身元証明や市民権証明を得ようとしたが、提出された記録が確認できなかったため失敗したと付け加えた。\n\nヒシャムディン氏は、この控訴は自動的な市民権の要求ではなく、むしろ1990年の国民登録規則の規則5(3)(c)(ii)に規定されている一時的身分証明メカニズムを利用する提案であると説明した。\n\nこの条項は、マレーシアで生まれ、市民権の有無が判断できない個人に対して、「一時居住者」（Pemastautin Sementara）の文字が入った緑の縞模様の身分証明書の発行を認めている。\n\nこの点に関して、MHOは内務省（KDN）と国民登録局（JPN）に対し、申請者の人生背景や外国大使館から確認を得る努力を考慮して、ケースバイケースで申請を評価するよう要請した。\n\n同団体はまた、公式文書の入手が難しい場合には、病院の記録、学校の記録、地域社会の証明などの代替裏付け証拠を受け入れるようJPNに提案した。\n\n同時に、JPN は、申請者が決定の理由を知り、異議を申し立てることができるように審査メカニズムを提供するとともに、MyKAS 発行のためのガイドラインと標準業務手順 (SOP) を合理化するよう求められています。",
+   "summary_ja2": "クアラルンプール：有効な身分証明書を持たずにマレーシアで生まれ育ったことから、マレーシア国際人道機関（MHO）は、特にサバ州で影響を受けている人々に対して、一時居住者IDカード（MyKAS）の発行を検討するよう政府に訴えた。同氏は本日の声明で、「マレーシアで生まれ、身分証明書を持たない個人は、特に外国大使館から認証を得る努力も失敗している場合には、不確実な状態に放置されるべきではない」と述べた。",
    "summary_ja": "クアラルンプール：マレーシアで生まれ育ったために有効な身分証明書がないことを理由に、マレーシア国際人道機関（MHO）が",
    "impact": 4,
    "issues": [
@@ -106,9 +108,7 @@
     "教育アクセス",
     "医療アクセス"
    ],
-   "figures": [],
-   "body_ja": "クアラルンプール：有効な身分証明書を持たずにマレーシアで生まれ育ったことから、マレーシア国際人道機関（MHO）は、特にサバ州で影響を受けている人々に対して、一時居住者IDカード（MyKAS）の発行を検討するよう政府に訴えた。\n\nMHOのダトゥク・ヒシャムディン・ハシム事務総長は、身分証明書の欠如により教育、雇用、医療、金融サービスへのアクセスが困難になっていると述べた。\n\n「この問題は、単なる身分証明書の問題ではありません。人間の尊厳と、公的に認められるアイデンティティを持つ必要性が関係しています。\n\n同氏は本日の声明で、「マレーシアで生まれ、身分証明書を持たない個人は、特に外国大使館から認証を得る努力も失敗している場合には、不確実な状態に放置されるべきではない」と述べた。\n\n同氏は、これらの個人の一部は外国大使館を通じて身元証明や市民権証明を得ようとしたが、提出された記録が確認できなかったため失敗したと付け加えた。\n\nヒシャムディン氏は、この控訴は自動的な市民権の要求ではなく、むしろ1990年の国民登録規則の規則5(3)(c)(ii)に規定されている一時的身分証明メカニズムを利用する提案であると説明した。\n\nこの条項は、マレーシアで生まれ、市民権の有無が判断できない個人に対して、「一時居住者」（Pemastautin Sementara）の文字が入った緑の縞模様の身分証明書の発行を認めている。\n\nこの点に関して、MHOは内務省（KDN）と国民登録局（JPN）に対し、申請者の人生背景や外国大使館から確認を得る努力を考慮して、ケースバイケースで申請を評価するよう要請した。\n\n同団体はまた、公式文書の入手が難しい場合には、病院の記録、学校の記録、地域社会の証明などの代替裏付け証拠を受け入れるようJPNに提案した。\n\n同時に、JPN は、申請者が決定の理由を知り、異議を申し立てることができるように審査メカニズムを提供するとともに、MyKAS 発行のためのガイドラインと標準業務手順 (SOP) を合理化するよう求められています。",
-   "summary_ja2": "クアラルンプール：有効な身分証明書を持たずにマレーシアで生まれ育ったことから、マレーシア国際人道機関（MHO）は、特にサバ州で影響を受けている人々に対して、一時居住者IDカード（MyKAS）の発行を検討するよう政府に訴えた。同氏は本日の声明で、「マレーシアで生まれ、身分証明書を持たない個人は、特に外国大使館から認証を得る努力も失敗している場合には、不確実な状態に放置されるべきではない」と述べた。"
+   "figures": []
   },
   {
    "title": "Lahir di Malaysia tanpa identiti sah, MHO rayu pengeluaran MyKAS",
@@ -132,6 +132,8 @@
    "enriched": "ok",
    "enriched_v": 3,
    "body": "KUALA LUMPUR: Lahir dan membesar di Malaysia tanpa dokumen pengenalan diri yang sah mendorong Pertubuhan Kemanusiaan Masyarakat Antarabangsa Malaysia (MHO) merayu kerajaan mempertimbangkan pengeluaran Kad Pengenalan Pemastautin Sementara (MyKAS), khususnya untuk golongan terbabit di Sabah.\n\nSetiausaha Agung MHO, Datuk Hishamuddin Hashim berkata, ketiadaan dokumen pengenalan diri menyukarkan mereka mendapatkan akses pendidikan, pekerjaan, rawatan kesihatan dan perkhidmatan kewangan.\n\n“Isu ini bukan sekadar mengenai sekeping kad pengenalan. Ia melibatkan maruah manusia dan keperluan seseorang untuk mempunyai identiti yang dapat dikenal pasti secara rasmi.\n\n“Individu yang dilahirkan di Malaysia tetapi tidak mempunyai dokumen pengenalan diri tidak seharusnya terus dibiarkan berada dalam keadaan tanpa kepastian, khususnya bila usaha mendapatkan pengesahan dari kedutaan asing juga tidak berhasil,” katanya dalam kenyataan hari ini.\n\nBeliau berkata, sebahagian daripada golongan itu sudah berusaha mendapatkan pengesahan identiti atau kewarganegaraan melalui kedutaan asing, namun gagal kerana rekod yang dikemukakan tidak dapat disahkan.\n\nHishamuddin menjelaskan, rayuan itu bukan tuntutan pemberian kewarganegaraan secara automatik, sebaliknya cadangan menggunakan mekanisme pengenalan diri sementara yang diperuntukkan di bawah Peraturan 5(3)(c)(ii), Peraturan-Peraturan Pendaftaran Negara 1990.\n\nPeruntukan itu membolehkan pengeluaran kad pengenalan berjalur hijau dengan perkataan ‘Pemastautin Sementara’ untuk individu yang lahir di Malaysia tetapi taraf kewarganegaraannya tidak dapat ditentukan.\n\nSehubungan itu, MHO memohon Kementerian Dalam Negeri (KDN) dan Jabatan Pendaftaran Negara (JPN) menilai permohonan secara kes demi kes dengan mengambil kira latar belakang kehidupan pemohon dan usaha mendapatkan pengesahan dari kedutaan asing.\n\nPertubuhan itu turut mencadangkan JPN menerima bukti sokongan alternatif seperti rekod hospital, persekolahan dan pengesahan komuniti sekiranya dokumen rasmi sukar diperoleh.\n\nPada masa sama, JPN disaran memperkemas garis panduan dan prosedur operasi standard (SOP) pengeluaran MyKAS di samping menyediakan mekanisme semakan semula supaya pemohon dapat mengetahui alasan keputusan dan mengemukakan rayuan.",
+   "body_ja": "クアラルンプール：有効な身分証明書を持たずにマレーシアで生まれ育ったことから、マレーシア国際人道機関（MHO）は、特にサバ州の影響を受けたグループ向けに、一時居住者身分証明書（MyKAS）の発行を検討するよう政府に訴えた。\n\nMHOのダトゥク・ヒシャムディン・ハシム事務総長は、身分証明書の欠如により、教育、雇用、医療、金融サービスへのアクセスが困難になっていると述べた。\n\n「この問題は、単なる身分証明書の問題ではありません。人間の尊厳と、公的に識別できるアイデンティティを持つ個人の必要性に関係しています。\n\n「マレーシアで生まれたが身分証明書を持たない個人は、特に外国大使館からの確認を得る努力も成功しない場合には、不安な状態に放置されるべきではない」と同氏は本日の声明で述べた。\n\n同氏によると、グループの一部は外国大使館を通じて身元確認や市民権確認を得ようとしたが、提出された記録が確認できなかったため失敗したという。\n\nヒシャムディン氏は、この訴えは市民権の自動付与を求めるものではなく、1990 年国民登録規則規則 5(3)(c)(ii) に規定されている一時的身分証明メカニズムを使用する提案であると説明した。\n\nこの規定により、マレーシアで生まれたものの市民権ステータスが確定できない個人に対して、「一時居住者」という文字が入った緑色の縞模様の身分証明書の発行が認められる。\n\nしたがって、MHOは内務省（KDN）と国民登録局（JPN）に対し、申請者の人生背景や外国大使館からの確認を得る努力を考慮して、ケースバイケースで申請を評価するよう要請しています。\n\n同組織はまた、公式文書の入手が難しい場合には、NRDが病院の記録、学校教育、地域社会での証明などの代替裏付け証拠を受け入れるよう提案した。\n\n同時に、JPN は、申請者が決定の理由を知り、異議を申し立てることができるように審査メカニズムを提供することに加えて、MyKAS を発行するためのガイドラインと標準操作手順 (SOP) を合理化することをお勧めします。",
+   "summary_ja2": "クアラルンプール：有効な身分証明書を持たずにマレーシアで生まれ育ったことから、マレーシア国際人道機関（MHO）は、特にサバ州の影響を受けたグループ向けに、一時居住者身分証明書（MyKAS）の発行を検討するよう政府に訴えた。「マレーシアで生まれたが身分証明書を持たない個人は、特に外国大使館からの確認を得る努力も成功しない場合には、不安な状態に放置されるべきではない」と同氏は本日の声明で述べた。",
    "summary_ja": "クアラルンプール：有効な身分証明書を持たずにマレーシアで生まれ育ったことが、マレーシア国際人道機関（MHO）を呼び起こした",
    "impact": 3,
    "issues": [
@@ -142,9 +144,7 @@
     "教育アクセス",
     "医療アクセス"
    ],
-   "figures": [],
-   "body_ja": "クアラルンプール：有効な身分証明書を持たずにマレーシアで生まれ育ったことから、マレーシア国際人道機関（MHO）は、特にサバ州の影響を受けたグループ向けに、一時居住者身分証明書（MyKAS）の発行を検討するよう政府に訴えた。\n\nMHOのダトゥク・ヒシャムディン・ハシム事務総長は、身分証明書の欠如により、教育、雇用、医療、金融サービスへのアクセスが困難になっていると述べた。\n\n「この問題は、単なる身分証明書の問題ではありません。人間の尊厳と、公的に識別できるアイデンティティを持つ個人の必要性に関係しています。\n\n「マレーシアで生まれたが身分証明書を持たない個人は、特に外国大使館からの確認を得る努力も成功しない場合には、不安な状態に放置されるべきではない」と同氏は本日の声明で述べた。\n\n同氏によると、グループの一部は外国大使館を通じて身元確認や市民権確認を得ようとしたが、提出された記録が確認できなかったため失敗したという。\n\nヒシャムディン氏は、この訴えは市民権の自動付与を求めるものではなく、1990 年国民登録規則規則 5(3)(c)(ii) に規定されている一時的身分証明メカニズムを使用する提案であると説明した。\n\nこの規定により、マレーシアで生まれたものの市民権ステータスが確定できない個人に対して、「一時居住者」という文字が入った緑色の縞模様の身分証明書の発行が認められる。\n\nしたがって、MHOは内務省（KDN）と国民登録局（JPN）に対し、申請者の人生背景や外国大使館からの確認を得る努力を考慮して、ケースバイケースで申請を評価するよう要請しています。\n\n同組織はまた、公式文書の入手が難しい場合には、NRDが病院の記録、学校教育、地域社会での証明などの代替裏付け証拠を受け入れるよう提案した。\n\n同時に、JPN は、申請者が決定の理由を知り、異議を申し立てることができるように審査メカニズムを提供することに加えて、MyKAS を発行するためのガイドラインと標準操作手順 (SOP) を合理化することをお勧めします。",
-   "summary_ja2": "クアラルンプール：有効な身分証明書を持たずにマレーシアで生まれ育ったことから、マレーシア国際人道機関（MHO）は、特にサバ州の影響を受けたグループ向けに、一時居住者身分証明書（MyKAS）の発行を検討するよう政府に訴えた。「マレーシアで生まれたが身分証明書を持たない個人は、特に外国大使館からの確認を得る努力も成功しない場合には、不安な状態に放置されるべきではない」と同氏は本日の声明で述べた。"
+   "figures": []
   },
   {
    "title": "Immigration raids see 122 undocumented migrants nabbed in Sabah",
@@ -5289,7 +5289,7 @@
    "title_ja": "サバ州入国管理局（JIM）は、過密な収容施設とサバ州のフィリピン国民の死亡に関するソーシャルメディアでのウイルスの主張に関して、正式に否定を発表した。報道は、出回っている画像がジム・サバからのものではないことを明らかにしている",
    "first_seen": "2026-08-30T21:24:05Z",
    "url_real": "https://www.facebook.com/MalaysiaGazette/videos/jim-sabah-nafi-depot-tahanan-sesak-warga-filipina-mati-mgflash-katanya-semua-tah/1569617291421160/",
-   "image": "https://scontent-sea5-1.xx.fbcdn.net/v/t15.5256-10/755867915_2236356793576228_7363731188607789367_n.jpg?_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=596eb7&_nc_ohc=huDXwN8jmrEQ7kNvwG3N7jq&_nc_oc=AdqJEMRE-I_GASINGzpZHOGqXoBrQhnumq8yJoC255JVQ3GA4DD0ck44-dmmO47Z0Dg&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&_nc_gid=EZTMLg7U8BPTQgdmYJzwmQ&_nc_ss=79389&oh=00_AQWv2lj5Jo6nuS863IKQPYnXUVhTIMjqSE91FrZO0bPP0A&oe=6B18EF6D",
+   "image": "https://scontent-iad3-2.xx.fbcdn.net/v/t15.5256-10/755867915_2236356793576228_7363731188607789367_n.jpg?_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=596eb7&_nc_ohc=huDXwN8jmrEQ7kNvwG4PAsK&_nc_oc=AdoB95Z1UMdHosl4Io5Z1xUTItir9PxVvIdrOUnTE2zL95JjQzPec1oRQlY9pkuN3Gk&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&_nc_gid=sE3W8bYYEC7n348CQxfj4Q&_nc_ss=79389&oh=00_AQXQW89WDTnHqi8sX5weTp3z32TXzbXJhdnTGkHsjElC4g&oe=6B19982D",
    "image_alt": "405K views · 4.2K reactions | JIM Sabah Nafi Depot Tahanan Sesak, Warga Filipina Mati  #MGFlash \n\nKatanya, semua tahanan warganegara Filipina yang ditempatkan di Depot Tahanan Imigresen Sabah berada dalam keadaan baik sementara menunggu proses penghantaran pulang ke negara asal. \n\n#malaysiagazette #depottahananimigeresen | Malaysia Gazette",
    "enriched": "nobody",
    "enriched_v": 3,
@@ -6806,7 +6806,7 @@
    "title_ja": "マレーシア国際人道支援機関（MHO）は政府に対し、サバ州の無国籍者専用の身分証明書を直ちに作成し、無国籍者が社会から疎外され続けることを防ぐよう要請した。",
    "first_seen": "2026-10-09T18:28:03Z",
    "url_real": "https://www.facebook.com/MalaysiaGazette/posts/pertubuhan-kemanusiaan-masyarakat-antarabangsa-malaysia-mho-menggesa-kerajaan-se/1512165217621511/",
-   "image": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.99422-6/728819957_27245781978365036_6367236425848268632_n.png?stp=dst-jpg_tt6&cstp=mx1200x1500&ctp=p600x600&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=cae128&_nc_ohc=ihQLXmilWtkQ7kNvwGMiBiE&_nc_oc=AdqGUYBnlFMYhFSGh4zjo_tHay4558FMwM05pcnB-q-MQOC2itcaRWJYHp0_G4bP-L0&_nc_zt=14&_nc_ht=scontent-sea5-1.xx&_nc_gid=wE_YEN7MzlhPlpiA53CFYQ&_nc_ss=79389&oh=00_AQVQPMrOkS2a5nAoIhhMKm6tuR3HV6M8vNZw0Pk6EgbjYg&oe=6B18F86F",
+   "image": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.99422-6/728819957_27245781978365036_6367236425848268632_n.png?stp=dst-jpg_tt6&cstp=mx1200x1500&ctp=p600x600&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=cae128&_nc_ohc=ihQLXmilWtkQ7kNvwGyzwoS&_nc_oc=Adr_yrOrtZXzFGv-pNq7OWJa3UiaWFWus2lukAS3i0mBT_dAGbOlG6uYQS-7VyIsHe0&_nc_zt=14&_nc_ht=scontent-iad6-1.xx&_nc_gid=G57tc95ApfyxfoJZGwxbgg&_nc_ss=79389&oh=00_AQWQxdqss_16Rpkv8YlFYrrhufE3OvEx8N9VW5eCmGxiHw&oe=6B19A12F",
    "image_alt": "Malaysia Gazette",
    "enriched": "nobody",
    "enriched_v": 3,
@@ -7540,7 +7540,7 @@
    "date": "2026-06-09T07:00:00Z",
    "lang": "ms",
    "origin": "news",
-   "query": "pelarian Sabah",
+   "query": "MyKAS OR IMM13 Sabah",
    "id": "f9b143804ae2",
    "tags": [
     "市民権"
@@ -7620,6 +7620,7 @@
    "enriched": "ok",
    "enriched_v": 3,
    "body": "The IMM13 issue has been a long-standing concern for the citizens and residents of Sabah. This document relates to a special pass issued to Filipino refugees who fled to Sabah during the late 1970s. Over the years, as the socio-political landscape evolved, the IMM13 pass holders have found themselves in a legal and administrative limbo, facing uncertainties about their status and future in Sabah.\n\nThe consequences of ignoring this issue are significant. Firstly, unresolved immigration status contributes to the strain on Sabah's public resources, including health care and education systems, which are already under pressure to serve the needs of their growing population. Furthermore, the lack of legal clarity endangers effective governance and sustainable development in the region, as thousands of residents live under the constant threat of deportation or statelessness.\n\nMoreover, the prolonged existence of such unresolved matters erodes public trust in the legal and administrative systems of Sabah. It also poses potential challenges to international relations, particularly with neighbouring countries like the Philippines, affecting peace and cooperation in the region.\n\nTo address this critical issue, we urge the relevant authorities to undertake a comprehensive review of the policies surrounding IMM13 holders. This should include a transparent and fair process that offers a clear path to either regularisation of status or repatriation in line with international human rights standards. Additionally, a multi-stakeholder approach involving government officials, legal experts, community leaders, and representatives from the IMM13 community is crucial to develop effective solutions that accommodate both the needs of the state and the rights of the individuals involved.\n\nImmediate action is necessary not only to clear the backlog but to ensure the human rights of all people residing in Sabah are safeguarded. Failure to act not only risks further strain on limited resources but also ignores a matter central to the fabric of Sabah's diverse communities.\n\nWe call upon the government to prioritize the review and resolution of the IMM13 issue. It is time for decisive action to bring about lasting change and security for all residents of Sabah. Sign this petition to urge a fair and timely resolution.",
+   "body_ja": "IMM13 問題は、サバ州の国民と住民にとって長年の懸案事項でした。この文書は、1970 年代後半にサバ州に逃れたフィリピン難民に発行された特別パスに関するものです。長年にわたり、社会政治的状況が進化するにつれて、IMM13パス所有者は法的および行政上の行き詰まりに気づき、サバ州での自分たちの地位と将来に関する不確実性に直面しています。\n\nこの問題を無視した場合の結果は重大です。第一に、未解決の移民ステータスは、医療制度や教育制度を含むサバ州の公的資源に負担を与えており、これらの制度は増加する人口のニーズに応えるためにすでにプレッシャーにさらされている。さらに、何千人もの住民が強制送還や無国籍の絶え間ない脅威の下で生活しているため、法的明確性の欠如により、この地域の効果的な統治と持続可能な開発が危険にさらされています。\n\nさらに、このような未解決問題が長期にわたって存在することは、サバ州の法制度および行政制度に対する国民の信頼を損なうものである。また、これは国際関係、特にフィリピンのような近隣諸国との関係に潜在的な課題をもたらし、地域の平和と協力に影響を及ぼします。\n\nこの重大な問題に対処するために、私たちは関係当局に対し、IMM13保有者を取り巻く政策の包括的な見直しに着手するよう要請します。これには、国際人権基準に沿った地位の正規化または本国送還への明確な道筋を提供する透明かつ公正なプロセスが含まれるべきである。さらに、国のニーズと関係者の権利の両方に対応する効果的なソリューションを開発するには、政府関係者、法律専門家、コミュニティのリーダー、IMM13 コミュニティの代表者が関与するマルチステークホルダーのアプローチが不可欠です。\n\n未処理の課題を解決するだけでなく、サバ州に住むすべての人々の人権が確実に守られるようにするためには、即時の行動が必要です。行動を起こさなければ、限られた資源にさらなる負担がかかるリスクがあるだけでなく、サバ州の多様なコミュニティの構造の中心となる問題を無視することにもなる。\n\n我々は政府に対し、IMM13問題の検討と解決を優先するよう求める。サバ州のすべての住民に永続的な変化と安全をもたらすために、断固とした行動をとるべき時が来ています。公正かつタイムリーな解決を促すために、この嘆願書に署名してください。",
    "summary_ja2": "IMM13 問題は、サバ州の国民と住民にとって長年の懸案事項でした。さらに、国のニーズと関係者の権利の両方に対応する効果的なソリューションを開発するには、政府関係者、法律専門家、コミュニティのリーダー、IMM13 コミュニティの代表者が関与するマルチステークホルダーのアプローチが不可欠です。",
    "summary_ja": "サバ州のIMM13保有者に即時行動を要求する。彼らをフィリピンに送り返してください！",
    "impact": 3,
@@ -7630,8 +7631,7 @@
     "医療アクセス",
     "難民・UNHCR"
    ],
-   "figures": [],
-   "body_ja": "IMM13 問題は、サバ州の国民と住民にとって長年の懸案事項でした。この文書は、1970 年代後半にサバ州に逃れたフィリピン難民に発行された特別パスに関するものです。長年にわたり、社会政治的状況が進化するにつれて、IMM13パス所有者は法的および行政上の行き詰まりに気づき、サバ州での自分たちの地位と将来に関する不確実性に直面しています。\n\nこの問題を無視した場合の結果は重大です。第一に、未解決の移民ステータスは、医療制度や教育制度を含むサバ州の公的資源に負担を与えており、これらの制度は増加する人口のニーズに応えるためにすでにプレッシャーにさらされている。さらに、何千人もの住民が強制送還や無国籍の絶え間ない脅威の下で生活しているため、法的明確性の欠如により、この地域の効果的な統治と持続可能な開発が危険にさらされています。\n\nさらに、このような未解決問題が長期にわたって存在することは、サバ州の法制度および行政制度に対する国民の信頼を損なうものである。また、これは国際関係、特にフィリピンのような近隣諸国との関係に潜在的な課題をもたらし、地域の平和と協力に影響を及ぼします。\n\nこの重大な問題に対処するために、私たちは関係当局に対し、IMM13保有者を取り巻く政策の包括的な見直しに着手するよう要請します。これには、国際人権基準に沿った地位の正規化または本国送還への明確な道筋を提供する透明かつ公正なプロセスが含まれるべきである。さらに、国のニーズと関係者の権利の両方に対応する効果的なソリューションを開発するには、政府関係者、法律専門家、コミュニティのリーダー、IMM13 コミュニティの代表者が関与するマルチステークホルダーのアプローチが不可欠です。\n\n未処理の課題を解決するだけでなく、サバ州に住むすべての人々の人権が確実に守られるようにするためには、即時の行動が必要です。行動を起こさなければ、限られた資源にさらなる負担がかかるリスクがあるだけでなく、サバ州の多様なコミュニティの構造の中心となる問題を無視することにもなる。\n\n我々は政府に対し、IMM13問題の検討と解決を優先するよう求める。サバ州のすべての住民に永続的な変化と安全をもたらすために、断固とした行動をとるべき時が来ています。公正かつタイムリーな解決を促すために、この嘆願書に署名してください。"
+   "figures": []
   },
   {
    "title": "Parliamentary symposium to spotlight Sabah's stateless children",
@@ -12246,5 +12246,5 @@
    "figures": []
   }
  ],
- "enriched_at": "2026-12-04T21:08:16Z"
+ "enriched_at": "2026-12-05T08:17:34Z"
 }
