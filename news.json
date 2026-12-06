@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-05T20:48:30Z",
- "count": 331,
+ "updated": "2026-12-06T07:59:59Z",
+ "count": 332,
  "tags": {
-  "入管・摘発": 219,
+  "入管・摘発": 220,
   "市民権": 41,
   "無国籍": 32,
   "難民": 24,
@@ -17,7 +17,7 @@
  "sources": {
   "TV Sabah News": 54,
   "Sabah Media": 47,
-  "Daily Express Malaysia": 28,
+  "Daily Express Malaysia": 29,
   "The Star": 18,
   "NST Online": 16,
   "sabahnews.com.my": 15,
@@ -241,6 +241,37 @@
    "figures": []
   },
   {
+   "title": "Home Ministry: Refugee card holders barred from entering Sabah, Sarawak and Labuan",
+   "summary": "Under new system, cardholders only permitted to stay in the state they’re registered.",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNX1FVanNCOFlCbU81VWxwZjZPRHNJRURaTUxrelo2Ry1zSVBvLVBXaG5VRVZPV0Vra0wtcjgxUVdKUDRjRTJjT1ktX0lPYXFIZEd0cUtwenJ2NXAxY2tVbWdBb3lYenhmYUlucGxLUDFQdjF3UkdBbFplVDVvdnFKYkJ2Nm5CZXhUbmJVN0hFT1VfdzhLMUhaZDRfeERuWjN0SlhxZ1c1NGl2SXp6dWFvYnhIeFV3UGJLaFNpN2V3?oc=5",
+   "source": "Malaysiakini",
+   "date": "2026-11-20T08:00:00Z",
+   "lang": "en",
+   "origin": "news",
+   "query": "Sabah refugee",
+   "id": "eae22f705a9f",
+   "tags": [
+    "難民",
+    "政策・政治"
+   ],
+   "title_ja": "内務省：難民カード保持者はサバ州、サラワク州、ラブアン島への入国を禁止",
+   "first_seen": "2026-11-20T20:39:06Z",
+   "url_real": "https://www.malaysiakini.com/news/889501-home-ministry-refugee-card-holders-barred-from-entering-sabah-sarawak-and-labuan",
+   "image": "https://s.malaysiakini.com/i/d36KHZ-BBLXosV0whdOZEC5JXRg=/1200x0/filters:strip_exif()/file/1333/a2fc3c9726bfbc53cc1c75d0074d850f.jpeg",
+   "site_name": "Malaysiakini",
+   "enriched": "ok",
+   "enriched_v": 3,
+   "body": "Holders of the Refugee Registration Document (DPP) card, which the government began issuing on Jan 1, are barred from entering Sabah, Sarawak and the Federal Territory of Labuan.\n\nIn a written reply on Parliament's official website, the Home Ministry said cardholders, who are issued a Special Pass under Rule 14 of the Immigration Regulations 1963, are only permitted to remain in the state where they are registered.\n\nThe ministry said any movement to other states requires written approval from the respective state immigration director.\n\nAccording to the ministry, the DPP programme was introduced to gradually take over the refugee registration function from the United Nations High Commissioner for Refugees (UNHCR).",
+   "body_ja": "政府が1月1日に発行を開始した難民登録文書（DPP）カードの所持者は、サバ州、サラワク州、ラブアン連邦直轄領への入国が禁止されている。\n\n内務省は議会の公式ウェブサイトに掲載された書面による回答で、1963年の移民規則第14規則に基づいて特別パスが発行されたカード所有者は、登録されている州にのみ滞在することが許可されると述べた。\n\n同省は、他州への移動には各州の入国管理局長の書面による承認が必要だと述べた。\n\n同省によると、DPPプログラムは国連難民高等弁務官事務所（UNHCR）の難民登録機能を段階的に引き継ぐために導入された。",
+   "summary_ja2": "政府が1月1日に発行を開始した難民登録文書（DPP）カードの所持者は、サバ州、サラワク州、ラブアン連邦直轄領への入国が禁止されている。内務省は議会の公式ウェブサイトに掲載された書面による回答で、1963年の移民規則第14規則に基づいて特別パスが発行されたカード所有者は、登録されている州にのみ滞在することが許可されると述べた。同省は、他州への移動には各州の入国管理局長の書面による承認が必要だと述べた。",
+   "summary_ja": "新しいシステムでは、カード所有者は登録されている州にのみ滞在することが許可されます。",
+   "impact": 4,
+   "issues": [
+    "難民・UNHCR"
+   ],
+   "figures": []
+  },
+  {
    "title": "Refugee cardholders face entry ban to S’wak, Sabah and Labuan",
    "summary": "By DayakDaily Team KUALA LUMPUR, Nov 20: Holders of the Refugee Registration Document (DPP) Card face an entry ban to Sarawak, Sabah and the Federal Territory of Labuan under movement restrictions …",
    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNcGVTWHgtMGFieFZnT1JXSjdFZERkeE5WYUJ5UEM0Y0czYVVxR0NjX3dwdkFtUHBldWg0QkZvN0xXNHpBNVU2dW1GRjI3Z0pjaGY3VS1GeVg3eUtxOEVOZ0hyanlxMnFhVk0yZEthSlNxTFJqN1EzS05oMnRleEY4d0xGNWF0YS02U0FR?oc=5",
@@ -426,37 +457,6 @@
    "impact": 4,
    "issues": [
     "摘発・収容・送還",
-    "難民・UNHCR"
-   ],
-   "figures": []
-  },
-  {
-   "title": "Home Ministry: Refugee card holders barred from entering Sabah, Sarawak and Labuan",
-   "summary": "Under new system, cardholders only permitted to stay in the state they’re registered.",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNX1FVanNCOFlCbU81VWxwZjZPRHNJRURaTUxrelo2Ry1zSVBvLVBXaG5VRVZPV0Vra0wtcjgxUVdKUDRjRTJjT1ktX0lPYXFIZEd0cUtwenJ2NXAxY2tVbWdBb3lYenhmYUlucGxLUDFQdjF3UkdBbFplVDVvdnFKYkJ2Nm5CZXhUbmJVN0hFT1VfdzhLMUhaZDRfeERuWjN0SlhxZ1c1NGl2SXp6dWFvYnhIeFV3UGJLaFNpN2V3?oc=5",
-   "source": "Malaysiakini",
-   "date": "2026-11-20T04:45:00Z",
-   "lang": "en",
-   "origin": "news",
-   "query": "Sabah refugee",
-   "id": "eae22f705a9f",
-   "tags": [
-    "難民",
-    "政策・政治"
-   ],
-   "title_ja": "内務省：難民カード保持者はサバ州、サラワク州、ラブアン島への入国を禁止",
-   "first_seen": "2026-11-20T20:39:06Z",
-   "url_real": "https://www.malaysiakini.com/news/889501-home-ministry-refugee-card-holders-barred-from-entering-sabah-sarawak-and-labuan",
-   "image": "https://s.malaysiakini.com/i/d36KHZ-BBLXosV0whdOZEC5JXRg=/1200x0/filters:strip_exif()/file/1333/a2fc3c9726bfbc53cc1c75d0074d850f.jpeg",
-   "site_name": "Malaysiakini",
-   "enriched": "ok",
-   "enriched_v": 3,
-   "body": "Holders of the Refugee Registration Document (DPP) card, which the government began issuing on Jan 1, are barred from entering Sabah, Sarawak and the Federal Territory of Labuan.\n\nIn a written reply on Parliament's official website, the Home Ministry said cardholders, who are issued a Special Pass under Rule 14 of the Immigration Regulations 1963, are only permitted to remain in the state where they are registered.\n\nThe ministry said any movement to other states requires written approval from the respective state immigration director.\n\nAccording to the ministry, the DPP programme was introduced to gradually take over the refugee registration function from the United Nations High Commissioner for Refugees (UNHCR).",
-   "body_ja": "政府が1月1日に発行を開始した難民登録文書（DPP）カードの所持者は、サバ州、サラワク州、ラブアン連邦直轄領への入国が禁止されている。\n\n内務省は議会の公式ウェブサイトに掲載された書面による回答で、1963年の移民規則第14規則に基づいて特別パスが発行されたカード所有者は、登録されている州にのみ滞在することが許可されると述べた。\n\n同省は、他州への移動には各州の入国管理局長の書面による承認が必要だと述べた。\n\n同省によると、DPPプログラムは国連難民高等弁務官事務所（UNHCR）の難民登録機能を段階的に引き継ぐために導入された。",
-   "summary_ja2": "政府が1月1日に発行を開始した難民登録文書（DPP）カードの所持者は、サバ州、サラワク州、ラブアン連邦直轄領への入国が禁止されている。内務省は議会の公式ウェブサイトに掲載された書面による回答で、1963年の移民規則第14規則に基づいて特別パスが発行されたカード所有者は、登録されている州にのみ滞在することが許可されると述べた。同省は、他州への移動には各州の入国管理局長の書面による承認が必要だと述べた。",
-   "summary_ja": "新しいシステムでは、カード所有者は登録されている州にのみ滞在することが許可されます。",
-   "impact": 4,
-   "issues": [
     "難民・UNHCR"
    ],
    "figures": []
@@ -5289,7 +5289,7 @@
    "title_ja": "サバ州入国管理局（JIM）は、過密な収容施設とサバ州のフィリピン国民の死亡に関するソーシャルメディアでのウイルスの主張に関して、正式に否定を発表した。報道は、出回っている画像がジム・サバからのものではないことを明らかにしている",
    "first_seen": "2026-08-30T21:24:05Z",
    "url_real": "https://www.facebook.com/MalaysiaGazette/videos/jim-sabah-nafi-depot-tahanan-sesak-warga-filipina-mati-mgflash-katanya-semua-tah/1569617291421160/",
-   "image": "https://scontent-sea5-1.xx.fbcdn.net/v/t15.5256-10/755867915_2236356793576228_7363731188607789367_n.jpg?_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=596eb7&_nc_ohc=huDXwN8jmrEQ7kNvwF2SB9u&_nc_oc=AdqNGVWMomm8Dw4BTuxtHsKO0gv3PpMzaPBu7nNDRPcI_7-qJ0rZWdMHwg7zxIDk4NM&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&_nc_gid=XPN8327BEbc6p2IjfuofwQ&_nc_ss=79389&oh=00_AQX1y1SX5Kp8_qgEPgjyGA9l8KmkV1FjUxbiyGOgIPKXZA&oe=6B1A40ED",
+   "image": "https://scontent-sjc6-1.xx.fbcdn.net/v/t15.5256-10/755867915_2236356793576228_7363731188607789367_n.jpg?_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=596eb7&_nc_ohc=HZFKCEuFW00Q7kNvwFMLMol&_nc_oc=AdqUTgFYXtOIFqN87VhQzKI6zh_xX-Jvqhh-9NQ8rOxLyyYNMHmYCebUaCOXRlQqNvg&_nc_zt=23&_nc_ht=scontent-sjc6-1.xx&_nc_gid=BH8SLSGOvVyy5uV90UPOcQ&_nc_ss=79389&oh=00_AQWMwSgVmUw6b1k9d99cUqfGsbqB7s4emw2eW9hzICcbGQ&oe=6B1AE9AD",
    "image_alt": "405K views · 4.2K reactions | JIM Sabah Nafi Depot Tahanan Sesak, Warga Filipina Mati  #MGFlash \n\nKatanya, semua tahanan warganegara Filipina yang ditempatkan di Depot Tahanan Imigresen Sabah berada dalam keadaan baik sementara menunggu proses penghantaran pulang ke negara asal. \n\n#malaysiagazette #depottahananimigeresen | Malaysia Gazette",
    "enriched": "nobody",
    "enriched_v": 3,
@@ -6806,7 +6806,7 @@
    "title_ja": "マレーシア国際人道支援機関（MHO）は政府に対し、サバ州の無国籍者専用の身分証明書を直ちに作成し、無国籍者が社会から疎外され続けることを防ぐよう要請した。",
    "first_seen": "2026-10-09T18:28:03Z",
    "url_real": "https://www.facebook.com/MalaysiaGazette/posts/pertubuhan-kemanusiaan-masyarakat-antarabangsa-malaysia-mho-menggesa-kerajaan-se/1512165217621511/",
-   "image": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.99422-6/728819957_27245781978365036_6367236425848268632_n.png?stp=dst-jpg_tt6&cstp=mx1200x1500&ctp=p600x600&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=cae128&_nc_ohc=ihQLXmilWtkQ7kNvwHDGX0E&_nc_oc=Adovs2RopKmAIfKTiOT1iyI5BSNh1s1zCsIOdq51yuKs0uh30mFCkQRxH1dC64QQISE&_nc_zt=14&_nc_ht=scontent-sea5-1.xx&_nc_gid=7AKyUOco04oolnMKwbLUFA&_nc_ss=79389&oh=00_AQU7BXfhOxhsLmqvdDUDzFRdrp3QVREgwH10NCP6n4tGOw&oe=6B1A49EF",
+   "image": "https://scontent-sjc3-1.xx.fbcdn.net/v/t39.99422-6/728819957_27245781978365036_6367236425848268632_n.png?stp=dst-jpg_tt6&cstp=mx1200x1500&ctp=p600x600&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=cae128&_nc_ohc=ihQLXmilWtkQ7kNvwFQp1tz&_nc_oc=Adp0AfFJyZ1x9MXvFkWNbVnkxSLtMEwNbm8XL0qMYsjyrloYthjGzCy-V4zERwh8_wQ&_nc_zt=14&_nc_ht=scontent-sjc3-1.xx&_nc_gid=GlaYCi5S6Pfqb5wDjZSTvg&_nc_ss=79389&oh=00_AQVkLk3uDonBPTUkpzz0eowZ8OG8S44CmIpTL5HDlcnCCA&oe=6B1AF2AF",
    "image_alt": "Malaysia Gazette",
    "enriched": "nobody",
    "enriched_v": 3,
@@ -7194,7 +7194,7 @@
    "title_ja": "IMM13: サバ州と未だ解決されていない50年前のスキャンダル",
    "first_seen": "2026-09-18T05:02:32Z",
    "url_real": "https://www.youtube.com/watch?v=pbftxPKPDSk",
-   "enriched": "nobody",
+   "enriched": "thin",
    "enriched_v": 3,
    "summary_ja2": "YouTube でお気に入りの動画や音楽を楽しみ、オリジナルのコンテンツをアップロードして友だちや家族、世界中の人たちと共有しましょう。",
    "summary_ja": "YouTube でお気に入りの動画や音楽を楽しみ、オリジナルのコンテンツをアップロードして友だちや家族、世界中の人たちと共有しましょう。",
@@ -7965,11 +7965,11 @@
    "date": "2026-05-26T07:00:00Z",
    "lang": "ms",
    "origin": "news",
-   "query": "Sabah tanpa kewarganegaraan",
+   "query": "MyKAS OR IMM13 Sabah",
    "id": "6e262ee6d7be",
    "tags": [
-    "市民権",
-    "無国籍"
+    "無国籍",
+    "市民権"
    ],
    "title_ja": "無国籍問題、MyKAS提案には早急な対応が必要",
    "first_seen": "2026-08-09T01:55:15Z",
@@ -11556,6 +11556,31 @@
    "figures": []
   },
   {
+   "title": "Illegals hide in Tawau house ceiling to avoid detention",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOMjJORTVfbzR0b1V5aXV5a2UtT3dGV25lQWZ1WDhWQjA4ZTZmakNLVnlyTGRPXzgzbXNjdWhldW9WTTk3bTJiaHR4c3hCZHBzV0gyMEQxMldCVVppdE1zenlWaG93Vl9tMVp1b2R4cVlxejRjYWZlZW9MNGM1d2c4RHc2aFdPMmplWmh3dWhvUTk2T3dmcHJoeHMyVXdYVDU3alE?oc=5",
+   "source": "Daily Express Malaysia",
+   "date": "2025-12-12T08:00:00Z",
+   "lang": "en",
+   "origin": "news",
+   "query": "Sabah immigration detention OR deportation",
+   "id": "49522895391a",
+   "tags": [
+    "入管・摘発"
+   ],
+   "title_ja": "不法滞在者たちは拘束を避けるためにタワウの家の天井に隠れる",
+   "summary_ja": "",
+   "first_seen": "2026-12-06T07:59:58Z",
+   "impact": 1,
+   "issues": [
+    "摘発・収容・送還"
+   ],
+   "figures": [],
+   "url_real": "https://www.dailyexpress.com.my/news/272312/illegals-hide-in-tawau-house-ceiling-to-avoid-detention/",
+   "enriched": "blocked",
+   "enriched_v": 3
+  },
+  {
    "title": "Hak kanak-kanak tanpa dokumen terjamin, permohonan MyKas masih dibuka",
    "summary": "KUALA LUMPUR, 11 Disember – Isu kanak-kanak warganegara tanpa dokumen dan anak tidak sah taraf menjadi fokus Kementerian Dalam Negeri bagi memastikan hak mereka diiktiraf secara sah.",
    "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOcTJOaDA1WF90QmJJcVROaXhaZncwR3V2aWNlUmxla25qU1huaXVpUk84X0plWXdSb21OUU8wc2I5NHFGWUhEeDZDcmtVcWNPUUx0aFMyb2w3SWNqcXNOZjcybzdLVEZnV0Ezc3U2VjFPeFJuZml3SWFIc0xIUm1yZUlJZGFGLW41RFVYbWRyd2NCOGlCQ2lwQUVTVjI3QjhMbXB2RV85M1NjNlpOc1pUbTdZdi1UeVI0M2p0a2VMQ2QtZ2FsNjZ6bXhvcEFWTDlCdHVxLXNPYklLUTNG?oc=5",
@@ -12248,5 +12273,5 @@
    "figures": []
   }
  ],
- "enriched_at": "2026-12-05T20:50:59Z"
+ "enriched_at": "2026-12-06T08:03:03Z"
 }
