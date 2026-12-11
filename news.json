@@ -1,39 +1,40 @@
 {
- "updated": "2026-12-10T23:20:30Z",
- "count": 336,
+ "updated": "2026-12-11T15:36:17Z",
+ "count": 342,
  "tags": {
-  "入管・摘発": 220,
-  "市民権": 42,
-  "無国籍": 36,
+  "入管・摘発": 223,
+  "市民権": 45,
+  "無国籍": 39,
+  "子ども": 24,
   "難民": 24,
-  "子ども": 22,
   "政策・政治": 20,
+  "人権・NGO": 11,
   "バジャウ": 11,
-  "人権・NGO": 8,
   "医療・福祉": 7,
   "ロヒンギャ": 4,
   "教育": 3
  },
  "sources": {
-  "TV Sabah News": 54,
+  "TV Sabah News": 56,
   "Sabah Media": 47,
   "Daily Express Malaysia": 29,
   "The Star": 20,
   "NST Online": 17,
   "sabahnews.com.my": 15,
   "Borneo Post": 11,
-  "Berita Harian": 9,
+  "Berita Harian": 10,
   "Jesselton Times": 8,
   "Astro Awani": 8,
   "Malay Mail": 7,
   "sabahnewstoday.net": 7,
+  "THE MALAYSIA PRESS": 6,
   "Free Malaysia Today": 6,
   "Malaysiakini": 5,
   "Saluran 122": 5,
+  "Bernama": 5,
   "Sayang Sabah": 5,
-  "THE MALAYSIA PRESS": 5,
   "Portal Berita RTM": 5,
-  "Bernama": 4,
+  "Buletin TV3": 4,
   "MalaysiaGazette": 4,
   "tvsabahnews.com": 4,
   "Harian Metro": 4,
@@ -41,26 +42,24 @@
   "Newswav": 3,
   "Sabah Kini2": 3,
   "Nabalu News": 3,
-  "Buletin TV3": 3,
+  "Sinar Harian": 2,
   "Warta Oriental": 2,
   "The Sun Malaysia": 2,
-  "The Edge Malaysia": 2,
+  "BusinessMirror": 2,
   "Sabah News": 2,
   "Utusan Malaysia": 2,
   "Utusan Borneo": 2,
   "PressReader": 2,
   "The Vibes": 2,
+  "The Edge Malaysia": 1,
   "DayakDaily": 1,
   "Head Topics": 1,
-  "bernama": 1,
-  "BusinessMirror": 1,
   "Inquirer.net": 1,
   "UNHCR - The UN Refugee Agency": 1,
   "Times Kuwait": 1,
   "Borneo Bulletin": 1,
   "Borneo Daily Bulletin": 1,
   "Malaysia-China Insight": 1,
-  "Sinar Harian": 1,
   "Nikkei Asia": 1,
   "AFP Fact Check": 1,
   "facebook.com": 1,
@@ -78,6 +77,175 @@
  },
  "items": [
   {
+   "title": "SUHAKAM sokong jawatankuasa khas tangani isu tanpa kewarganegaraan di Sabah",
+   "summary": "SHAH ALAM – Cadangan penubuhan Jawatankuasa Pilihan Khas Dwipartisan Dewan Undangan Negeri (DUN) Sabah bagi menangani isu tanpa kewarganegaraan dan...",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNOS1jY3hPd3ExUWdHVmxySThaems5OGJHTzNYaWhfeXFOMGVnWjJCdnVkQl80VWxMdDludmd5d25PY1dxbndvbHZVbGFBaEE2Z25CcWpsYURseWg2Z201dWZlN2ZRNFZoemJJMnFxcG1wWUx3ZGpkT3cwVnFRSnlZZE95MVlXSmh3N1JqNGFHZ0h6S2ZBN1V0Z2JPODBiMzZOVDZMTjQ2Z29xTllLZkRTbFlUQzdSRk1yZUs1WkVZWjdhNUQ4WGJCVzFGNEg4TEVQVEJF0gFcQVVfeXFMUE5TOUU3UG55VTRSWTFRQWtOTnE0TDFRZElDaG5mWDRaZWgwNzI4VXlVclN2aE0zOWJUb183U0hwWktra2ZkQ3FrY3hTYWNrNkF1QS12VVN5THZfTU8?oc=5",
+   "source": "Sinar Harian",
+   "date": "2026-12-11T12:35:00Z",
+   "lang": "ms",
+   "origin": "news",
+   "query": "Sabah tanpa kewarganegaraan",
+   "id": "d2bd05fe02b1",
+   "tags": [
+    "人権・NGO",
+    "市民権",
+    "無国籍"
+   ],
+   "title_ja": "スハカムはサバ州の無国籍問題に対処する特別委員会を支持",
+   "summary_ja": "シャー・アラム - 無国籍と問題に対処するサバ州立法議会（DUN）の超党派特別特別委員会の設立案。",
+   "first_seen": "2026-12-11T15:36:06Z",
+   "impact": 3,
+   "issues": [
+    "市民権の申請",
+    "教育アクセス",
+    "医療アクセス"
+   ],
+   "figures": [],
+   "url_real": "https://www.sinarharian.com.my/article/808332/berita/nasional/suhakam-sokong-jawatankuasa-khas-tangani-isu-tanpa-kewarganegaraan-di-sabah",
+   "image": "https://www.sinarharian.com.my/uploads/images/2026/12/11/3739890.webp",
+   "site_name": "Sinar Harian",
+   "body": "SHAH ALAM – Cadangan penubuhan Jawatankuasa Pilihan Khas Dwipartisan Dewan Undangan Negeri (DUN) Sabah bagi menangani isu tanpa kewarganegaraan dan masalah dokumentasi disambut baik Suruhanjaya Hak Asasi Manusia Malaysia (SUHAKAM) sebagai langkah konstruktif ke arah mencari penyelesaian terhadap masalah berlarutan di negeri itu.\n\nSUHAKAM menerusi kenyataan pada Jumaat berkata, inisiatif Kerajaan Negeri Sabah itu memerlukan komitmen berterusan, kerjasama rentas parti serta penyelarasan bersepadu bagi memastikan usaha menangani isu berkenaan dapat dilaksanakan secara berkesan.\n\n\"SUHAKAM menyambut baik inisiatif berkenaan dan kami mengiktiraf kepentingan menjadikan dapatan Suruhanjaya Siasatan Diraja (RCI) mengenai Pendatang Asing di Sabah yang didedahkan kepada umum pada 2014 sebagai asas kepada usaha berkenaan.\n\n\"Jawatankuasa yang dicadangkan itu membuka peluang untuk meneliti semula syor berkenaan dan mempertimbangkan langkah praktikal bagi melaksanakannya, selain memperkukuh usaha sedia ada menerusi pendekatan lebih terselaras dan inklusif,\" menurut kenyataan itu.\n\nSUHAKAM memaklumkan, pihaknya secara konsisten mengadakan sesi libat urus dengan pelbagai pihak berkepentingan berhubung isu tanpa kewarganegaraan dan cabaran dokumentasi di Sabah.\n\nMenurut suruhanjaya itu, pihaknya menganjurkan Kolokium Isu Identiti di Sabah pada November 2024 yang menghimpunkan pembuat dasar, wakil masyarakat, pertubuhan masyarakat sivil serta pihak berkepentingan lain.\n\n\"Perbincangan dalam kolokium itu merangkumi aspek dasar dan kepimpinan, pengalaman hidup individu terjejas, usaha yang diterajui komuniti serta langkah praktikal bagi menangani cabaran berkenaan.\n\n\"Laporan kolokium itu mengesyorkan pendekatan menyeluruh tanpa mengira fahaman politik, penambahbaikan data dan penyelidikan, peningkatan kesedaran awam serta laluan lebih jelas bagi mendapatkan dokumentasi.\n\n\"Kami berharap dapatan dan syor daripada kolokium itu turut dijadikan rujukan oleh jawatankuasa yang dicadangkan berkenaan,\" menurut kenyataan itu.\n\nDalam pada itu, SUHAKAM menegaskan bahawa masalah dokumentasi yang tidak diselesaikan boleh menjejaskan akses individu terlibat kepada pendidikan, penjagaan kesihatan, pekerjaan serta perkhidmatan asas lain.\n\nMenurutnya, kanak-kanak merupakan antara golongan yang paling terkesan apabila masalah berkenaan menjejaskan pendidikan, kesejahteraan dan peluang masa depan mereka.\n\n\"Kanak-kanak khususnya terkesan apabila pendidikan, kesejahteraan dan peluang masa depan mereka terjejas akibat masalah berkenaan.\n\n\"Sehubungan itu, SUHAKAM menegaskan bahawa sebarang tindakan perlu dilaksanakan secara adil, tanpa diskriminasi serta mengambil kira keadaan dan pengalaman hidup individu yang terjejas.\n\n\"Kepentingan terbaik kanak-kanak juga perlu diberikan perhatian khusus,\" menurut kenyataan itu.\n\nSehubungan itu, SUHAKAM berharap jawatankuasa khas yang dicadangkan dapat menyediakan ruang kepada komuniti terjejas, pertubuhan masyarakat sivil dan pihak berkepentingan lain untuk menyumbangkan pandangan dalam perbincangan serta usaha mencari penyelesaian.\n\nSuruhanjaya itu turut menekankan kepentingan pendekatan berasaskan data dan penyelidikan yang boleh dipercayai, selain penyelarasan berkesan antara agensi kerajaan berkaitan.\n\nMenurutnya, pendekatan berkenaan perlu mengambil kira keadaan dan keperluan berbeza setiap individu yang terjejas akibat masalah tanpa kewarganegaraan dan dokumentasi.\n\n\"Penglibatan bermakna komuniti terjejas juga penting bagi memastikan penyelesaian yang dicadangkan bersifat praktikal, mampan dan mengambil kira realiti di lapangan.\n\n\"Kami bersedia menawarkan kepakaran bebas, dapatan penyelidikan dan syornya, selain pengalaman dalam mengadakan libat urus dengan komuniti terjejas serta pihak berkepentingan berkaitan bagi menyokong tugas jawatankuasa yang dicadangkan itu selaras dengan mandat statutori suruhanjaya berkenaan,\" menurut kenyataan itu.",
+   "body_ja": "シャー・アラム - 無国籍と文書問題に対処するため、サバ州立法議会（DUN）の超党派特別委員会を設置するという提案は、マレーシア人権委員会（SUHAKAM）によって、州内に残る問題の解決策を見出すための建設的な一歩として歓迎された。\n\nスハカム氏は金曜の声明で、サバ州政府の取り組みには、この問題に対処する取り組みを効果的に実施できるよう、継続的な取り組み、党派を超えた協力、総合的な調整が必要であると述べた。\n\n「スハカムはこの取り組みを歓迎しており、2014年に公表されたサバ州の外国人移民に関する王立調査委員会（RCI）の調査結果を取り組みの基礎とする重要性を認識している。\n\n声明によると、「提案された委員会は、より調整的で包括的なアプローチを通じて既存の取り組みを強化するだけでなく、勧告を再検討し、それを実行するための実際的な措置を検討する機会を開く」としている。\n\nスハカム氏は、同党がサバ州での無国籍と文書化の問題に関してさまざまな利害関係者との会合を一貫して開催していると報告した。\n\n同委員会によると、2024年11月に政策立案者、地域社会の代表者、市民社会団体、その他の関係者が集まるアイデンティティ問題コロキウムをサバ州で開催する予定だという。\n\n「コロキウムでの議論には、政策とリーダーシップ、影響を受けた個人の人生経験、コミュニティ主導の取り組み、課題に対処するための実践的なステップなどの側面が含まれていました。\n\n「コロキウムの報告書は、政党に関係なく包括的なアプローチ、データと研究の改善、国民の意識の向上、文書を入手するためのより明確な経路を推奨しています。\n\n声明によると、「コロキウムでの調査結果と勧告も、提案された委員会で参考として活用されることを期待している」としている。\n\nその一方で、SUHAKAM氏は、未解決の文書化の問題は、教育、医療、雇用、その他の基本的なサービスへの関係者のアクセスに影響を与える可能性があると強調した。\n\n同氏によると、問題が教育、福祉、将来の機会に影響を与える場合、子どもたちは最も影響を受けるグループの一つだという。\n\n「この問題によって教育、福祉、将来の機会が影響を受けると、特に子供たちが影響を受けます。\n\n「この点に関して、スハカム氏は、いかなる行動も差別なく、影響を受けた個人の状況や人生経験を考慮して公正に実行されなければならないと主張する。\n\n声明によると、「子どもの最善の利益にも特別な配慮が払われなければならない」という。\n\nしたがって、SUHAKAMは、提案された特別委員会が、影響を受けるコミュニティ、市民社会団体、その他の利害関係者に、解決策を見つけるための議論や取り組みにおいて意見を提供する場を提供できることを望んでいます。\n\n同委員会はまた、関連政府機関間の効果的な調整に加え、データに基づいたアプローチと信頼できる調査の重要性も強調した。\n\n同氏によると、このアプローチでは、無国籍と文書化の問題の影響を受ける各個人のさまざまな状況とニーズを考慮する必要があるという。\n\n「関与するということは、提案された解決策が実践的で持続可能であり、現場の現実を考慮したものであることを保証するために、影響を受けるコミュニティも重要であることを意味します。\n\n声明によると、「私たちは、独立した専門知識、調査結果、提言に加え、影響を受けた地域社会や関連利害関係者と関わった経験を提供して、委員会の法定任務に沿って提案された委員会の活動を支援する用意がある」としている。",
+   "enriched": "ok",
+   "enriched_v": 3,
+   "summary_ja2": "シャー・アラム - 無国籍と文書問題に対処するため、サバ州立法議会（DUN）の超党派特別委員会を設置するという提案は、マレーシア人権委員会（SUHAKAM）によって、州内に残る問題の解決策を見出すための建設的な一歩として歓迎された。同氏によると、問題が教育、福祉、将来の機会に影響を与える場合、子どもたちは最も影響を受けるグループの一つだという。「この問題によって教育、福祉、将来の機会が影響を受けると、特に子供たちが影響を受けます。"
+  },
+  {
+   "title": "SUHAKAM sokong JPK tangani isu tanpa kewarganegaraan di Sabah",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPTnVkQUxkeFVnMlZuSDRIUXF2aU5UazR2ZU1ad3BLZXJZQ1c3S1ZRMDgyVmhUUmNIS2J0MW5BMGVKWVllZ3NxZ0RJaUVoVDhDWjNya28wRk9Ld1pVbFQ0OWRKUG9wc25aQnFQTV9GWkZXN2toZDZ6YXkwZTBhWmZBWG9iTlRHS1RjUGpXb3VPLVZMOWF2WTRzbnJWeThWUQ?oc=5",
+   "source": "Buletin TV3",
+   "date": "2026-12-11T10:17:28Z",
+   "lang": "ms",
+   "origin": "news",
+   "query": "Sabah tanpa kewarganegaraan",
+   "id": "89c8ef51ca86",
+   "tags": [
+    "人権・NGO",
+    "市民権",
+    "無国籍"
+   ],
+   "title_ja": "スハカムはサバ州の無国籍問題に対処するJPKを支援",
+   "summary_ja": "",
+   "first_seen": "2026-12-11T15:36:06Z",
+   "impact": 3,
+   "issues": [
+    "市民権の申請"
+   ],
+   "figures": [],
+   "url_real": "https://www.buletintv3.my/nasional/suhakam-sokong-jpk-tangani-isu-tanpa-kewarganegaraan-di-sabah/",
+   "enriched": "thin",
+   "enriched_v": 3
+  },
+  {
+   "title": "SUHAKAM sokong penubuhan Jawatankuasa Khas Pilihan tangani isu orang tanpa kewarganegaraan, dokumentasi di Sabah",
+   "summary": "KUALA LUMPUR: Inisiatif penubuhan Jawatankuasa Pilihan Khas (JPK) dwipartisan di bawah Dewan Undangan Negeri (DUN) Sabah mengenai isu orang tanpa kewarganegaraan dan dokumentasi pengenalan diri, satu langkah konstruktif ke arah menangani isu berkenaan yang berlarutan di negeri itu.",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPT1VqcVd3SndiR1JSMklLN3JaVkNEbFJIY2xmN2ZuLVNlM0lfMHVyXzJLV2g1RDZxSmJuSUhXcHVXQV9JMVdNTHFjVUVHXzV4N1l4MWZFV2Y0ZE82V05BSzR0SDkwQjZ6OFoyYzMzYVNQZkNPOEVhMS1fZVlpT2dEeVpRSDVjbUJnWVVZWVVCQ0VHdEhWUE1YX3FXOThDajdKTk5tSC10czh0dUxtcGdhOTdXRVA2UldiM0NtdXhmOW43UTlrR0FySGF6MU9WQUxhSlVMNnVwenTSAcsBQVVfeXFMTlVIN0lrbTg2NnUyVk1lRWt1WGItVDg4dkltNUVyWkFranoyRXBjUF90YWdNX0VNWVpYdE9mSmw5WW8wVTNkRF9kLVF1YTNqcGx0RDdLdmdKV0JzZEx6bndSTkMxbjhxSW9zWjhQRnlla1oyQkpaZzVtV1BqNTBZLWNpOWtmaXdFWGNyMmZrdlpJWHIwamZpZkdvYjd6YnJIVU9XemYxajJmMVB3VndQMmJ3dXlOQzB4WnRaQ2syLWxVTGh5MHQ1NnF4RWM?oc=5",
+   "source": "Berita Harian",
+   "date": "2026-12-11T09:55:30Z",
+   "lang": "ms",
+   "origin": "news",
+   "query": "Sabah tanpa kewarganegaraan",
+   "id": "3efb0b1e5f23",
+   "tags": [
+    "人権・NGO",
+    "市民権",
+    "無国籍"
+   ],
+   "title_ja": "スハカムはサバ州での無国籍者問題や文書化問題に対処するための特別特別委員会の設立を支持する",
+   "summary_ja": "クアラルンプール：無国籍者と身分証明書の問題に関して、サバ州立法議会（DUN）の下に超党派の特別特別委員会（JPK）を設置するという取り組みは、州内で長引く問題に対処するための建設的な一歩である。",
+   "first_seen": "2026-12-11T15:36:06Z",
+   "impact": 4,
+   "issues": [
+    "市民権の申請",
+    "教育アクセス",
+    "医療アクセス"
+   ],
+   "figures": [],
+   "url_real": "https://www.bharian.com.my/berita/nasional/2026/12/1755532/suhakam-sokong-penubuhan-jawatankuasa-khas-pilihan-tangani-isu-orang?source=widget",
+   "image": "https://assets.bharian.com.my/images/articles/BHSOHKANG_BHfield_image_socialmedia.var_1796982928.jpg",
+   "site_name": "Berita Harian",
+   "body": "KUALA LUMPUR: Inisiatif penubuhan Jawatankuasa Pilihan Khas (JPK) dwipartisan di bawah Dewan Undangan Negeri (DUN) Sabah mengenai isu orang tanpa kewarganegaraan dan dokumentasi pengenalan diri, satu langkah konstruktif ke arah menangani isu berkenaan yang berlarutan di negeri itu.\n\nSuruhanjaya Hak Asasi Manusia Malaysia (SUHAKAM) berkata, usaha menangani isu berkenaan perlu mengambil kira keadaan setiap individu yang terkesan serta berpandukan data dan penyelidikan yang boleh dipercayai.\n\nMenurutnya, pendekatan menyeluruh itu penting bagi memastikan penyelesaian yang dilaksanakan bersifat adil, tanpa diskriminasi dan mengambil kira keperluan berbeza setiap individu.\n\n\"Kepentingan mengani hak kanak-kanak juga perlu diberikan perhatian khusus.\n\n\"SUHAKAM turut berharap supaya jawatankuasa itu menyediakan ruang yang bermakna kepada komuniti terkesan, organisasi masyarakat dan pihak berkepentingan yang berkaitan untuk menyuarakan pandangan dan maklum balas,\" katanya dalam kenyataan hari ini.\n\nSUHAKAM berkata, jawatankuasa berkenaan juga perlu melaksanakan libat urus dengan komuniti yang terkesan bagi memastikan penyelesaian yang dicadangkan praktikal, mampan serta mengambil kira realiti di lapangan.\n\n\"SUHAKAM bersedia menyumbang pandangan bebas, berkongsi dapatan penyelidikan dan syor, serta pengalaman dalam melaksanakan libat urus dengan komuniti terkesan dan pihak berkepentingan bagi menyokong jawatankuasa itu,\" katanya.\n\nMenurut SUHAKAM, pihaknya menyambut baik inisiatif berkenaan kerana ia membuka ruang untuk meneliti semula syor Suruhanjaya Siasatan Diraja (RCI) mengenai Pendatang Asing di Sabah yang diumumkan pada 2014, selain mempertimbangkan langkah praktikal bagi pelaksanaannya.\n\nKatanya, penubuhan jawatankuasa itu juga berpotensi memperkukuh usaha sedia ada menerusi pendekatan lebih teratur dan inklusif.\n\n\"SUHAKAM secara konsisten mengadakan libat urus dengan pelbagai pihak berkepentingan berhubung cabaran berkaitan isu orang tanpa kewarganegaraan dan dokumentasi di Sabah.\n\n\"Pada November 2024, SUHAKAM telah menganjurkan Kolokium Mengenai Isu Identiti di Sabah yang menghimpunkan penggubal dasar, wakil masyarakat, organisasi sivil dan pihak berkepentingan lain,\" katanya.\n\nSUHAKAM berkata, perbincangan dalam kolokium itu merangkumi aspek dasar dan kepimpinan, pengalaman sebenar individu terkesan, inisiatif diterajui komuniti serta langkah praktikal bagi menangani cabaran berkenaan.\n\nLaporan kolokium itu turut mengesyorkan pendekatan menyeluruh yang tidak berpihak kepada mana-mana parti, penambahbaikan data dan penyelidikan, peningkatan kesedaran awam serta penjelasan proses mendapatkan dokumentasi.\n\n\"SUHAKAM berharap dapatan dan syor daripada kolokium ini dapat dijadikan rujukan oleh jawatankuasa yang dicadangkan itu.\n\n\"Isu dokumentasi yang tidak dapat diselesaikan boleh menjejaskan akses individu kepada pendidikan, penjagaan kesihatan, pekerjaan dan perkhidmatan asas yang lain.\n\n\"Kanak-kanak adalah antara golongan yang paling terkesan, memandangkan isu ini boleh menjejaskan pendidikan, kesejahteraan dan masa depan mereka,\" katanya.",
+   "body_ja": "クアラルンプール：無国籍者と身分証明書の問題に関して、サバ州立法議会（DUN）の下に超党派の特別特別委員会（JPK）を設置するという取り組みは、州内で長引く問題に対処するための建設的な一歩である。\n\nマレーシア人権委員会（SUHAKAM）は、この問題に対処する取り組みは、影響を受ける各個人の状況を考慮し、信頼できるデータと調査に基づいて行う必要があると述べた。\n\n同氏によれば、実装されるソリューションが公平かつ無差別であることを保証し、各個人の異なるニーズを考慮するためには、包括的なアプローチが重要であるとのことです。\n\n「子どもの権利を守ることの重要性にも特別な注意を払う必要があります。\n\n「SUHAKAM氏はまた、影響を受けた地域社会、地域組織、関係者が意見やフィードバックを表明できる有意義な場を委員会が提供することを望んでいる」と同氏は本日の声明で述べた。\n\nSUHAKAM氏は、提案された解決策が現実的で持続可能であり、現場の現実を考慮したものであることを保証するために、委員会は影響を受けるコミュニティと連携する必要もあると述べた。\n\n「SUHAKAMは、独立した見解を提供し、調査結果や推奨事項を共有するだけでなく、影響を受けたコミュニティや利害関係者と協力して委員会を支援した経験も共有する用意がある」と同氏は述べた。\n\nスハカム氏によると、同党はこのイニシアチブを歓迎している。なぜなら、このイニシアチブは、その実施に向けた実際的な措置を検討することに加え、2014年に発表されたサバ州の外国移民に関する王立調査委員会（RCI）の勧告を再検討する余地を与えるものだからである。\n\n同委員会の設立は、より組織的で包括的なアプローチを通じて既存の取り組みを強化する可能性もある、と同氏は述べた。\n\n「SUHAKAMは、サバ州の無国籍者および文書化の問題に関連する課題に関して、さまざまな関係者と一貫して関与しています。\n\n「2024年11月、スハカムは政策立案者、地域社会の代表者、市民団体、その他の関係者を集めてサバ州でアイデンティティ問題に関するコロキウムを開催した」と同氏は述べた。\n\nスハカム氏は、コロキウムでの議論には、政策とリーダーシップ、影響を受けた個人の実際の経験、コミュニティ主導の取り組み、そして課題に対処するための実践的なステップなどの側面が含まれていたと述べた。\n\nコロキウムの報告書はまた、データと研究を改善し、国民の意識を高め、文書を入手するプロセスを明確にする、包括的な超党派のアプローチを推奨しています。\n\n「SUHAKAMは、このコロキウムからの発見と勧告が提案された委員会の参考として使用できることを望んでいます。\n\n「未解決の文書化問題は、教育、医療、雇用、その他の基本的なサービスへの個人のアクセスに影響を与える可能性があります。\n\n「この問題は子どもたちの教育、福祉、将来に影響を与える可能性があるため、子どもたちは最も影響を受けるグループの一つです」と同氏は述べた。",
+   "enriched": "ok",
+   "enriched_v": 3,
+   "summary_ja2": "クアラルンプール：無国籍者と身分証明書の問題に関して、サバ州立法議会（DUN）の下に超党派の特別特別委員会（JPK）を設置するという取り組みは、州内で長引く問題に対処するための建設的な一歩である。「SUHAKAMは、独立した見解を提供し、調査結果や推奨事項を共有するだけでなく、影響を受けたコミュニティや利害関係者と協力して委員会を支援した経験も共有する用意がある」と同氏は述べた。"
+  },
+  {
+   "title": "274 PATI warga Filipina pulang ke negara asal",
+   "summary": "SANDAKAN - Seramai 274 Pendatang Asing Tanpa Izin (PATI) warga Filipina dipindahkan ke negara asal menerusi laluan laut dari Pelabuhan Sandakan ke Pelabuhan",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOZjZwXzVEenJEQjNCdEd4V0xrckNnUFBpWGd4STBBNUhTV1doNUlHdFhmT2FxSGhmMHBTcUc5VVY3cVU3dHdaVXpVT2NyeUpyQXBLT2VJQ2FvbThNNy16cl9TVmlqazRUcWJwX00xRnZHN1hiMERZVHd3S2YtZjV5cA?oc=5",
+   "source": "THE MALAYSIA PRESS",
+   "date": "2026-12-11T09:04:58Z",
+   "lang": "ms",
+   "origin": "news",
+   "query": "Sabah PATI",
+   "id": "902296235cc4",
+   "tags": [
+    "入管・摘発"
+   ],
+   "title_ja": "274人のPATIフィリピン人が母国に帰国",
+   "summary_ja": "サンダカン - 合計274人のフィリピンの不法移民(PATI)がサンダカン港から港までの海路を経由して出身国に移送された",
+   "first_seen": "2026-12-11T15:36:06Z",
+   "impact": 0,
+   "issues": [
+    "摘発・収容・送還",
+    "労働・雇用"
+   ],
+   "figures": [
+    {
+     "n": 274,
+     "kind": "送還",
+     "raw": "274 PATI"
+    }
+   ],
+   "url_real": "https://themalaysiapress.com/274-pati-warga-filipina-pulang-ke-negara-asal/",
+   "image": "https://themalaysiapress.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-11-at-15.09.19-1.jpeg",
+   "image_alt": "pati",
+   "site_name": "MALAYSIAPRESS.COM",
+   "enriched": "ok",
+   "enriched_v": 3,
+   "body": "SANDAKAN – Seramai 274 Pendatang Asing Tanpa Izin (PATI) warga Filipina dipindahkan ke negara asal menerusi laluan laut dari Pelabuhan Sandakan ke Pelabuhan Zamboanga City, Filipina, pada Khamis. Jabatan Imigresen Malaysia Negeri Sabah (Imigresen Sabah) dalam kenyataan memaklumkan, pemindahan menerusi Siri 7/2026 itu membabitkan tahanan dari Depot Imigresen Sandakan dan Depot Imigresen Tawau. “Daripada jumlah itu, 232 ialah lelaki dewasa, 20 perempuan dewasa, manakala 22 lagi kanak-kanak terdiri daripada 10 lelaki dan 12 perempuan. “Kanak-kanak yang terbabit dalam program berkenaan turut diiringi ibu bapa serta penjaga masing-masing,” menurut kenyataan itu, pada Jumaat.\n\nDalam perkembangan sama, seorang lelaki dewasa warga Pakistan dari Depot Papar dipindahkan melalui udara menerusi penerbangan dari Lapangan Terbang Antarabangsa Kota Kinabalu (KKIA) ke Lapangan Terbang Antarabangsa Kuala Lumpur (KLIA) sebelum meneruskan perjalanan ke Lahore, Pakistan. Sementara itu, pada Rabu, Depot Imigresen 2 Kota Kinabalu melaksanakan pemindahan seorang lelaki dewasa warga China dan seorang perempuan dewasa warga Filipina melalui penerbangan ke negara asal. Menurut Imigresen Sabah, seramai 11,177 PATI telah dipindahkan ke negara asal menerusi 232 siri pemindahan yang dilaksanakan setakat ini. “Kesemua tahanan terbabit telah selesai menjalani hukuman mengikut peruntukan undang-undang dan memiliki dokumen perjalanan yang sah bagi membolehkan proses pemindahan ke negara asal dilaksanakan. “Imigresen Sabah turut berharap Kedutaan Filipina dapat memberikan kerjasama dalam mempercepatkan pengeluaran dokumen perjalanan bagi memastikan proses pemindahan tahanan berjalan lancar, sekali gus mengurangkan kesesakan di depot imigresen negeri ini,” jelasnya. Imigresen Sabah turut mengingatkan majikan supaya memastikan pekerja asing yang diambil bekerja memiliki dokumen pengenalan diri dan permit yang sah. “Majikan yang didapati menggaji, melindungi atau bersubahat dengan PATI boleh dikenakan hukuman penjara, denda sehingga RM50,000 atau sebatan mengikut peruntukan Akta Imigresen 1959/63,” tegasnya.",
+   "body_ja": "サンダカン - 合計274人のフィリピンの不法移民（PATI）が木曜日、サンダカン港からフィリピンのサンボアンガ市港までの海路を経由して出身国に移送された。サバ州入国管理局（サバ州入国管理局）は声明で、シリーズ7/2026による移送にはサンダカン入国管理所とタワウ入国管理所からの被収容者が関与していたと発表した。金曜の声明によると、「このうち232人が成人男性、20人が成人女性、さらに22人が子供で、男性10人、女性12人からなる。「プログラムに参加する子供たちには両親や保護者も同伴している」という。\n\n同様の展開で、パパール・デポの成人パキスタン人男性が、コタキナバル国際空港（KKIA）からクアラルンプール国際空港（KLIA）への飛行機で移送され、その後パキスタンのラホールへ向かった。一方、水曜日、コタキナバル第2入国管理局は、中国国民の成人男性とフィリピン国民の成人女性1名を飛行機で出身国へ移送した。サバ州移民局によると、これまでに行われた232回の一連の移送を通じて、合計11,177人のPATIが出身国に移送された。 「関係するすべての被収容者は法の規定に従って刑期を終えており、出身国への移送手続きを行うための有効な渡航書類を持っている。サバ州移民局はまた、フィリピン大使館が渡航書類の発行の迅速化に協力し、被収容者の移送手続きがスムーズに進み、州の入国管理局の混雑が緩和されることを望んでいる」と説明した。雇用者は有効な身分証明書と許可証を持っている、「PATIを雇用、匿っている、または共謀していることが判明した雇用主は、1959/63年の移民法の規定に従って、懲役、RM50,000以下の罰金、または鞭打ちの刑に処せられる可能性がある」と強調した。",
+   "summary_ja2": "サンダカン - 合計274人のフィリピンの不法移民（PATI）が木曜日、サンダカン港からフィリピンのサンボアンガ市港までの海路を経由して出身国に移送された。一方、水曜日、コタキナバル第2入国管理局は、中国国民の成人男性とフィリピン国民の成人女性1名を飛行機で出身国へ移送した。サバ州移民局によると、これまでに行われた232回の一連の移送を通じて、合計11,177人のPATIが出身国に移送された。"
+  },
+  {
+   "title": "Stateless Children In Sabah: Each Case Must Be Assessed Individually - Roger",
+   "summary": "By David E.",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNei1rbnRhVVBZUmZYM1l4c05ad014VHVFTzZZUVR3bThHOHBJQ2ZkNURZYzRiWmdlRm5HUUczSEU1LWVQREZCS3dPQm5jNkJCdlFEQm9SNHFIZWVoLUNRWEdxTFpiUGEydkNGX1VHTzg0ZTdQSEZYWkNiVUFRbldhZ3ZTY0IxRW1DWDdOSXRyb2ZNNUE2Rlp4ZzdzUWtnMnM?oc=5",
+   "source": "TV Sabah News",
+   "date": "2026-12-11T02:02:58Z",
+   "lang": "en",
+   "origin": "news",
+   "query": "Sabah stateless",
+   "id": "9d08997f99bf",
+   "tags": [
+    "子ども",
+    "無国籍"
+   ],
+   "title_ja": "サバ州の無国籍の子供たち: 各ケースは個別に評価される必要がある - ロジャー",
+   "summary_ja": "デビッド E.",
+   "first_seen": "2026-12-11T15:36:06Z",
+   "impact": 3,
+   "issues": [
+    "市民権の申請",
+    "教育アクセス",
+    "医療アクセス",
+    "難民・UNHCR",
+    "労働・雇用"
+   ],
+   "figures": [],
+   "url_real": "https://tvsabahnews.com/stateless-children-in-sabah-each-case-must-be-assessed-individually-roger/",
+   "image": "https://tvsabahnews.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-11-at-9.53.33-AM.jpeg",
+   "image_alt": "Stateless children in Sabah: each case must be assessed individually – Roger",
+   "site_name": "TV Sabah | News Portals",
+   "body": "KOTA KINABALU: The issue of stateless children in Sabah must be addressed urgently, especially in the east coast areas which record high numbers of migrants. Nominated assemblyman Datuk Roger Chin raised this concern in the State Legislative Assembly while stressing that each case must be assessed individually.\n\nHe questioned the future of children not recognised as citizens by any country. “We cannot leave that question unanswered, because while we debate, the child is growing up and bearing the consequences,” he said.\n\nDatuk Roger stressed that stateless persons, undocumented Malaysians, refugees and migrants without legal status have different legal positions. Ethnicity or place of birth cannot determine a person’s status.\n\nHe cited the example of a child in Tawau whose father is Malaysian but whose mother cannot be traced. The parents were not married when the child was born. This case shows that the marital status of the parents should not deny the child’s future as a citizen.\n\n“The loss of a mother should not cause a child to lose their future when the father, a Malaysian citizen, is in Tawau,” he said. The Sabah Government must urge the Federal Government to use its powers under Article 15A to resolve the child’s status once the facts are verified.\n\nChildren need education, mothers need safe healthcare and families need a lawful way to earn a living. Datuk Roger proposed an organised framework for alternative learning centres with clear oversight, trained teachers and recognised education pathways, from secondary level to vocational training and university.\n\n“A child who studies alongside our children should have the opportunity to become a doctor who treats our families, a lawyer who serves the community, or an entrepreneur who creates jobs and pays taxes,” he said.\n\nHe also painted a picture of a pregnant mother afraid to seek treatment because she cannot afford hospital charges or fears being reported to the immigration authorities. The mother may give birth at home without medical assistance, endangering her life and her child’s.\n\nHowever, Datuk Roger stressed that the rights of local people, especially Sabah natives, must be protected. Stronger border controls and action against human trafficking, exploitation and document forgery must be accompanied by clearly announced regulations. The regulations must distinguish existing cases from new unauthorised entries.\n\nEmployers who benefit from workers also bear responsibility. Employment must be lawful, wages and opportunities for local people protected, labour standards enforced and employers must contribute to the cost of education and healthcare.\n\nDatuk Roger requested that a State Assembly Select Committee be established through the Assembly’s Standing Committee. The committee would examine the issues raised and recommend practical and legally sound solutions.\n\nHe also proposed a joint programme between the State Government and the Federal Government within six months. The programme must designate a responsible minister, empowered agencies to act, financial allocation and a timeline to resolve existing cases.\n\n“Six months from now, we must ask how much their lives have changed, not merely how many meetings were held,” he said.\n\nDatuk Roger reminded that every year of delay means a child loses a year that cannot be returned.\n\n“Protecting Sabah also means ensuring marginalisation is not inherited by the next generation,” he said. – TV Sabah",
+   "body_ja": "コタキナバル: サバ州の無国籍の子供たちの問題、特に移民の数が多い東海岸地域では緊急に対処する必要がある。議員に指名されたダトゥク・ロジャー・チン氏は州立法議会でこの懸念を提起し、各事件は個別に評価される必要があると強調した。\n\n彼はどの国からも国民として認められていない子どもたちの将来に疑問を抱いた。 「私たちが議論している間、子供は成長し、その結果を背負っているので、その質問を未解決のままにすることはできません」と彼は言いました。\n\nダトゥク・ロジャー氏は、無国籍者、不法滞在のマレーシア人、難民、法的地位を持たない移民には異なる法的立場があると強調した。民族や出生地が人のステータスを決定することはできません。\n\n同氏は、父親はマレーシア人だが母親の行方が分からないタワウの子供の例を挙げた。子供が生まれたとき、両親は結婚していませんでした。この訴訟は、両親の婚姻状況によって、国民としての子供の将来が否定されるべきではないことを示しています。\n\n「マレーシア国民である父親がタワウにいる場合、母親を亡くしたことで子供が将来を失うことがあってはなりません」と同氏は述べた。サバ州政府は連邦政府に対し、事実が確認され次第、第15A条に基づく権限を行使して子どもの地位を解決するよう要請しなければならない。\n\n子どもたちは教育を必要とし、母親は安全な医療を必要とし、家族は合法的に生計を立てる方法を必要としています。ダトゥク・ロジャー氏は、明確な監督、訓練された教師、中等教育から職業訓練、大学に至るまでの認知された教育経路を備えた代替学習センターのための組織化された枠組みを提案しました。\n\n「私たちの子供たちと一緒に勉強する子供には、私たちの家族を治療する医師、地域社会に奉仕する弁護士、あるいは雇用を創出して納税する起業家になる機会が与えられるべきです」と彼は述べた。\n\n彼はまた、入院費を払う余裕がない、あるいは入国管理当局に通報されるのを恐れて治療を受けることを恐れている妊娠中の母親の絵も描いた。母親は医療援助を受けずに自宅で出産する可能性があり、母親と子供の命が危険にさらされます。\n\nしかし、ダトゥク・ロジャー氏は、地元住民、特にサバ州出身者の権利は保護されなければならないと強調した。国境管理を強化し、人身売買、搾取、文書偽造に対する措置を講じるには、明確に発表された規制を伴う必要があります。規制では、既存のケースと新たな不正入国を区別する必要があります。\n\n労働者から利益を得ている雇用主にも責任があります。雇用は合法であり、地元住民の賃金と機会が保護され、労働基準が強制され、雇用主は教育と医療の費用を負担しなければなりません。\n\nダトゥク・ロジャー氏は、議会常任委員会を通じて州議会特別委員会を設置するよう要請した。委員会は提起された問題を検討し、現実的かつ法的に健全な解決策を推奨する予定だ。\n\n同氏はまた、州政府と連邦政府との共同プログラムを６カ月以内に提案した。このプログラムでは、責任ある大臣、権限を与えられた機関、資金配分、既存の事件を解決するためのスケジュールを指定する必要があります。\n\n「今から半年後、単に何回会議が開かれたかだけではなく、彼らの生活がどれだけ変わったかを問わなければなりません」と彼は言う。\n\nダトゥク・ロジャー氏は、毎年の遅れは、子どもが取り戻すことのできない1年を失うことを意味すると思い出させた。\n\n「サバ州を保護するということは、疎外を次世代に引き継がないようにすることも意味する」と彼は言う。 – テレビサバ",
+   "enriched": "ok",
+   "enriched_v": 3,
+   "summary_ja2": "コタキナバル: サバ州の無国籍の子供たちの問題、特に移民の数が多い東海岸地域では緊急に対処する必要がある。「マレーシア国民である父親がタワウにいる場合、母親を亡くしたことで子供が将来を失うことがあってはなりません」と同氏は述べた。子どもたちは教育を必要とし、母親は安全な医療を必要とし、家族は合法的に生計を立てる方法を必要としています。"
+  },
+  {
    "title": "Sabah cadang Jawatankuasa Pilihan Khas DUN isu tanpa kewarganegaraan, dokumen pengenalan",
    "summary": "Hajiji Noor KOTA KINABALU (Bernama): Ketua Menteri Datuk Seri Hajiji Noor hari ini mencadangkan penubuhan sebuah Jawatankuasa Pilihan Khas Dewan Undangan Negeri (DUN) Sabah bagi meneliti isu penduduk",
    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPSkhqUjBpcnFCYUYzTE00Y0drOFF6NTBWM3BCY3E3aXFqdXVrc1ZMd1FaTmtsSjR3OWtObmVEMHRyNnp5akY2N3lKQVNqZllCVENvQmJrdWtBS1hJX0JTNEV1OVpIQmgxa1E2ZnhPTXpMb0RwUzZ6TUY5d2ZPdXZUWHg5QUFvNzM3dTFoWFU1ZHN5T0pCajdFa3pSX3l3elRubG9GZE1rcXpqNWlZVFZ5WEx3clFLdGFUdElGRGZpWi1WVFk?oc=5",
@@ -92,23 +260,23 @@
     "無国籍"
    ],
    "title_ja": "サバ州、無国籍と身分証明書の問題について州議会の特別特別委員会に提案",
-   "summary_ja": "ハジジ・ヌール・コタキナバル（ベルナマ）：ダトゥク・セリ・ハジジ・ヌール州首相は本日、人口問題を検討するサバ州立法議会（DUN）の特別特別委員会の設置を提案した。",
    "first_seen": "2026-12-10T23:20:22Z",
+   "url_real": "https://wartaoriental.com/2026/12/10/sabah-cadang-jawatankuasa-pilihan-khas-dun-isu-tanpa-kewarganegaraan-dokumen-pengenalan/",
+   "image": "https://wartaoriental.com/wp-content/uploads/2026/12/62c5ae59-b082-4c4a-8ebe-1f30d937b220-1024x838.jpeg",
+   "site_name": "Warta Oriental",
+   "enriched": "ok",
+   "enriched_v": 3,
+   "body": "KOTA KINABALU (Bernama): Ketua Menteri Datuk Seri Hajiji Noor hari ini mencadangkan penubuhan sebuah Jawatankuasa Pilihan Khas Dewan Undangan Negeri (DUN) Sabah bagi meneliti isu penduduk tanpa kewarganegaraan dan dokumen pengenalan diri di negeri itu secara menyeluruh.\n\nHajiji berkata cadangan penubuhan jawatankuasa itu dikemukakan kepada DUN Sabah supaya dianggotai wakil kerajaan dan pembangkang bagi memastikan kedua-dua pihak dapat terlibat secara bersama dalam meneliti isu berkenaan.\n\n“Kerajaan negeri menyedari isu ini adalah permasalahan amat kompleks yang berlarutan sejak beberapa dekad dan ia bukan sahaja melibatkan aspek kemanusiaan tetapi turut mempunyai implikasi terhadap keselamatan, perundangan, demografi, sosioekonomi serta hak dan kepentingan rakyat Sabah.\n\n“Pewujudan jawatankuasa pilihan ini perlu dibuat secara teliti dan realistik dengan mengambil kira keperluan pelaksanaan, kejelasan fungsi, pembahagian tanggungjawab serta terma rujukan terperinci,” katanya menggulung Ucapan Penangguhan pada Persidangan DUN Sabah di sini hari ini.\n\nBeliau berkata demikian sebagai menjawab soalan Datuk Roger Chin (ADUN Dilantik) dalam ucapan penangguhannya bertajuk “Mengakhiri Peminggiran Merentas Generasi di Sabah” tentang isu generasi demi generasi dilahirkan di Sabah tanpa kewarganegaraan dan dokumen pengenalan diri yang sah.\n\nHajiji berkata kerajaan negeri bersama Kerajaan Persekutuan telah menubuhkan Jawatankuasa Pengurusan Warga Asing di Sabah (JKPWAS) pada 3 Dis 2014 susulan syor Suruhanjaya Siasatan Diraja mengenai pendatang asing di Sabah pada 2012.\n\nBeliau berkata JKPWAS mempunyai dua peringkat, iaitu peringkat induk yang dipengerusikan bersama oleh Menteri Dalam Negeri dan Ketua Menteri Sabah serta peringkat teknikal yang dipengerusikan bersama oleh Timbalan Menteri Dalam Negeri dan Timbalan Ketua Menteri Sabah bersama agensi Persekutuan dan negeri.\n\n“Kerajaan negeri bersama Persekutuan menerusi JKPWAS bersetuju melaksanakan pendataan digital warga asing di Sabah bagi mendapatkan gambaran tepat mengenai jumlah, keberadaan, taburan, latar belakang dan status dokumentasi warga asing sebagai asas perancangan dasar serta intervensi tanpa menjadi proses pemberian kewarganegaraan, taraf penduduk tetap atau kebenaran tinggal secara automatik.\n\n“Jawatankuasa Khas Status Kewarganegaraan diurusetiakan Bahagian Pendaftaran Negara dan Pertubuhan, manakala Kementerian Dalam Negeri pula meneliti setiap permohonan di bawah Perkara 15A Perlembagaan Persekutuan berdasarkan peruntukan undang-undang sebelum syor pertimbangan lanjut diangkat kepada jawatankuasa induk,” katanya.\n\nBeliau berkata Pasukan Petugas Khas Menangani Isu Penduduk Sabah Tanpa Dokumen Pengenalan Diri di bawah JKPWAS telah melaksanakan dua projek rintis di Beaufort dan Tongod serta mengambil data awalan di Membakut, Tambunan, Menumbok, Kuala Penyu, Sipitang dan Papar.\n\nHajiji berkata perhatian khusus diperlukan bagi kes kanak-kanak yang ibu atau bapanya warganegara Malaysia, termasuk kes ibu atau bapa tidak dapat dikesan atau menghadapi masalah pendaftaran perkahwinan, sambil menghormati bidang kuasa Kerajaan Persekutuan dalam urusan penentuan dan pemberian kewarganegaraan.\n\nBeliau berkata Kementerian Pendidikan dan Kementerian Kesihatan antara kementerian Persekutuan yang mengambil pelbagai inisiatif memperluas akses pendidikan serta perkhidmatan kesihatan, termasuk kepada golongan bukan warganegara.\n\n“Kerajaan negeri mengutamakan pengukuhan pelaksanaan inisiatif sedia ada, kejelasan tanggungjawab agensi, pengenalpastian keperluan sumber dan peruntukan kewangan serta penilaian keberhasilan berdasarkan data dan sasaran terukur berhubung cadangan program bersama dalam tempoh enam bulan,” katanya.\n\nSementara itu, Chin dalam ucapannya berkata penubuhan Jawatankuasa Pilihan Khas DUN Sabah adalah penting bagi meneliti isu penduduk tanpa dokumen dan tanpa kewarganegaraan di Sabah serta mengesyorkan penyelesaian yang praktikal dan sah di sisi undang-undang.\n\n“Kerajaan negeri dan Kerajaan Persekutuan juga dicadangkan mengemukakan satu program bersama dalam tempoh enam bulan dengan menetapkan menteri yang bertanggungjawab, agensi pelaksana, peruntukan kewangan dan tempoh masa yang jelas,” katanya.\n\nBeliau turut mencadangkan semakan setiap suku tahun terhadap keputusan, kes tertunggak, perbelanjaan dan aduan sambil melindungi maklumat peribadi bagi mencegah peminggiran merentas generasi.\n\nKemudian, Speaker DUN Sabah Datuk Seri Kadzim M Yahya memutuskan cadangan penubuhan Jawatankuasa Pilihan Khas DUN Sabah mengenai perkara itu dibawa ke Jawatankuasa Tetap DUN Sabah untuk proses penubuhan, selain menentukan keanggotaan serta terma rujukan terlibat.\n\nPersidangan DUN Sabah kemudian ditangguhkan ke tarikh yang akan diberitahu kemudian. — BERNAMA",
+   "body_ja": "コタキナバル（ベルナマ）：ダトゥク・セリ・ハジジ・ヌール州首相は本日、サバ州立法議会（DUN）の特別特別委員会の設置を提案し、州内の無国籍居住者と身分証明書の問題を徹底的に調査することを提案した。\n\nハジジ氏は、この問題の検討に両党が共同で関与できることを保証するために、政府と野党の代表で構成される委員会の設置提案がサバ州DUNに提出されたと述べた。\n\n「州政府は、この問題が数十年にわたって続いている非常に複雑な問題であり、人道的側面だけでなく、安全保障、法律、人口統計、社会経済、サバ州の人々の権利と利益にも影響を及ぼしていることを認識している。\n\n「この特別委員会の創設は、実施要件、機能の明確さ、責任の分担、詳細な委託条件を考慮して、慎重かつ現実的に行われる必要がある」と同氏は、本日ここサバ州議会会議での閉会演説を締めくくった。\n\n同氏は、「サバ州における世代を超えた疎外の終結」と題した閉会演説の中で、何世代にもわたって市民権や有効な身分証明書を持たずにサバ州で生まれる問題についてのダトゥク・ロジャー・チン議員（議会任命）の質問に答えてこう述べた。\n\nハジジ氏は、2012年のサバ州外国人に関する王立調査委員会の勧告を受けて、州政府は連邦政府とともに2014年12月3日にサバ州外国人管理委員会（JKPWAS）を設立したと述べた。\n\n同氏は、JKPWASには2つのレベルがある、すなわち内務大臣とサバ州首相が共同議長を務めるマスターレベルと、内務副大臣とサバ州副首相が連邦政府機関および州政府機関とともに共同議長を務める技術レベルであると述べた。\n\n「州政府と連邦政府は、JKPWASを通じてサバ州の外国人のデジタルデータ収集を実施し、自動的に市民権、永住権、居住許可を付与するプロセスにならずに政策立案や介入の基礎として外国人の数、居場所、分布、経歴、書類の状態を正確に把握することに同意した。\n\n「市民権ステータスに関する特別委員会は国家および組織登録部門によって管理され、一方内務省はさらなる検討を求める勧告が親委員会に提出される前に、法の規定に基づいて連邦憲法第15A条に基づく各申請を審査する」と同氏は述べた。\n\n同氏は、JKPWASの下で身分証明書のないサバハン問題に対処する特別タスクフォースが、ビューフォートとトンゴッドで2つのパイロットプロジェクトを実施し、メンバクット、タンブナン、メヌンボク、クアラペニュ、シピタン、パパールで予備データを取得したと述べた。\n\nハジジ氏は、市民権の決定と付与に関する連邦政府の管轄権を尊重しながらも、両親がマレーシア国民である子どもの場合には、母親または父親が追跡できない場合や婚姻登録の問題に直面する場合など、特別な注意が必要であると述べた。\n\n同氏は、教育省と保健省は、非国民を含む教育と医療サービスへのアクセスを拡大するためにさまざまな取り組みを行っている連邦省庁の一つであると述べた。\n\n同氏は、「州政府は既存の取り組みの実施強化、政府機関の責任の明確化、資源要件と財政配分の特定、共同プログラム提案に関連したデータと測定可能な目標に基づく結果の評価を6カ月以内に優先している」と述べた。\n\n一方、チン氏は演説の中で、サバ州の不法滞在者や無国籍者の問題を検討し、現実的かつ法的な解決策を勧告するにはサバ州議会の特別特別委員会の設置が重要であると述べた。\n\n同氏は、「州政府と連邦政府は、担当大臣、実施機関、財政配分、明確な期間を明記した共同プログラムを６カ月以内に提出することも提案されている」と述べた。\n\n同氏はまた、世代間の疎外を防ぐために個人情報を保護しながら、決定事項、係争中の事件、経費、苦情を四半期ごとに見直すことも提案した。\n\nその後、サバ州議会議長のダトゥク・セリ・カジム・Ｍ・ヤヒヤは、この問題に関するサバ州議会特別特別委員会の設立案を、関係するメンバーと委任条件の決定に加え、設立プロセスのためにサバ州議会常任委員会に付託することを決定した。\n\nその後、サバ州議会会議は後日発表される日程に延期された。 — バーナマ",
+   "summary_ja2": "コタキナバル（ベルナマ）：ダトゥク・セリ・ハジジ・ヌール州首相は本日、サバ州立法議会（DUN）の特別特別委員会の設置を提案し、州内の無国籍居住者と身分証明書の問題を徹底的に調査することを提案した。ハジジ氏は、市民権の決定と付与に関する連邦政府の管轄権を尊重しながらも、両親がマレーシア国民である子どもの場合には、母親または父親が追跡できない場合や婚姻登録の問題に直面する場合など、特別な注意が必要であると述べた。",
+   "summary_ja": "ハジジ・ヌール・コタキナバル（ベルナマ）：ダトゥク・セリ・ハジジ・ヌール州首相は本日、人口問題を検討するサバ州立法議会（DUN）の特別特別委員会の設置を提案した。",
    "impact": 3,
    "issues": [
     "市民権の申請",
     "教育アクセス",
     "医療アクセス"
    ],
-   "figures": [],
-   "url_real": "https://wartaoriental.com/2026/12/10/sabah-cadang-jawatankuasa-pilihan-khas-dun-isu-tanpa-kewarganegaraan-dokumen-pengenalan/",
-   "image": "https://wartaoriental.com/wp-content/uploads/2026/12/62c5ae59-b082-4c4a-8ebe-1f30d937b220-1024x838.jpeg",
-   "site_name": "Warta Oriental",
-   "body": "KOTA KINABALU (Bernama): Ketua Menteri Datuk Seri Hajiji Noor hari ini mencadangkan penubuhan sebuah Jawatankuasa Pilihan Khas Dewan Undangan Negeri (DUN) Sabah bagi meneliti isu penduduk tanpa kewarganegaraan dan dokumen pengenalan diri di negeri itu secara menyeluruh.\n\nHajiji berkata cadangan penubuhan jawatankuasa itu dikemukakan kepada DUN Sabah supaya dianggotai wakil kerajaan dan pembangkang bagi memastikan kedua-dua pihak dapat terlibat secara bersama dalam meneliti isu berkenaan.\n\n“Kerajaan negeri menyedari isu ini adalah permasalahan amat kompleks yang berlarutan sejak beberapa dekad dan ia bukan sahaja melibatkan aspek kemanusiaan tetapi turut mempunyai implikasi terhadap keselamatan, perundangan, demografi, sosioekonomi serta hak dan kepentingan rakyat Sabah.\n\n“Pewujudan jawatankuasa pilihan ini perlu dibuat secara teliti dan realistik dengan mengambil kira keperluan pelaksanaan, kejelasan fungsi, pembahagian tanggungjawab serta terma rujukan terperinci,” katanya menggulung Ucapan Penangguhan pada Persidangan DUN Sabah di sini hari ini.\n\nBeliau berkata demikian sebagai menjawab soalan Datuk Roger Chin (ADUN Dilantik) dalam ucapan penangguhannya bertajuk “Mengakhiri Peminggiran Merentas Generasi di Sabah” tentang isu generasi demi generasi dilahirkan di Sabah tanpa kewarganegaraan dan dokumen pengenalan diri yang sah.\n\nHajiji berkata kerajaan negeri bersama Kerajaan Persekutuan telah menubuhkan Jawatankuasa Pengurusan Warga Asing di Sabah (JKPWAS) pada 3 Dis 2014 susulan syor Suruhanjaya Siasatan Diraja mengenai pendatang asing di Sabah pada 2012.\n\nBeliau berkata JKPWAS mempunyai dua peringkat, iaitu peringkat induk yang dipengerusikan bersama oleh Menteri Dalam Negeri dan Ketua Menteri Sabah serta peringkat teknikal yang dipengerusikan bersama oleh Timbalan Menteri Dalam Negeri dan Timbalan Ketua Menteri Sabah bersama agensi Persekutuan dan negeri.\n\n“Kerajaan negeri bersama Persekutuan menerusi JKPWAS bersetuju melaksanakan pendataan digital warga asing di Sabah bagi mendapatkan gambaran tepat mengenai jumlah, keberadaan, taburan, latar belakang dan status dokumentasi warga asing sebagai asas perancangan dasar serta intervensi tanpa menjadi proses pemberian kewarganegaraan, taraf penduduk tetap atau kebenaran tinggal secara automatik.\n\n“Jawatankuasa Khas Status Kewarganegaraan diurusetiakan Bahagian Pendaftaran Negara dan Pertubuhan, manakala Kementerian Dalam Negeri pula meneliti setiap permohonan di bawah Perkara 15A Perlembagaan Persekutuan berdasarkan peruntukan undang-undang sebelum syor pertimbangan lanjut diangkat kepada jawatankuasa induk,” katanya.\n\nBeliau berkata Pasukan Petugas Khas Menangani Isu Penduduk Sabah Tanpa Dokumen Pengenalan Diri di bawah JKPWAS telah melaksanakan dua projek rintis di Beaufort dan Tongod serta mengambil data awalan di Membakut, Tambunan, Menumbok, Kuala Penyu, Sipitang dan Papar.\n\nHajiji berkata perhatian khusus diperlukan bagi kes kanak-kanak yang ibu atau bapanya warganegara Malaysia, termasuk kes ibu atau bapa tidak dapat dikesan atau menghadapi masalah pendaftaran perkahwinan, sambil menghormati bidang kuasa Kerajaan Persekutuan dalam urusan penentuan dan pemberian kewarganegaraan.\n\nBeliau berkata Kementerian Pendidikan dan Kementerian Kesihatan antara kementerian Persekutuan yang mengambil pelbagai inisiatif memperluas akses pendidikan serta perkhidmatan kesihatan, termasuk kepada golongan bukan warganegara.\n\n“Kerajaan negeri mengutamakan pengukuhan pelaksanaan inisiatif sedia ada, kejelasan tanggungjawab agensi, pengenalpastian keperluan sumber dan peruntukan kewangan serta penilaian keberhasilan berdasarkan data dan sasaran terukur berhubung cadangan program bersama dalam tempoh enam bulan,” katanya.\n\nSementara itu, Chin dalam ucapannya berkata penubuhan Jawatankuasa Pilihan Khas DUN Sabah adalah penting bagi meneliti isu penduduk tanpa dokumen dan tanpa kewarganegaraan di Sabah serta mengesyorkan penyelesaian yang praktikal dan sah di sisi undang-undang.\n\n“Kerajaan negeri dan Kerajaan Persekutuan juga dicadangkan mengemukakan satu program bersama dalam tempoh enam bulan dengan menetapkan menteri yang bertanggungjawab, agensi pelaksana, peruntukan kewangan dan tempoh masa yang jelas,” katanya.\n\nBeliau turut mencadangkan semakan setiap suku tahun terhadap keputusan, kes tertunggak, perbelanjaan dan aduan sambil melindungi maklumat peribadi bagi mencegah peminggiran merentas generasi.\n\nKemudian, Speaker DUN Sabah Datuk Seri Kadzim M Yahya memutuskan cadangan penubuhan Jawatankuasa Pilihan Khas DUN Sabah mengenai perkara itu dibawa ke Jawatankuasa Tetap DUN Sabah untuk proses penubuhan, selain menentukan keanggotaan serta terma rujukan terlibat.\n\nPersidangan DUN Sabah kemudian ditangguhkan ke tarikh yang akan diberitahu kemudian. — BERNAMA",
-   "body_ja": "コタキナバル（ベルナマ）：ダトゥク・セリ・ハジジ・ヌール州首相は本日、サバ州立法議会（DUN）の特別特別委員会の設置を提案し、州内の無国籍居住者と身分証明書の問題を徹底的に調査することを提案した。\n\nハジジ氏は、この問題の検討に両党が共同で関与できることを保証するために、政府と野党の代表で構成される委員会の設置提案がサバ州DUNに提出されたと述べた。\n\n「州政府は、この問題が数十年にわたって続いている非常に複雑な問題であり、人道的側面だけでなく、安全保障、法律、人口統計、社会経済、サバ州の人々の権利と利益にも影響を及ぼしていることを認識している。\n\n「この特別委員会の創設は、実施要件、機能の明確さ、責任の分担、詳細な委託条件を考慮して、慎重かつ現実的に行われる必要がある」と同氏は、本日ここサバ州議会会議での閉会演説を締めくくった。\n\n同氏は、「サバ州における世代を超えた疎外の終結」と題した閉会演説の中で、何世代にもわたって市民権や有効な身分証明書を持たずにサバ州で生まれる問題についてのダトゥク・ロジャー・チン議員（議会任命）の質問に答えてこう述べた。\n\nハジジ氏は、2012年のサバ州外国人に関する王立調査委員会の勧告を受けて、州政府は連邦政府とともに2014年12月3日にサバ州外国人管理委員会（JKPWAS）を設立したと述べた。\n\n同氏は、JKPWASには2つのレベルがある、すなわち内務大臣とサバ州首相が共同議長を務めるマスターレベルと、内務副大臣とサバ州副首相が連邦政府機関および州政府機関とともに共同議長を務める技術レベルであると述べた。\n\n「州政府と連邦政府は、JKPWASを通じてサバ州の外国人のデジタルデータ収集を実施し、自動的に市民権、永住権、居住許可を付与するプロセスにならずに政策立案や介入の基礎として外国人の数、居場所、分布、経歴、書類の状態を正確に把握することに同意した。\n\n「市民権ステータスに関する特別委員会は国家および組織登録部門によって管理され、一方内務省はさらなる検討を求める勧告が親委員会に提出される前に、法の規定に基づいて連邦憲法第15A条に基づく各申請を審査する」と同氏は述べた。\n\n同氏は、JKPWASの下で身分証明書のないサバハン問題に対処する特別タスクフォースが、ビューフォートとトンゴッドで2つのパイロットプロジェクトを実施し、メンバクット、タンブナン、メヌンボク、クアラペニュ、シピタン、パパールで予備データを取得したと述べた。\n\nハジジ氏は、市民権の決定と付与に関する連邦政府の管轄権を尊重しながらも、両親がマレーシア国民である子どもの場合には、母親または父親が追跡できない場合や婚姻登録の問題に直面する場合など、特別な注意が必要であると述べた。\n\n同氏は、教育省と保健省は、非国民を含む教育と医療サービスへのアクセスを拡大するためにさまざまな取り組みを行っている連邦省庁の一つであると述べた。\n\n同氏は、「州政府は既存の取り組みの実施強化、政府機関の責任の明確化、資源要件と財政配分の特定、共同プログラム提案に関連したデータと測定可能な目標に基づく結果の評価を6カ月以内に優先している」と述べた。\n\n一方、チン氏は演説の中で、サバ州の不法滞在者や無国籍者の問題を検討し、現実的かつ法的な解決策を勧告するにはサバ州議会の特別特別委員会の設置が重要であると述べた。\n\n同氏は、「州政府と連邦政府は、担当大臣、実施機関、財政配分、明確な期間を明記した共同プログラムを６カ月以内に提出することも提案されている」と述べた。\n\n同氏はまた、世代間の疎外を防ぐために個人情報を保護しながら、決定事項、係争中の事件、経費、苦情を四半期ごとに見直すことも提案した。\n\nその後、サバ州議会議長のダトゥク・セリ・カジム・Ｍ・ヤヒヤは、この問題に関するサバ州議会特別特別委員会の設立案を、関係するメンバーと委任条件の決定に加え、設立プロセスのためにサバ州議会常任委員会に付託することを決定した。\n\nその後、サバ州議会会議は後日発表される日程に延期された。 — バーナマ",
-   "enriched": "ok",
-   "enriched_v": 3,
-   "summary_ja2": "コタキナバル（ベルナマ）：ダトゥク・セリ・ハジジ・ヌール州首相は本日、サバ州立法議会（DUN）の特別特別委員会の設置を提案し、州内の無国籍居住者と身分証明書の問題を徹底的に調査することを提案した。ハジジ氏は、市民権の決定と付与に関する連邦政府の管轄権を尊重しながらも、両親がマレーシア国民である子どもの場合には、母親または父親が追跡できない場合や婚姻登録の問題に直面する場合など、特別な注意が必要であると述べた。"
+   "figures": []
   },
   {
    "title": "Hajiji proposes special assembly panel to tackle Sabah’s statelessness challenge",
@@ -125,26 +293,26 @@
     "政策・政治"
    ],
    "title_ja": "ハジジ氏、サバ州の無国籍問題に取り組む特別議会委員会を提案",
-   "summary_ja": "コタキナバル、12月10日 — サバ州は長年の無国籍問題を検討するため超党派の州立法議会（DUN）特別委員会の設置を提案している。",
    "first_seen": "2026-12-10T23:20:22Z",
+   "url_real": "https://newswav.com/article/hajiji-proposes-special-assembly-panel-to-tackle-sabah-s-statelessness-chal-A2612_kHyPXT",
+   "image": "https://www.malaymail.com/malaymail/uploads/images/2026/12/10/379060.webp",
+   "site_name": "Newswav",
+   "enriched": "ok",
+   "enriched_v": 3,
+   "body": "Hajiji stressed that the exercise would not automatically confer citizenship, permanent resident status or permission to remain in the country.\n\nOn children with at least one Malaysian citizen parent, including cases where a parent could not be traced or whose parents’ marriage was unregistered, he said the state recognised the need for special attention, but citizenship matters fell under federal jurisdiction.\n\nChin had highlighted cases involving children born in Sabah to Malaysian fathers whose mothers could no longer be traced, urging the federal government to use Article 15A of the Federal Constitution to resolve their citizenship status.\n\nHe also called for a joint state-federal programme within six months, with clear responsibilities, funding and timelines to resolve existing cases and prevent new ones.\n\nHajiji said the government took note of the proposal but would prioritise strengthening existing initiatives, clarifying agency responsibilities and assessing outcomes through measurable targets.",
+   "body_ja": "ハジジ氏は、この演習によって自動的に市民権、永住権、あるいは国内残留許可が付与されるものではないと強調した。\n\n親が追跡できない場合や両親の結婚が未登録である場合など、少なくとも1人のマレーシア国民の親を持つ子供たちについては、州は特別な配慮の必要性を認識しているが、市民権の問題は連邦管轄下にあると同氏は述べた。\n\nチン氏は、サバ州でマレーシア人の父親のもとに生まれ、母親がもはや追跡できなくなった子供に関する事件を強調し、連邦憲法第15A条を利用して彼らの市民権ステータスを解決するよう連邦政府に訴えた。\n\n同氏はまた、既存の事件を解決し、新たな事件を防ぐための明確な責任、資金、スケジュールを定めた州と連邦の共同プログラムを６カ月以内に策定するよう求めた。\n\nハジジ氏は、政府はこの提案には留意しているが、既存の取り組みを強化し、政府機関の責任を明確にし、測定可能な目標を通じて成果を評価することを優先すると述べた。",
+   "summary_ja2": "ハジジ氏は、この演習によって自動的に市民権、永住権、あるいは国内残留許可が付与されるものではないと強調した。チン氏は、サバ州でマレーシア人の父親のもとに生まれ、母親がもはや追跡できなくなった子供に関する事件を強調し、連邦憲法第15A条を利用して彼らの市民権ステータスを解決するよう連邦政府に訴えた。",
+   "summary_ja": "コタキナバル、12月10日 — サバ州は長年の無国籍問題を検討するため超党派の州立法議会（DUN）特別委員会の設置を提案している。",
    "impact": 3,
    "issues": [
     "市民権の申請"
    ],
-   "figures": [],
-   "url_real": "https://newswav.com/article/hajiji-proposes-special-assembly-panel-to-tackle-sabah-s-statelessness-chal-A2612_kHyPXT",
-   "image": "https://www.malaymail.com/malaymail/uploads/images/2026/12/10/379060.webp",
-   "site_name": "Newswav",
-   "body": "Hajiji stressed that the exercise would not automatically confer citizenship, permanent resident status or permission to remain in the country.\n\nOn children with at least one Malaysian citizen parent, including cases where a parent could not be traced or whose parents’ marriage was unregistered, he said the state recognised the need for special attention, but citizenship matters fell under federal jurisdiction.\n\nChin had highlighted cases involving children born in Sabah to Malaysian fathers whose mothers could no longer be traced, urging the federal government to use Article 15A of the Federal Constitution to resolve their citizenship status.\n\nHe also called for a joint state-federal programme within six months, with clear responsibilities, funding and timelines to resolve existing cases and prevent new ones.\n\nHajiji said the government took note of the proposal but would prioritise strengthening existing initiatives, clarifying agency responsibilities and assessing outcomes through measurable targets.",
-   "body_ja": "ハジジ氏は、この演習によって自動的に市民権、永住権、あるいは国内残留許可が付与されるものではないと強調した。\n\n親が追跡できない場合や両親の結婚が未登録である場合など、少なくとも1人のマレーシア国民の親を持つ子供たちについては、州は特別な配慮の必要性を認識しているが、市民権の問題は連邦管轄下にあると同氏は述べた。\n\nチン氏は、サバ州でマレーシア人の父親のもとに生まれ、母親がもはや追跡できなくなった子供に関する事件を強調し、連邦憲法第15A条を利用して彼らの市民権ステータスを解決するよう連邦政府に訴えた。\n\n同氏はまた、既存の事件を解決し、新たな事件を防ぐための明確な責任、資金、スケジュールを定めた州と連邦の共同プログラムを６カ月以内に策定するよう求めた。\n\nハジジ氏は、政府はこの提案には留意しているが、既存の取り組みを強化し、政府機関の責任を明確にし、測定可能な目標を通じて成果を評価することを優先すると述べた。",
-   "enriched": "ok",
-   "enriched_v": 3,
-   "summary_ja2": "ハジジ氏は、この演習によって自動的に市民権、永住権、あるいは国内残留許可が付与されるものではないと強調した。チン氏は、サバ州でマレーシア人の父親のもとに生まれ、母親がもはや追跡できなくなった子供に関する事件を強調し、連邦憲法第15A条を利用して彼らの市民権ステータスを解決するよう連邦政府に訴えた。"
+   "figures": []
   },
   {
    "title": "Sabah proposes bipartisan committee to tackle statelessness",
    "summary": "KOTA KINABALU: The Sabah government has proposed the establishment of a bipartisan select committee in the State Legislative Assembly to comprehensively examine issues involving residents without identity documents and stateless persons in the state.",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNdC1oakJubXFtaTBrYjlXY2o0SlJ4dWxpYWd3dWk2MTk3b3k4ZFY4TXItVkNwSkJoSzhJWDhRalBwc3hZdUxCN2dESDlybUpUZl9fMC1MY0pjLUwyVzVJTDk2aGFITlg4SXZkWWhBSjVKWVY3UGpZUU9DUGkyd0ZLTEw5VXRVSlh3cXkwSU0yLWR1ZDFITUExaXR4MnlfdVl0TzEwd0RNelliUDFmQnfSAbMBQVVfeXFMUGRmamVxYVRwbDRYcm5LOExNUl8tSG9zZUJIXzJJMzFxRmZ1NnZQb21SUllFelRaM3I1SzUxdEY3QnltV2l4MnNMRTZrVmVKbHdZdVNFQm9EeGVvT0Vxdk56eTQtZG8zbTIzdGl2cmgwUV9LRGtGb0FZMGFqeml0UGxzWExiM0lQRkNQQ2dPLWJiUnktaXI4RmRvX1BZVUFWVzg1ZHhsS1RZQTFIdDgtbzR5dFE?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZGZqZXFhVHBsNFhybks4TE1SXy1Ib3NlQkhfMkkzMXFGZnU2dlBvbVJSWUV6VFozcjVLNTF0RjdCeW1XaXgyc0xFNmtWZUpsd1l1U0VCb0R4ZW9PRXF2Tnp5NC1kbzNtMjN0aXZyaDBRX0tEa0ZvQVkwYWp6aXRQbHNYTGIzSVBGQ1BDZ08tYmJSeS1pcjhGZG9fUFlVQVZXODVkeGxLVFlBMUh0OC1vNHl0UdIBswFBVV95cUxQZGZqZXFhVHBsNFhybks4TE1SXy1Ib3NlQkhfMkkzMXFGZnU2dlBvbVJSWUV6VFozcjVLNTF0RjdCeW1XaXgyc0xFNmtWZUpsd1l1U0VCb0R4ZW9PRXF2Tnp5NC1kbzNtMjN0aXZyaDBRX0tEa0ZvQVkwYWp6aXRQbHNYTGIzSVBGQ1BDZ08tYmJSeS1pcjhGZG9fUFlVQVZXODVkeGxLVFlBMUh0OC1vNHl0UQ?oc=5",
    "source": "NST Online",
    "date": "2026-12-10T09:57:30Z",
    "lang": "en",
@@ -155,23 +323,23 @@
     "無国籍"
    ],
    "title_ja": "サバ州、無国籍問題に取り組む超党派の委員会を提案",
-   "summary_ja": "コタキナバル：サバ州政府は、身分証明書を持たない住民や州内の無国籍者に関わる問題を包括的に調査するため、州立法議会に超党派の選出委員会を設置することを提案した。",
    "first_seen": "2026-12-10T23:20:21Z",
+   "url_real": "https://www.nst.com.my/news/regional/2026/12/1596481/sabah-proposes-bipartisan-committee-tackle-statelessness",
+   "image": "https://storage.googleapis.com/origin-awsassets.nst.com.my/images/socialmedia/4044E98653C5229AB7C5E503DDEC8D56_data.jpg",
+   "site_name": "NST Online",
+   "enriched": "ok",
+   "enriched_v": 3,
+   "body": "KOTA KINABALU: The Sabah government has proposed the establishment of a bipartisan select committee in the State Legislative Assembly to comprehensively examine issues involving residents without identity documents and stateless persons in the state.\n\nChief Minister Datuk Seri Hajiji Noor said the committee should comprise representatives from both the government and opposition to enable both sides to jointly examine the issue and submit appropriate recommendations.\n\nHe said the state government recognised that the issue was extremely complex and had persisted for several decades.\n\n\"It involves not only humanitarian considerations but also has implications for security, law, demography, socio-economic conditions, as well as the rights and interests of the people of Sabah.\"\n\nHajiji made the proposal in response to an adjournment motion entitled \"Ending Intergenerational Marginalisation in Sabah\", tabled by appointed assemblyman Datuk Roger Chin Ken Fong at the State Legislative Assembly sitting here.\n\nHe said the state government was already working with the Federal Government through the Sabah Foreigners Management Committee (JKPWAS), established on Dec 3, 2014, following recommendations by the Royal Commission of Inquiry on illegal immigrants in Sabah.\n\nHajiji said both governments had also agreed to conduct a digital data collection exercise on foreigners in Sabah to obtain a more accurate picture of their numbers, locations, distribution, backgrounds and documentation status.\n\nHe said the exercise was intended to support policy planning and determine appropriate interventions, but would not automatically confer citizenship, permanent resident status or permission to reside in the state.\n\nOn efforts to address cases involving residents without identity documents, Hajiji said a Special Citizenship Status Committee (JKKSK) had been established to ensure applications under Article 15A of the Federal Constitution were thoroughly examined in accordance with existing legal provisions.\n\nHe said a Special Task Force (PPK) to address issues involving Sabah residents without identity documents had also been established under JKPWAS.\n\n\"To date, the PPK has successfully conducted two pilot projects in two districts, namely Beaufort and Tongod,\" he said.\n\nPreliminary data had also been collected in Membakut, Tambunan, Menumbok, Kuala Penyu, Sipitang and Papar to identify target groups and potential locations for further operations.\n\nHajiji said the state government also acknowledged the need to give special attention to children whose mother or father was a Malaysian citizen, including cases where either parent could not be traced or where their parents faced difficulties registering their marriages.\n\nHowever, he said the determination and granting of citizenship fell under the jurisdiction of the Federal Government, as provided for under the Federal Constitution.\n\nThe Federal Government, through the Education and Health ministries, had undertaken various initiatives to expand access to education and healthcare services, including for non-citizens.",
+   "body_ja": "コタキナバル：サバ州政府は、身分証明書を持たない住民や州内の無国籍者に関わる問題を包括的に調査するため、州立法議会に超党派の選出委員会を設置することを提案した。\n\nダトゥク・セリ・ハジジ・ヌール州首相は、委員会は政府と野党双方の代表で構成され、双方がこの問題を共同で検討し、適切な勧告を提出できるようにすべきだと述べた。\n\n同氏は、この問題が極めて複雑で数十年にわたって続いていることを州政府が認識していると述べた。\n\n「これには人道的配慮だけでなく、サバ州の人々の権利や利益だけでなく、安全保障、法律、人口動態、社会経済状況にも影響が及ぶ。」\n\nハジジ氏は、ここに座っている州立法議会で指名議員ダトゥク・ロジャー・チン・ケン・フォン氏が提出した「サバ州における世代間の疎外を終わらせる」と題した閉会動議に応えてこの提案を行った。\n\n同氏は、サバ州の不法移民に関する王立調査委員会の勧告を受けて、2014年12月3日に設立されたサバ州外国人管理委員会（JKPWAS）を通じて州政府がすでに連邦政府と協力していると述べた。\n\nハジジ氏は、両国政府はまた、サバ州の外国人についてデジタルデータ収集演習を実施し、外国人の数、場所、分布、経歴、書類の状況をより正確に把握することに合意したと述べた。\n\n同氏は、この演習は政策立案を支援し、適切な介入を決定することを目的としているが、自動的に市民権、永住権、州内居住許可を与えるものではないと述べた。\n\n身分証明書のない住民が関与した事件に対処する取り組みについて、ハジジ氏は、連邦憲法第15条Aに基づく申請が現行の法規定に従って徹底的に審査されることを保証するために、特別市民権ステータス委員会（JKKSK）が設立されたと述べた。\n\n同氏は、身分証明書を持たないサバ州住民の問題に対処するための特別タスクフォース（PPK）もJKPWASのもとに設立されたと述べた。\n\n同氏は、「現在までに、PPKはビューフォートとトンゴッドの2つの地区で2つのパイロットプロジェクトを成功裏に実施した」と述べた。\n\nさらなる作戦の標的グループと潜在的な場所を特定するために、メンバクット、タンブナン、メヌンボク、クアラ・ペニュ、シピタン、パパールでも予備データが収集された。\n\nハジジ氏は、州政府も、両親のどちらかが追跡できない場合や、両親が婚姻届を提出するのが困難な場合など、母親または父親がマレーシア国民である子供たちに特別な配慮を払う必要があることを認めたと述べた。\n\nしかし、市民権の決定と付与は連邦憲法で規定されているように、連邦政府の管轄下にあると述べた。\n\n連邦政府は、教育省と保健省を通じて、非国民を含む教育と医療サービスへのアクセスを拡大するためのさまざまな取り組みを行ってきました。",
+   "summary_ja2": "コタキナバル：サバ州政府は、身分証明書を持たない住民や州内の無国籍者に関わる問題を包括的に調査するため、州立法議会に超党派の選出委員会を設置することを提案した。同氏は、身分証明書を持たないサバ州住民の問題に対処するための特別タスクフォース（PPK）もJKPWASのもとに設立されたと述べた。",
+   "summary_ja": "コタキナバル：サバ州政府は、身分証明書を持たない住民や州内の無国籍者に関わる問題を包括的に調査するため、州立法議会に超党派の選出委員会を設置することを提案した。",
    "impact": 3,
    "issues": [
     "市民権の申請",
     "教育アクセス",
     "医療アクセス"
    ],
-   "figures": [],
-   "url_real": "https://www.nst.com.my/news/regional/2026/12/1596481/sabah-proposes-bipartisan-committee-tackle-statelessness",
-   "image": "https://storage.googleapis.com/origin-awsassets.nst.com.my/images/socialmedia/4044E98653C5229AB7C5E503DDEC8D56_data.jpg",
-   "site_name": "NST Online",
-   "body": "KOTA KINABALU: The Sabah government has proposed the establishment of a bipartisan select committee in the State Legislative Assembly to comprehensively examine issues involving residents without identity documents and stateless persons in the state.\n\nChief Minister Datuk Seri Hajiji Noor said the committee should comprise representatives from both the government and opposition to enable both sides to jointly examine the issue and submit appropriate recommendations.\n\nHe said the state government recognised that the issue was extremely complex and had persisted for several decades.\n\n\"It involves not only humanitarian considerations but also has implications for security, law, demography, socio-economic conditions, as well as the rights and interests of the people of Sabah.\"\n\nHajiji made the proposal in response to an adjournment motion entitled \"Ending Intergenerational Marginalisation in Sabah\", tabled by appointed assemblyman Datuk Roger Chin Ken Fong at the State Legislative Assembly sitting here.\n\nHe said the state government was already working with the Federal Government through the Sabah Foreigners Management Committee (JKPWAS), established on Dec 3, 2014, following recommendations by the Royal Commission of Inquiry on illegal immigrants in Sabah.\n\nHajiji said both governments had also agreed to conduct a digital data collection exercise on foreigners in Sabah to obtain a more accurate picture of their numbers, locations, distribution, backgrounds and documentation status.\n\nHe said the exercise was intended to support policy planning and determine appropriate interventions, but would not automatically confer citizenship, permanent resident status or permission to reside in the state.\n\nOn efforts to address cases involving residents without identity documents, Hajiji said a Special Citizenship Status Committee (JKKSK) had been established to ensure applications under Article 15A of the Federal Constitution were thoroughly examined in accordance with existing legal provisions.\n\nHe said a Special Task Force (PPK) to address issues involving Sabah residents without identity documents had also been established under JKPWAS.\n\n\"To date, the PPK has successfully conducted two pilot projects in two districts, namely Beaufort and Tongod,\" he said.\n\nPreliminary data had also been collected in Membakut, Tambunan, Menumbok, Kuala Penyu, Sipitang and Papar to identify target groups and potential locations for further operations.\n\nHajiji said the state government also acknowledged the need to give special attention to children whose mother or father was a Malaysian citizen, including cases where either parent could not be traced or where their parents faced difficulties registering their marriages.\n\nHowever, he said the determination and granting of citizenship fell under the jurisdiction of the Federal Government, as provided for under the Federal Constitution.\n\nThe Federal Government, through the Education and Health ministries, had undertaken various initiatives to expand access to education and healthcare services, including for non-citizens.",
-   "body_ja": "コタキナバル：サバ州政府は、身分証明書を持たない住民や州内の無国籍者に関わる問題を包括的に調査するため、州立法議会に超党派の選出委員会を設置することを提案した。\n\nダトゥク・セリ・ハジジ・ヌール州首相は、委員会は政府と野党双方の代表で構成され、双方がこの問題を共同で検討し、適切な勧告を提出できるようにすべきだと述べた。\n\n同氏は、この問題が極めて複雑で数十年にわたって続いていることを州政府が認識していると述べた。\n\n「これには人道的配慮だけでなく、サバ州の人々の権利や利益だけでなく、安全保障、法律、人口動態、社会経済状況にも影響が及ぶ。」\n\nハジジ氏は、ここに座っている州立法議会で指名議員ダトゥク・ロジャー・チン・ケン・フォン氏が提出した「サバ州における世代間の疎外を終わらせる」と題した閉会動議に応えてこの提案を行った。\n\n同氏は、サバ州の不法移民に関する王立調査委員会の勧告を受けて、2014年12月3日に設立されたサバ州外国人管理委員会（JKPWAS）を通じて州政府がすでに連邦政府と協力していると述べた。\n\nハジジ氏は、両国政府はまた、サバ州の外国人についてデジタルデータ収集演習を実施し、外国人の数、場所、分布、経歴、書類の状況をより正確に把握することに合意したと述べた。\n\n同氏は、この演習は政策立案を支援し、適切な介入を決定することを目的としているが、自動的に市民権、永住権、州内居住許可を与えるものではないと述べた。\n\n身分証明書のない住民が関与した事件に対処する取り組みについて、ハジジ氏は、連邦憲法第15条Aに基づく申請が現行の法規定に従って徹底的に審査されることを保証するために、特別市民権ステータス委員会（JKKSK）が設立されたと述べた。\n\n同氏は、身分証明書を持たないサバ州住民の問題に対処するための特別タスクフォース（PPK）もJKPWASのもとに設立されたと述べた。\n\n同氏は、「現在までに、PPKはビューフォートとトンゴッドの2つの地区で2つのパイロットプロジェクトを成功裏に実施した」と述べた。\n\nさらなる作戦の標的グループと潜在的な場所を特定するために、メンバクット、タンブナン、メヌンボク、クアラ・ペニュ、シピタン、パパールでも予備データが収集された。\n\nハジジ氏は、州政府も、両親のどちらかが追跡できない場合や、両親が婚姻届を提出するのが困難な場合など、母親または父親がマレーシア国民である子供たちに特別な配慮を払う必要があることを認めたと述べた。\n\nしかし、市民権の決定と付与は連邦憲法で規定されているように、連邦政府の管轄下にあると述べた。\n\n連邦政府は、教育省と保健省を通じて、非国民を含む教育と医療サービスへのアクセスを拡大するためのさまざまな取り組みを行ってきました。",
-   "enriched": "ok",
-   "enriched_v": 3,
-   "summary_ja2": "コタキナバル：サバ州政府は、身分証明書を持たない住民や州内の無国籍者に関わる問題を包括的に調査するため、州立法議会に超党派の選出委員会を設置することを提案した。同氏は、身分証明書を持たないサバ州住民の問題に対処するための特別タスクフォース（PPK）もJKPWASのもとに設立されたと述べた。"
+   "figures": []
   },
   {
    "title": "State assembly backs bipartisan study on statelessness in Sabah",
@@ -188,8 +356,16 @@
     "政策・政治"
    ],
    "title_ja": "州議会、サバ州の無国籍に関する超党派の研究を支持",
-   "summary_ja": "コタキナバル：サバ州議会は、州内の何千人もの人々に影響を与えている長年にわたる市民権、無国籍、文書化の問題を調査する超党派の特別委員会の設置を承認した。",
    "first_seen": "2026-12-10T23:20:21Z",
+   "url_real": "https://www.thestar.com.my/news/nation/2026/12/10/state-assembly-backs-bipartisan-study-on-statelessness-in-sabah",
+   "image": "https://apicms.thestar.com.my/uploads/images/2026/12/10/4256280.jpg",
+   "site_name": "The Star",
+   "enriched": "ok",
+   "enriched_v": 3,
+   "body": "KOTA KINABALU: The Sabah State Assembly has approved setting up a bipartisan Select Committee to study longstanding citizenship, statelessness and documentation issues affecting thousands of people in the state.\n\nChief Minister Datuk Seri Hajiji Noor agreed to the committee in support of nominated assemblyman Datuk Roger Chin's proposal to end generational marginalisation in Sabah at the end of the state's Budget 2027 session here Thursday (Dec 10).\n\nHajiji said the proposed select committee could be formed through the State Assembly's standing committee mechanism to study the issue comprehensively and recommend practical solutions.\n\nHe said the government took seriously concerns facing undocumented persons and stateless residents, particularly issues relating to citizenship, education, healthcare, welfare and access to legal livelihoods.\n\n“The committee will include representatives from both the government and opposition to ensure broad participation in examining the issue and developing suitable recommendations,” he said.\n\nHowever, he said the proposed committee must come with clear functions and terms of reference to tackle a complex and longstanding challenge.\n\nHajiji also pointed out that the Sabah Foreigners Management Committee (JKPWAS) was established in 2014 following recommendations by a Royal Commission of Inquiry on illegal immigrants.\n\nAmong ongoing efforts, he said, was the Digital Data Collection Exercise on Foreign Nationals in Sabah, which aims to provide a clearer picture of the number, location, background and documentation status of foreign residents in the state.\n\nHe said a Special Committee on Citizenship Status (JKKSK), which reviews applications under Article 15A of the Federal Constitution, as well as a special task force were also established to tackle documentation issues among Sabah residents.\n\nThe Chief Minister said pilot projects had already been carried out in Beaufort and Tongod, while preliminary data collection had taken place in several districts including Membakut, Tambunan, Menumbok, Kuala Penyu, Sipitang and Papar.\n\nHe acknowledged concerns involving children with one Malaysian parent, including cases where a parent cannot be traced or where marriage registration issues exist and explained that citizenship matters remain under federal jurisdiction.\n\nHajiji said solving the decades-old issue would require continued cooperation between the federal and state governments, as well as support from all stakeholders.\n\nIn calling for the special committee, Chin said a dedicated committee was needed to study the complex issues surrounding undocumented Malaysians, stateless persons, refugees and migrants, and to recommend practical and lawful solutions.\n\nHe said the state could no longer afford to allow children born and raised in Sabah to remain trapped in uncertainty because of unresolved documentation and citizenship issues.\n\n\"Every time we postpone action for a year, a child loses a year that can never be returned,\" he said.\n\nHe added that the committee must rally and coordinate federal and state views and cooperation alongside civil society input with set timelines to resolve the issues involved.",
+   "body_ja": "コタキナバル：サバ州議会は、州内の何千人もの人々に影響を与えている長年にわたる市民権、無国籍、文書化の問題を調査する超党派の特別委員会の設置を承認した。\n\nダトゥク・セリ・ハジジ・ヌール州首相は、木曜日（12月10日）ここで行われる2027年度予算案議会終了時にサバ州での世代間の疎外を終わらせるという指名議員ダトゥク・ロジャー・チンの提案を支持して委員会に同意した。\n\nハジジ氏は、提案されている選定委員会は、この問題を包括的に検討し、現実的な解決策を勧告するために、州議会の常任委員会メカニズムを通じて設立される可能性があると述べた。\n\n同氏は、政府は不法滞在者や無国籍居住者が直面する懸念、特に市民権、教育、医療、福祉、合法的な生活へのアクセスに関する問題を深刻に受け止めていると述べた。\n\n同氏は、「問題の検討と適切な勧告の作成に幅広い参加を確保するため、委員会には政府と野党の両方の代表が参加する予定だ」と述べた。\n\nしかし同氏は、複雑かつ長年の課題に取り組むためには、提案されている委員会には明確な機能と付託条件が定められていなければならないと述べた。\n\nハジジ氏はまた、不法移民に関する王立調査委員会の勧告を受けてサバ州外国人管理委員会（JKPWAS）が2014年に設立されたことも指摘した。\n\n同氏は、現在進行中の取り組みの一つに、サバ州の外国人住民に関するデジタルデータ収集演習があり、同州内の外国人居住者の数、場所、経歴、文書の状況をより明確に把握することを目的としていると述べた。\n\n同氏は、連邦憲法第15A条に基づく申請を審査する市民権ステータス特別委員会（JKKSK）と、サバ州住民の間での書類問題に取り組む特別委員会も設立されたと述べた。\n\n州首相は、試験的プロジェクトはすでにビューフォートとトンゴッドで実施されており、予備的なデータ収集はメンバクット、タンブナン、メヌンボク、クアラ・ペニュ、シピタン、パパールを含むいくつかの地区で行われたと述べた。\n\n同氏は、親が追跡できない場合や婚姻登録の問題が存在する場合など、マレーシア人の片親を持つ子どもに関わる懸念を認め、市民権問題は依然として連邦管轄下にあると説明した。\n\nハジジ氏は、数十年来の問題を解決するには連邦政府と州政府の継続的な協力と、すべての関係者からの支援が必要だと述べた。\n\n特別委員会の設置を呼びかける際、チン氏は、不法滞在のマレーシア人、無国籍者、難民、移民をめぐる複雑な問題を調査し、現実的かつ合法的な解決策を勧告するには専用の委員会が必要であると述べた。\n\n同氏は、サバ州で生まれ育った子どもたちが、未解決の書類や市民権の問題のために不確実性の中に閉じ込められたままにしておく余裕はもはや州にはないと述べた。\n\n「私たちが行動を1年延期するたびに、子供たちは決して取り戻すことのできない1年を失うことになります」と彼は述べた。\n\n同氏は、関連する問題を解決するために、委員会は市民社会の意見と並行して、連邦と州の見解と協力を結集し、調整する必要があると付け加えた。",
+   "summary_ja2": "コタキナバル：サバ州議会は、州内の何千人もの人々に影響を与えている長年にわたる市民権、無国籍、文書化の問題を調査する超党派の特別委員会の設置を承認した。同氏は、「問題の検討と適切な勧告の作成に幅広い参加を確保するため、委員会には政府と野党の両方の代表が参加する予定だ」と述べた。",
+   "summary_ja": "コタキナバル：サバ州議会は、州内の何千人もの人々に影響を与えている長年にわたる市民権、無国籍、文書化の問題を調査する超党派の特別委員会の設置を承認した。",
    "impact": 3,
    "issues": [
     "市民権の申請",
@@ -197,15 +373,7 @@
     "医療アクセス",
     "難民・UNHCR"
    ],
-   "figures": [],
-   "url_real": "https://www.thestar.com.my/news/nation/2026/12/10/state-assembly-backs-bipartisan-study-on-statelessness-in-sabah",
-   "image": "https://apicms.thestar.com.my/uploads/images/2026/12/10/4256280.jpg",
-   "site_name": "The Star",
-   "body": "KOTA KINABALU: The Sabah State Assembly has approved setting up a bipartisan Select Committee to study longstanding citizenship, statelessness and documentation issues affecting thousands of people in the state.\n\nChief Minister Datuk Seri Hajiji Noor agreed to the committee in support of nominated assemblyman Datuk Roger Chin's proposal to end generational marginalisation in Sabah at the end of the state's Budget 2027 session here Thursday (Dec 10).\n\nHajiji said the proposed select committee could be formed through the State Assembly's standing committee mechanism to study the issue comprehensively and recommend practical solutions.\n\nHe said the government took seriously concerns facing undocumented persons and stateless residents, particularly issues relating to citizenship, education, healthcare, welfare and access to legal livelihoods.\n\n“The committee will include representatives from both the government and opposition to ensure broad participation in examining the issue and developing suitable recommendations,” he said.\n\nHowever, he said the proposed committee must come with clear functions and terms of reference to tackle a complex and longstanding challenge.\n\nHajiji also pointed out that the Sabah Foreigners Management Committee (JKPWAS) was established in 2014 following recommendations by a Royal Commission of Inquiry on illegal immigrants.\n\nAmong ongoing efforts, he said, was the Digital Data Collection Exercise on Foreign Nationals in Sabah, which aims to provide a clearer picture of the number, location, background and documentation status of foreign residents in the state.\n\nHe said a Special Committee on Citizenship Status (JKKSK), which reviews applications under Article 15A of the Federal Constitution, as well as a special task force were also established to tackle documentation issues among Sabah residents.\n\nThe Chief Minister said pilot projects had already been carried out in Beaufort and Tongod, while preliminary data collection had taken place in several districts including Membakut, Tambunan, Menumbok, Kuala Penyu, Sipitang and Papar.\n\nHe acknowledged concerns involving children with one Malaysian parent, including cases where a parent cannot be traced or where marriage registration issues exist and explained that citizenship matters remain under federal jurisdiction.\n\nHajiji said solving the decades-old issue would require continued cooperation between the federal and state governments, as well as support from all stakeholders.\n\nIn calling for the special committee, Chin said a dedicated committee was needed to study the complex issues surrounding undocumented Malaysians, stateless persons, refugees and migrants, and to recommend practical and lawful solutions.\n\nHe said the state could no longer afford to allow children born and raised in Sabah to remain trapped in uncertainty because of unresolved documentation and citizenship issues.\n\n\"Every time we postpone action for a year, a child loses a year that can never be returned,\" he said.\n\nHe added that the committee must rally and coordinate federal and state views and cooperation alongside civil society input with set timelines to resolve the issues involved.",
-   "body_ja": "コタキナバル：サバ州議会は、州内の何千人もの人々に影響を与えている長年にわたる市民権、無国籍、文書化の問題を調査する超党派の特別委員会の設置を承認した。\n\nダトゥク・セリ・ハジジ・ヌール州首相は、木曜日（12月10日）ここで行われる2027年度予算案議会終了時にサバ州での世代間の疎外を終わらせるという指名議員ダトゥク・ロジャー・チンの提案を支持して委員会に同意した。\n\nハジジ氏は、提案されている選定委員会は、この問題を包括的に検討し、現実的な解決策を勧告するために、州議会の常任委員会メカニズムを通じて設立される可能性があると述べた。\n\n同氏は、政府は不法滞在者や無国籍居住者が直面する懸念、特に市民権、教育、医療、福祉、合法的な生活へのアクセスに関する問題を深刻に受け止めていると述べた。\n\n同氏は、「問題の検討と適切な勧告の作成に幅広い参加を確保するため、委員会には政府と野党の両方の代表が参加する予定だ」と述べた。\n\nしかし同氏は、複雑かつ長年の課題に取り組むためには、提案されている委員会には明確な機能と付託条件が定められていなければならないと述べた。\n\nハジジ氏はまた、不法移民に関する王立調査委員会の勧告を受けてサバ州外国人管理委員会（JKPWAS）が2014年に設立されたことも指摘した。\n\n同氏は、現在進行中の取り組みの一つに、サバ州の外国人住民に関するデジタルデータ収集演習があり、同州内の外国人居住者の数、場所、経歴、文書の状況をより明確に把握することを目的としていると述べた。\n\n同氏は、連邦憲法第15A条に基づく申請を審査する市民権ステータス特別委員会（JKKSK）と、サバ州住民の間での書類問題に取り組む特別委員会も設立されたと述べた。\n\n州首相は、試験的プロジェクトはすでにビューフォートとトンゴッドで実施されており、予備的なデータ収集はメンバクット、タンブナン、メヌンボク、クアラ・ペニュ、シピタン、パパールを含むいくつかの地区で行われたと述べた。\n\n同氏は、親が追跡できない場合や婚姻登録の問題が存在する場合など、マレーシア人の片親を持つ子どもに関わる懸念を認め、市民権問題は依然として連邦管轄下にあると説明した。\n\nハジジ氏は、数十年来の問題を解決するには連邦政府と州政府の継続的な協力と、すべての関係者からの支援が必要だと述べた。\n\n特別委員会の設置を呼びかける際、チン氏は、不法滞在のマレーシア人、無国籍者、難民、移民をめぐる複雑な問題を調査し、現実的かつ合法的な解決策を勧告するには専用の委員会が必要であると述べた。\n\n同氏は、サバ州で生まれ育った子どもたちが、未解決の書類や市民権の問題のために不確実性の中に閉じ込められたままにしておく余裕はもはや州にはないと述べた。\n\n「私たちが行動を1年延期するたびに、子供たちは決して取り戻すことのできない1年を失うことになります」と彼は述べた。\n\n同氏は、関連する問題を解決するために、委員会は市民社会の意見と並行して、連邦と州の見解と協力を結集し、調整する必要があると付け加えた。",
-   "enriched": "ok",
-   "enriched_v": 3,
-   "summary_ja2": "コタキナバル：サバ州議会は、州内の何千人もの人々に影響を与えている長年にわたる市民権、無国籍、文書化の問題を調査する超党派の特別委員会の設置を承認した。同氏は、「問題の検討と適切な勧告の作成に幅広い参加を確保するため、委員会には政府と野党の両方の代表が参加する予定だ」と述べた。"
+   "figures": []
   },
   {
    "title": "Sabah’s undocumented immigrant issue linked to economic leakages nearing 10% of GDP",
@@ -227,12 +395,12 @@
    "enriched": "ok",
    "enriched_v": 3,
    "body": "According to the Department of Statistics Malaysia’s current population estimates, Sabah had approximately 1.03 million non-citizen residents in 2026, although the figure covers the wider non-citizen population and does not refer exclusively to undocumented immigrants.\n\nMeanwhile, Ramzah identified political instability as another impediment to Sabah’s development, citing the state’s frequent changes in administration compared with neighbouring Sarawak.\n\nHe said the growing proportion of undecided voters in Sabah could increase the likelihood of further changes in government, making it imperative to safeguard the continuity of long-term development policies.\n\n“Previously, probably over the last 10 years, it was only 10% to 15%, but now, for Sabah, it is 50%.\n\n“We have undecided voters, so the risk of changes in government is already there.\n\n“At the moment, I think our planning and policies are already in place, but the problem is that every time we have a change in government, we have to change everything.\n\n“So, we have to redo it all over again,” he said.\n\nRamzah stressed that political stability should not necessarily mean retaining the same administration indefinitely, but rather establishing institutional safeguards to prevent disruptions to development planning.\n\n“One of the ways we need to do this is to institutionalise everything. Whatever our planning is, we have to institutionalise it so that it will be much harder to change.”\n\nThe 18th GCET, hosted by the Sabah government under the theme “Sabah at the China-Asean Crossroads: Advancing Connectivity, Investment and Shared Growth”, brings together policymakers, business leaders, investors and academics to strengthen regional trade, investment and technological cooperation.\n\nAlso present were Institute of Strategic Analysis and Policy Research chairman Datuk Dr Pamela Yong, Pacific Research Center of Malaysia principal adviser Dr Oh Ei Sun, Hong Kong Economic and Trade Office in Kuala Lumpur director Owin Fung and Zhenghe International Cooperation Organization director-general Sun Zhiguo.\n\nThe session was moderated by KSI Strategic Institute for Asia Pacific deputy chairman Datuk Seri Mohd Iqbal Rawther.\n\nThe summit’s opening session also featured World Business Chamber co-chairman Tan Sri Lim Hock San and China Development Institute chairman Prof Dr Fan Gang, with Tan Sri Michael Yeoh serving as the summit’s organising chairman.",
+   "body_ja": "マレーシア統計局の現在の人口推計によると、サバ州には2026年時点で約103万人の非国民が居住しているが、この数字はより広範な非国民人口をカバーしており、不法移民のみを指すものではない。\n\n一方、ラムザ首相は、隣国のサラワク州と比べて同州の頻繁な政権交代を引き合いに出し、政情不安がサバ州の発展のもう一つの障害であると指摘した。\n\n同氏は、サバ州で有権者が未定の割合が増加していることで政権交代の可能性が高まる可能性があり、長期的な開発政策の継続性を守ることが不可欠だと述べた。\n\n「以前は、おそらく過去 10 年間では、その割合はわずか 10% から 15% でしたが、現在ではサバ州では 50% です。\n\n「私たちには有権者がまだ決まっていないため、政権交代のリスクはすでに存在しています。\n\n「現時点では、私たちの計画と政策はすでに整っていると思いますが、問題は、政権が交代するたびにすべてを変更しなければならないことです。\n\n「だから、もう一度最初からやり直さなければいけないんです」と彼は言った。\n\nラムザ氏は、政治的安定とは必ずしも同じ政権を無期限に維持することを意味するものではなく、むしろ開発計画への混乱を防ぐための制度的安全策を確立することを意味すると強調した。\n\n「これを行うために必要な方法の 1 つは、すべてを制度化することです。私たちの計画が何であれ、それを変更するのがはるかに困難になるように、それを制度化する必要があります。」\n\n第18回GCETは、「中国とアセアンの岐路に立つサバ州：連結性、投資、成長の共有」をテーマにサバ州政府が主催し、地域の貿易、投資、技術協力を強化するために政策立案者、ビジネスリーダー、投資家、学者が一堂に会する。\n\nまた、戦略分析政策研究所会長のダトゥク・パメラ・ヨン博士、マレーシア太平洋研究センター首席顧問オ・エイ・スン博士、クアラルンプール香港経済貿易局のオウィン・フォン所長、正河国際協力機構の孫志国局長も出席した。\n\nこのセッションは、KSIアジア太平洋戦略研究所副会長のダトゥク・セリ・モフド・イクバル・ラウサー氏が司会を務めた。\n\nサミットの開会セッションには、世界ビジネス会議所共同会長のタン・スリ・リム・ホック・サン氏と中国開発研究所会長のファン・ガン教授も登場し、タン・スリ・マイケル・ヨー氏がサミットの組織委員長を務めた。",
+   "summary_ja2": "マレーシア統計局の現在の人口推計によると、サバ州には2026年時点で約103万人の非国民が居住しているが、この数字はより広範な非国民人口をカバーしており、不法移民のみを指すものではない。同氏は、サバ州で有権者が未定の割合が増加していることで政権交代の可能性が高まる可能性があり、長期的な開発政策の継続性を守ることが不可欠だと述べた。",
    "summary_ja": "IDSサバ州のCEOであるダトゥク・ラムザ・ダンブル博士によると、サバ州の不法移民問題に関連した経済的漏洩は州のGDPのほぼ10％に上ると推定されている。",
    "impact": 1,
    "issues": [],
-   "figures": [],
-   "body_ja": "マレーシア統計局の現在の人口推計によると、サバ州には2026年時点で約103万人の非国民が居住しているが、この数字はより広範な非国民人口をカバーしており、不法移民のみを指すものではない。\n\n一方、ラムザ首相は、隣国のサラワク州と比べて同州の頻繁な政権交代を引き合いに出し、政情不安がサバ州の発展のもう一つの障害であると指摘した。\n\n同氏は、サバ州で有権者が未定の割合が増加していることで政権交代の可能性が高まる可能性があり、長期的な開発政策の継続性を守ることが不可欠だと述べた。\n\n「以前は、おそらく過去 10 年間では、その割合はわずか 10% から 15% でしたが、現在ではサバ州では 50% です。\n\n「私たちには有権者がまだ決まっていないため、政権交代のリスクはすでに存在しています。\n\n「現時点では、私たちの計画と政策はすでに整っていると思いますが、問題は、政権が交代するたびにすべてを変更しなければならないことです。\n\n「だから、もう一度最初からやり直さなければいけないんです」と彼は言った。\n\nラムザ氏は、政治的安定とは必ずしも同じ政権を無期限に維持することを意味するものではなく、むしろ開発計画への混乱を防ぐための制度的安全策を確立することを意味すると強調した。\n\n「これを行うために必要な方法の 1 つは、すべてを制度化することです。私たちの計画が何であれ、それを変更するのがはるかに困難になるように、それを制度化する必要があります。」\n\n第18回GCETは、「中国とアセアンの岐路に立つサバ州：連結性、投資、成長の共有」をテーマにサバ州政府が主催し、地域の貿易、投資、技術協力を強化するために政策立案者、ビジネスリーダー、投資家、学者が一堂に会する。\n\nまた、戦略分析政策研究所会長のダトゥク・パメラ・ヨン博士、マレーシア太平洋研究センター首席顧問オ・エイ・スン博士、クアラルンプール香港経済貿易局のオウィン・フォン所長、正河国際協力機構の孫志国局長も出席した。\n\nこのセッションは、KSIアジア太平洋戦略研究所副会長のダトゥク・セリ・モフド・イクバル・ラウサー氏が司会を務めた。\n\nサミットの開会セッションには、世界ビジネス会議所共同会長のタン・スリ・リム・ホック・サン氏と中国開発研究所会長のファン・ガン教授も登場し、タン・スリ・マイケル・ヨー氏がサミットの組織委員長を務めた。",
-   "summary_ja2": "マレーシア統計局の現在の人口推計によると、サバ州には2026年時点で約103万人の非国民が居住しているが、この数字はより広範な非国民人口をカバーしており、不法移民のみを指すものではない。同氏は、サバ州で有権者が未定の割合が増加していることで政権交代の可能性が高まる可能性があり、長期的な開発政策の継続性を守ることが不可欠だと述べた。"
+   "figures": []
   },
   {
    "title": "Born in Malaysia without valid identity, MHO appeals for MyKAS issuance",
@@ -1533,7 +1701,7 @@
    "title": "Sabah Employers Fined Total Of RM2.1 Mln This Year - Immigration",
    "summary": "Sabah, Immigration, employer, compounds, Sh Sitti",
    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1YdzRXdjdwVXdzTXo0T2tjVTE4Q3J6S3hLSGpGb1laMlhqN2d1VlhCOHIwTll3UzVlaFF2VEstLWJfaDZLTUc0X05EM1FrS2xQREF5US02QjJtdUFVWTFITUM0SQ?oc=5",
-   "source": "bernama",
+   "source": "Bernama",
    "date": "2026-11-05T08:00:00Z",
    "lang": "en",
    "origin": "news",
@@ -1644,6 +1812,38 @@
      "raw": "58 kanak-kanak"
     }
    ]
+  },
+  {
+   "title": "Over 1,000 Filipinos, including 122 children, deported from Sabah as crackdown intensifies | Malou Talosig-Bartolome",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQTUczUDFzTHdkNlFVVGEwMkJZTkpMWWlSWWgxRmVFY3RIc0pGdlVQOFUzVGhfZHFMUG1FU05vTFJJNkxsaU9YV3M3a3FLR1NVOUZfV194Nm03d08zZzRlTWpCNV9TN3gtQnYtdXV6Z25YZEFkaWlpd2VaVjFESldDYkViMjBfS01yM2ZOR3J3eHBjWmhOUXhBeFVOWktQQzd6OTVBc0Rwa2ROd3pjQkljOUxRSEZ5aHBOdGVWQzJDZ09rTFpWVEZ5Tw?oc=5",
+   "source": "BusinessMirror",
+   "date": "2026-11-02T08:00:00Z",
+   "lang": "en",
+   "origin": "news",
+   "query": "Sabah immigration detention OR deportation",
+   "id": "789bab0d1cab",
+   "tags": [
+    "入管・摘発",
+    "子ども"
+   ],
+   "title_ja": "弾圧が激化する中、122人の子供を含む1,000人以上のフィリピン人がサバ州から強制送還 |マロウ・タロシグ・バルトロメ",
+   "summary_ja": "",
+   "first_seen": "2026-12-11T15:36:06Z",
+   "impact": 0,
+   "issues": [
+    "摘発・収容・送還"
+   ],
+   "figures": [
+    {
+     "n": 122,
+     "kind": "送還",
+     "raw": "122 children"
+    }
+   ],
+   "url_real": "https://businessmirror.com.ph/2026/11/02/over-1000-filipinos-including-122-children-deported-from-sabah-as-crackdown-intensifies/?ki-cf-botcl=1",
+   "enriched": "blocked",
+   "enriched_v": 3
   },
   {
    "title": "Over 1,000 Filipinos, including 122 children, deported from Sabah as crackdown intensifies",
@@ -1818,7 +2018,7 @@
   {
    "title": "800 undocumented Filipinos deported from Sandakan Port",
    "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNQzdNbUI3UU9ITGwydlhaMFZDZW9vMVF5QW96THZicnJ3VjhhOVRYOHNNMnQtVFo5T1JVV3cwV2xfRVhzUkV1dWdlMkd3T3VzdmhUSklSWDlQbThQQnR2Q3Jsc2wwLUJVQXNvRkFrOVRpSVY2b3JWWkpseV9PTEpUU3BKQ3VqblZPUFhyd2FxT1hwUGJoZHFYdnYyZG52ckRu?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOS3NsS1lSRS1FUkxaOXlsVzUxLVVvcEFxN2hELWR4aXV1SGJBdzNla1NRSy00c0hVMEhzTmp6amJua2hiLVYwQVQtZUN4b3l0VjdHUlcwNTF1a0ZYYlhxTFRhcVJncmVlU3F1aG5XelExbVd4OEx4UXdweWQ4UTZ6cDlBZlFzY2JwalJuTHY1RDBWUEszdlk4TEFmQUlBYVhuUHZUZGlZY3paQjFuanROMXRUaGxNc1JZWTl1STF1NlIxdERFZ1IwN3BPVDlCYlZ1c2c?oc=5",
    "source": "Daily Express Malaysia",
    "date": "2026-10-29T07:00:00Z",
    "lang": "en",
@@ -3171,7 +3371,7 @@
    "summary": "SEMPORNA: Undocumented Bajau Laut youths in Sabah face exploitation and limited employment opportunities as changes to their traditional sea-based livelihoods add to their challenges.",
    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNbFV0U3NpMnpfR1FxSXRQZnozSGI4M3UxaGxoRlJqT09vQnZRd3hxNTU4RmNYN3R5Mk4wQzM3VExFYmd3UFluQkRTMWExcjhhdDNWYS1hdEQ0NldkREg4TEpERWRxYm9QQUR1T1dUSE9aVHJoNHQycmItUTBOY3hlLWptNjJOakkxSDNHUEYzMm1kUFhwaHZsZUUtUElyNXY4T1N6NFU0UTJKRWPSAbABQVVfeXFMTThieW9vZG1ldkFYODVNdEljTmFwRjdQVXBIQW9LSWdEa0M0djJEcTJTLUQ0T0RDQnF4M1ZDMHVmTUNVMGxzNTJFOU5JcVJEd3hYaDdPN2N2Sko0SzBUa1ZjdVpaSnVaQ3lkcXYxWllHMzVSMW9qQ2N5Z1l2MzAwQmE4Z2VqN29HbjNFWTJEcFVxOXc1MUZURjQzMF9XeXpFT2haOHJtdGlBNXhaZzdXUFY?oc=5",
    "source": "NST Online",
-   "date": "2026-09-29T09:58:50Z",
+   "date": "2026-09-29T07:00:00Z",
    "lang": "en",
    "origin": "news",
    "query": "Sabah undocumented",
@@ -4999,6 +5199,68 @@
    ]
   },
   {
+   "title": "44 Foreigners Arrested In Sabah Immigration Enforcement Operations",
+   "summary": "KOTA KINABALU: July 31, 2026 – A total of 44 foreign nationals have been arrested in enforcement operations conducted by the Sabah Immigration Department",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOcHFWMzhxeUpqVDNvM0tXT0FOYmlocHduZzh0T0ZxRE5mbjkzSDJGNTlGYVplVnlsd2RnOEU2a3ZTSlVPQmZnRng0YUNKaXY1ay1vaDVSdjl4UGRQR3pGVGRoQW9zLWdRbTJoakJFMlhhY1ZXYzNqc1pWVnZYUFhscWFFYzE1VW9hWjhnUHVYMFlSYkJLZkE?oc=5",
+   "source": "TV Sabah News",
+   "date": "2026-07-31T07:00:00Z",
+   "lang": "en",
+   "origin": "news",
+   "query": "Sabah stateless",
+   "id": "cab01f4f296b",
+   "tags": [
+    "入管・摘発"
+   ],
+   "title_ja": "サバ州入国管理捜査で外国人44人を逮捕",
+   "summary_ja": "コタキナバル：2026年7月31日 – サバ州入国管理局による強制捜査で合計44人の外国人が逮捕された",
+   "first_seen": "2026-12-11T15:36:06Z",
+   "impact": 0,
+   "issues": [
+    "摘発・収容・送還"
+   ],
+   "figures": [
+    {
+     "n": 44,
+     "kind": "拘束",
+     "raw": "44 Foreigner"
+    },
+    {
+     "n": 179,
+     "kind": "拘束",
+     "raw": "179 individu"
+    },
+    {
+     "n": 13,
+     "kind": "拘束",
+     "raw": "13 individu"
+    },
+    {
+     "n": 97,
+     "kind": "拘束",
+     "raw": "97 individu"
+    },
+    {
+     "n": 34,
+     "kind": "拘束",
+     "raw": "34 foreigner"
+    },
+    {
+     "n": 69,
+     "kind": "拘束",
+     "raw": "69 individu"
+    }
+   ],
+   "url_real": "https://tvsabahnews.com/44-foreigners-arrested-in-sabah-immigration-enforcement-operations/",
+   "image": "https://tvsabahnews.com/wp-content/uploads/2026/07/8c9ae134-989b-49e0-b826-b4529eed6f8d.jpeg",
+   "image_alt": "44 foreigners arrested in Sabah immigration enforcement operations",
+   "site_name": "TV Sabah | News Portals",
+   "body": "KOTA KINABALU: July 31, 2026 – A total of 44 foreign nationals have been arrested in enforcement operations conducted by the Sabah Immigration Department across Kota Kinabalu, Keningau and Tawau on Monday\n\nDuring the operations, 179 individuals were screened, with 44 foreigners detained on suspicion of various immigration offences, including failure to possess valid documents and violation of pass conditions under the Immigration Act 1959/63.\n\nIn Kota Kinabalu, Operations “Ajar” and “Gegar” screened 13 individuals, resulting in the arrest of four foreigners – one adult male Italian national and three adult female Chinese nationals.\n\nIn Tawau, Operations “Selera” and “Sapu” screened 97 individuals, with 34 foreigners detained. Those arrested comprised 14 Filipino nationals (13 adult males and one adult female) and 20 Indonesian nationals (11 adult males, five adult females, two male children and two female children).\n\nIn Keningau, Operations “Jaja” and “Kutip” screened 69 individuals, with six foreigners detained. The arrests involved four Filipino nationals (two adult males, one adult female and one female child) and two adult female Indonesian nationals.\n\nThe Sabah Immigration Department said enforcement operations would continue to be stepped up periodically to curb the presence of undocumented migrants and ensure compliance with the country’s immigration laws.",
+   "body_ja": "コタキナバル：2026年7月31日 – 月曜日、コタキナバル、ケニンガウ、タワウ全域でサバ州入国管理局が実施した強制捜査により、合計44人の外国人が逮捕された\n\n作戦中、179人が検査され、そのうち44人の外国人が有効な書類の不所持や1959/63年移民法に基づく通行条件違反など、さまざまな入国犯罪の容疑で拘留された。\n\nコタキナバルでは、「アジャール」作戦と「ゲガル」作戦により13人が検査され、その結果、イタリア国籍の成人男性1人、中国国籍の成人女性3人の外国人4人が逮捕された。\n\nタワウでは「セレラ」作戦と「サプー」作戦により97人が検査され、外国人34人が拘束された。逮捕されたのはフィリピン人１４人（成人男性１３人、成人女性１人）とインドネシア人２０人（成人男性１１人、成人女性５人、男児２人、女児２人）であった。\n\nケニンガウでは「ジャジャ」作戦と「クティプ」作戦により69人が検査され、外国人6人が拘束された。逮捕にはフィリピン人４人（成人男性２人、成人女性１人、女児１人）とインドネシア人の成人女性２人が関与した。\n\nサバ州移民局は、不法移民の存在を抑制し、同国の移民法の順守を確保するために、今後も定期的に取り締まりを強化していくと述べた。",
+   "enriched": "ok",
+   "enriched_v": 3,
+   "summary_ja2": "コタキナバル：2026年7月31日 – 月曜日、コタキナバル、ケニンガウ、タワウ全域でサバ州入国管理局が実施した強制捜査により、合計44人の外国人が逮捕された  作戦中、179人が検査され、そのうち44人の外国人が有効な書類の不所持や1959/63年移民法に基づく通行条件違反など、さまざまな入国犯罪の容疑で拘留された。"
+  },
+  {
    "title": "Dua PATI terkait kes bunuh kanak-kanak dipenjara kerana masuk Sabah secara haram",
    "summary": "Dua pendatang asing tanpa izin (PATI) yang ditahan bagi membantu siasatan kes pembunuhan seorang kanak-kanak perempuan berusia 10 tahun dijatuhi hukuman penjara empat bulan selepas mengaku bersalah…",
    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQeENKaEV3V1VBYlBRQVRESDUxcFdtUno4VVdTZkVuTl9Nd0oxWlpiVkNVdzQ3MC1keDgtdVh4Znk3VzRCeC1JRGlUc0xnQmZRei1zOTJmLUxjcVZ0aUlGcWI1MGk2SDMxSXUwRi1adkx5Zi0xU2c3Y1ZfTU9LZS1RSnFFZUlaY0hTMVhMRkV0ZUNJU0EwR2pKbFVhU1BWRkF4Q2dmUHQ5bTYxRVZqZjU4bDJoNFFqUQ?oc=5",
@@ -5447,7 +5709,7 @@
    "title_ja": "サバ州入国管理局（JIM）は、過密な収容施設とサバ州のフィリピン国民の死亡に関するソーシャルメディアでのウイルスの主張に関して、正式に否定を発表した。報道は、出回っている画像がジム・サバからのものではないことを明らかにしている",
    "first_seen": "2026-08-30T21:24:05Z",
    "url_real": "https://www.facebook.com/MalaysiaGazette/videos/jim-sabah-nafi-depot-tahanan-sesak-warga-filipina-mati-mgflash-katanya-semua-tah/1569617291421160/",
-   "image": "https://scontent-atl3-1.xx.fbcdn.net/v/t15.5256-10/755867915_2236356793576228_7363731188607789367_n.jpg?_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=596eb7&_nc_ohc=3YgagXqSULcQ7kNvwF9-vFL&_nc_oc=AdoFYQsXtXYsPwZMuOOoIY-SYeWdzwfNPbMqsROKr51Nv7ZFMvbKlNXurAZbE-Wy3so&_nc_zt=23&_nc_ht=scontent-atl3-1.xx&_nc_gid=E8OiuiR1o_W3zsUUiFI7DQ&_nc_ss=79389&oh=00_AQXIK1_6GxyOu5QJ2-dOEQk6XiZS_MgLvBg4xtYgs4lX7A&oe=6B2110AD",
+   "image": "https://scontent-ord5-2.xx.fbcdn.net/v/t15.5256-10/755867915_2236356793576228_7363731188607789367_n.jpg?_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=596eb7&_nc_ohc=3YgagXqSULcQ7kNvwEMchYV&_nc_oc=Adp2BWzfu80tDpK9-mB3Y3a0qM_V-eYPDTSzrjli5wklN55d_xz5N2_SKVOrEkA7vQU&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&_nc_gid=mePBpapCEzSWEu9fBB_C4A&_nc_ss=79389&oh=00_AQWAUj76_ork3M2VfVAnxNwfXjIXPINiKkUjA6quzY5Adg&oe=6B21F1AD",
    "image_alt": "405K views · 4.2K reactions | JIM Sabah Nafi Depot Tahanan Sesak, Warga Filipina Mati  #MGFlash \n\nKatanya, semua tahanan warganegara Filipina yang ditempatkan di Depot Tahanan Imigresen Sabah berada dalam keadaan baik sementara menunggu proses penghantaran pulang ke negara asal. \n\n#malaysiagazette #depottahananimigeresen | Malaysia Gazette",
    "enriched": "nobody",
    "enriched_v": 3,
@@ -6964,7 +7226,7 @@
    "title_ja": "マレーシア国際人道支援機関（MHO）は政府に対し、サバ州の無国籍者専用の身分証明書を直ちに作成し、無国籍者が社会から疎外され続けることを防ぐよう要請した。",
    "first_seen": "2026-10-09T18:28:03Z",
    "url_real": "https://www.facebook.com/MalaysiaGazette/posts/pertubuhan-kemanusiaan-masyarakat-antarabangsa-malaysia-mho-menggesa-kerajaan-se/1512165217621511/",
-   "image": "https://scontent-atl3-1.xx.fbcdn.net/v/t39.99422-6/728819957_27245781978365036_6367236425848268632_n.png?stp=dst-jpg_tt6&cstp=mx1200x1500&ctp=p600x600&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=cae128&_nc_ohc=2bQMaajPGGEQ7kNvwGh1G_B&_nc_oc=AdrfrlkbBSY5KkmF22C2U7kYhsP7ugsfAW7_6glbsZwSCO4OsW6yBwh5yZ4DwwQD_KI&_nc_zt=14&_nc_ht=scontent-atl3-1.xx&_nc_gid=D7HPI7wos4QfvXh8Qlrkiw&_nc_ss=79389&oh=00_AQUwizYP_oHDMBdcM0R8LfHeRy7T8y79Xp2UUq-wEtwKjw&oe=6B2119AF",
+   "image": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.99422-6/728819957_27245781978365036_6367236425848268632_n.png?stp=dst-jpg_tt6&cstp=mx1200x1500&ctp=p600x600&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=cae128&_nc_ohc=2bQMaajPGGEQ7kNvwHW766F&_nc_oc=AdqVLXpQ7JTfsnThUt0JdW6Escct6LyQbjYzKUX64DEKJN-bsjRuV9wFuWqU1e3jCyc&_nc_zt=14&_nc_ht=scontent-ord5-1.xx&_nc_gid=RLdBaYcHqe6Gh0UXW5M8eA&_nc_ss=79389&oh=00_AQUVkZXqgulA_MuCm75jrRn1siA3jurfkqxbjbnrLlm_kA&oe=6B21FAAF",
    "image_alt": "Malaysia Gazette",
    "enriched": "nobody",
    "enriched_v": 3,
@@ -8167,7 +8429,7 @@
    "url_real": "https://www.dailyexpress.com.my/news/282132/action-urged-on-stateless-issue-mykas-proposal/",
    "image": "https://www.dailyexpress.com.my/uploads/news2/2026/05/Jafery_Jomion_2.jpg",
    "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS2rAwDeJTJUuVPbIjgVI38xc4N0bMFk2jJRp4tPT6D1BavH5Y0o3isgygv4Gssr3dWzj_Yx8Oyf2ow0w",
-   "enriched": "failed",
+   "enriched": "blocked",
    "enriched_v": 3,
    "summary_ja2": "コタキナバル：外国人労働者雇用者協会（ペマバ）サバ州支部は、MyKAS発行提案を支持し、サバ州の無国籍者に対処するための政府の緊急措置を要請した。",
    "summary_ja": "コタキナバル：外国人労働者雇用者協会（ペマバ）サバ州支部は、MyKAS発行提案を支持し、サバ州の無国籍者に対処するための政府の緊急措置を要請した。",
@@ -12368,43 +12630,7 @@
      "raw": "65 individu"
     }
    ]
-  },
-  {
-   "title": "Young Voices: The lottery of birth: Sabah’s stateless youth",
-   "summary": "Whenever I return to Kota Kinabalu, I fall back into a rhythm that feels older than me — my mother’s siblings at the dinner table, the smoke of lamb roasting outside, the sea stretching endlessly beyond the garden. Each visit reminds me how rooted I am here. We may share the same waters but not t...",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5zbDJiTHpEcjczY01hOEZxOGNuWHJUeDlkdXJYbHdGUW5HQ2VtNkxydUdjSlZVN01BamVqcUhSWllpLUtqczRLZ3Q3ZDdxcWVk?oc=5",
-   "source": "The Edge Malaysia",
-   "date": "2025-11-06T08:00:00Z",
-   "lang": "en",
-   "origin": "news",
-   "query": "Sabah stateless",
-   "id": "172d3915324f",
-   "tags": [
-    "無国籍"
-   ],
-   "title_ja": "若い声: 誕生の宝くじ: サバ州の無国籍の若者",
-   "first_seen": "2026-08-09T01:55:15Z",
-   "url_real": "https://theedgemalaysia.com/node/777208",
-   "image": "https://assets.theedgemarkets.com/P58-Sabah-TEM1599_Forum_theedgemalaysia.jpg",
-   "image_alt": "Young Voices: The lottery of birth: Sabah’s stateless youth",
-   "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSszqr-aIjJAECyi9J-fe6kA1k_jWJTw7axLp6GEQIzb7Uyn1Rxj4FsfgzdWBJ1KZFGI1o&fopt=w275-h165-rw-dcDUCWCqIK",
-   "site_name": "The Edge Malaysia",
-   "enriched": "ok",
-   "enriched_v": 3,
-   "body": "This article first appeared in Forum, The Edge Malaysia Weekly on November 3, 2025 - November 9, 2025\n\nWhenever I return to Kota Kinabalu, I fall back into a rhythm that feels older than me — my mother’s siblings at the dinner table, the smoke of lamb roasting outside, the sea stretching endlessly beyond the garden. Each visit reminds me how rooted I am here. We may share the same waters but not the same horizon. My visits end with a plane ticket home; theirs are bounded by a legal invisibility that no departure can undo.\n\nFor hundreds of thousands of children in Sabah, the day opens with uncertainty — a gate that may not swing wide at school, a home that may not be theirs tomorrow, an illness that may linger with no remedy in sight. The same city that anchors me leaves them adrift — separated not by hope or humanity but by the accident of birth and the recognition it withholds. And this invisibility is not abstract: it has roots in decades of history, in policies that were never resolved and in politics that make acknowledging these children almost taboo.\n\nStatelessness, put simply, means growing up without papers that prove you exist. In Sabah, this is the fate of many children born to undocumented Filipino migrants. Malaysia does not grant citizenship by birth, so without their parents’ documents, these children are denied one of their own. Families often avoid the authorities entirely, knowing that a request for a birth certificate could just as easily end in detention or deportation. The problem is not new. Migrants arrived in waves during the 1970s, fleeing conflict in the Southern Philippines. Some received papers; many did not.\n\nDecades later, their children and grandchildren remain invisible in the only country they have ever called home. And everything else — education, healthcare and legal employment — begins with that first piece of paper. I think back to my own childhood, when school meant exams I resented and clinics meant queues I dreaded. For stateless children, those same places exclude them: schools that turn them away, hospitals they cannot enter and futures out of reach. What I once treated as routine is, for them, a luxury they may never know.\n\nIf the problem seems so clear, why has it lasted for generations? The memory of “Project IC” — the alleged mass granting of identity cards to migrants for political gain in the 1970s and 1980s — still fuels mistrust. For many Sabahans, any attempt to regularise migrants looks like the start of “Project IC 2.0”, a threat to jobs and resources in a state already stretched thin. Their unease is real. Work is scarce, competition is high and no one wants to feel erased in their own home. But directing that frustration at children who never chose their circumstances misses the point. A generation left outside the school system does not only harm them — it burdens Sabah as a whole. The choice is not between locals and migrants but between cycles of exclusion or a shared future.\n\nMalaysia already has a tool to prevent invisibility: the red birth certificate, a document meant for non-citizens that at least records a child’s existence. But in Sabah, what should be a safeguard is a maze of obstacles. Parents without their own documents are turned away. Many avoid registration entirely, fearing that walking into an office could end in incarceration. The outcome often depends less on the rules than on which officer happens to be behind the desk. Suspicion hangs over every application as if acknowledging a child’s birth is tantamount to granting them citizenship. For most of us, a birth certificate is a forgotten paper in a drawer, pulled out only when needed. For the stateless in Sabah, it is the line between safety and risk — it is survival.\n\nThe paradox is stark: the problem is not the absence of policy but the refusal to make it work. And the cost of that inaction is borne not only by the children kept invisible but by Sabah itself: every unregistered child is pushed into poverty, informal work and crime — feeding the very fears used to justify their exclusion. Out West, by contrast, a focused non-governmental organisation-United Nations High Commissioner for Refugees partnership helped shrink statelessness among Indian plantation workers’ families from 40,000 in 2009 to around 12,400 by 2017. That may not be Sabah but it is proof that when an issue is stripped of politics, solutions can follow. The longer recognition is delayed, the more Sabah pays the price.\n\nIn Sabah, solutions must begin small, incremental and rooted in trust. The first step is simple: ensure that every child born is issued some form of documentation, even just a red non-citizen birth certificate. Recognition does not mean citizenship but it does mean visibility. A starting point without which nothing else is possible. Identification should not be a privilege; it should be a right. Parents must also be able to register their children without the shadow of detention; separating birth registration from immigration enforcement is essential. Where papers are missing, communities themselves can help fill the gaps with affidavits from teachers, village heads and so on. And above all, these measures must feel owned by Sabahans — framed not as a federal scheme but as an investment in Sabah’s future — one that protects everyone by ignoring no one.\n\nPolicymakers may treat statelessness as a problem too delicate to touch but delay is detrimental. Every year of inaction deepens poverty, narrows opportunity and wastes lives that Sabah cannot afford to lose. These children are not outsiders; they are growing up on the same coasts, under the same skies, in the only home they have ever known. I was born into papers and privilege; they were born into invisibility. That is the only difference — not ambition, not humanity, only the lottery of birth. Yet that accident of circumstance has been allowed to dictate an entire generation’s future. To recognise them is not an act of generosity; it is our responsibility.\n\nXuen Lin is studying for a BSc in International Development with Economics at the University of Bath. She did a stint at The Edge for her summer internship.\n\nSave by subscribing to us for your print and/or digital copy.\n\nP/S: The Edge is also available on Apple's App Store and Android's Google Play.\n\nLevel 3, Menara KLK, 1 Jalan PJU 7/6, Mutiara Damansara, 47810 Petaling Jaya, Selangor, Malaysia",
-   "body_ja": "この記事は、2025 年 11 月 3 日から 2025 年 11 月 9 日にかけて、フォーラム、The Edge Malaysia Weekly に初掲載されました。\n\nコタキナバルに戻るといつも、私よりも年をとったようなリズムに戻ります。食卓にいる母の兄弟たち、外で焼かれる子羊の煙、庭の向こうに果てしなく広がる海。訪問するたびに、自分がここにどれほど根付いているかを思い出します。私たちは同じ海域を共有しているかもしれませんが、同じ地平線を共有しているわけではありません。私の訪問は帰りの飛行機のチケットをもらって終わります。彼らのものは法的に不可視性によって制限されており、離脱によって元に戻すことはできません。\n\nサバ州の何十万人もの子どもたちにとって、一日は不安な気持ちで始まります。学校では門が開かないかもしれない、家が明日自分のものではなくなるかもしれない、治療法が見つからずに長引くかもしれない病気などです。私を支えている同じ都市が、彼らを漂流させます。希望や人間性によってではなく、誕生の偶然とそれが保留している認識によって隔てられています。そして、この不可視性は抽象的なものではなく、数十年の歴史、決して解決されなかった政策、そしてこれらの子供たちを認めることをほぼタブー視している政治に根ざしています。\n\n無国籍とは、簡単に言うと、自分の存在を証明する書類を持たずに育つことを意味します。サバ州では、これがフィリピン人不法移民から生まれた多くの子供たちの運命である。マレーシアは出生による市民権を与えていないため、両親の書類がなければ、これらの子供たちは自分の市民権を取得することを拒否されます。出生証明書の要求は簡単に拘留や国外追放につながる可能性があることを知っているため、家族は当局を完全に避けることが多い。この問題は新しいものではありません。 1970年代、フィリピン南部の紛争から逃れて移民たちが押し寄せた。書類を受け取った人もいました。多くの人はそうではありませんでした。\n\n数十年が経った今でも、彼らの子供たちや孫たちは、彼らが故郷と呼んだ唯一の国で姿を見せていない。そして、教育、医療、合法的な雇用など、その他すべては最初の紙から始まります。私自身の子供時代を思い出します。当時、学校といえば試験が嫌いで、クリニックといえば行列が怖かったです。無国籍の子どもたちにとって、同じ場所が彼らを排除します。彼らを追い払う学校、入れない病院、手の届かない未来などです。私がかつて日常として扱っていたことは、彼らにとっては決して知らない贅沢かもしれません。\n\n問題がこれほど明らかだとしたら、なぜそれが何世代にもわたって続いてきたのでしょうか? 1970年代と1980年代に政治的利益のために移民に身分証明書を大量に与えたとされる「プロジェクトIC」の記憶は、今でも不信感を煽っている。多くのサバハンにとって、移民を正規化しようとする試みは、すでに手薄になっている州の雇用と資源に対する脅威である「プロジェクトIC 2.0」の始まりのように見える。彼らの不安は本物だ。仕事は不足しており、競争は激しく、誰も自分の家で抹殺されたと感じたくありません。しかし、そのフラストレーションを自分の状況を決して選択しなかった子供たちに向けるのは、的外れです。学校制度から外れた世代は彼らに害を及ぼすだけでなく、サバ州全体に負担をかけます。選択は地元住民か移民かということではなく、排除のサイクルか、それとも共通の未来かということだ。\n\nマレーシアにはすでに、透明化を防ぐツールがある。それは、少なくとも子供の存在を記録する、非国民向けの文書である赤い出生証明書である。しかしサバ州では、安全装置であるべきものは障害物の迷路だ。書類を持たない保護者は拒否されます。多くの人は、オフィスに足を踏み入れると投獄される可能性があることを恐れて、登録を完全に避けています。多くの場合、結果は規則よりも、どの警察官がたまたま机の後ろにいるかによって決まります。子どもの出生を認めることが市民権を与えるのと同じことであるかのように、あらゆる申請に疑惑がつきまといます。私たちのほとんどにとって、出生証明書は引き出しの中に忘れられ、必要なときだけ取り出される紙のようなものです。サバ州の無国籍者にとって、それは安全とリスクの境界線であり、生き残ることです。\n\nこの矛盾は明らかです。問題は政策がないことではなく、政策を機能させることを拒否することです。そして、その無策の代償は、目に見えないままにされている子どもたちだけでなく、サバ州そのものが負担している。登録されていないすべての子どもたちは、貧困、非公式の労働、犯罪に追い込まれており、彼らの排除を正当化するために使われるまさに恐怖を煽っている。対照的に、西部では、重点を置いた非政府組織と国連難民高等弁務官のパートナーシップにより、インドのプランテーション労働者家族の無国籍者は2009年の4万人から2017年までに約1万2,400人に減少することができた。これはサバ州ではないかもしれないが、問題を政治から取り除いても解決策は後からついてくるという証拠だ。認定が遅れれば遅れるほど、サバ州が支払う代償は大きくなる。\n\nサバ州では、解決策は小さく、段階的に、信頼に根ざしたものから始めなければなりません。最初のステップは簡単です。生まれるすべての子供に、赤色の非国民出生証明書だけでも、何らかの書類が発行されるようにすることです。承認は市民権を意味するものではありませんが、知名度を意味します。それなしでは何も不可能な出発点。身分を証明することが特権であってはなりません。それは権利であるべきです。親はまた、拘留の影なしに子供を登録できなければなりません。出生登録を入国管理から分離することが不可欠です。書類が不足している場合は、コミュニティ自体が教師や村長などの宣誓供述書で不足部分を埋めるのに役立ちます。そして何よりも、これらの措置は、連邦政府の計画ではなくサバ州の将来への投資として組み立てられており、誰も無視することなく全員を守るものであり、サバ州人自身のものであると感じられるものでなければなりません。\n\n政策立案者は無国籍を触れられないほどデリケートな問題として扱うかもしれないが、遅れは有害である。毎年無策が貧困を深め、機会を狭め、サバ州が失うわけにはいかない命を無駄にしている。この子供たちは部外者ではありません。彼らは同じ海岸、同じ空の下、これまでに知っている唯一の家で育っています。私は論文と特権の中で生まれました。彼らは目に見えない状態で生まれました。唯一の違いは、野心でも、人間性でもなく、ただ誕生の抽選だけです。しかし、その状況の偶然が、世代全体の将来を決定することを許されています。彼らを認識することは寛大な行為ではありません。それは私たちの責任です。\n\nXuen Lin はバース大学で経済学と国際開発の学士号を取得するために勉強しています。彼女は夏のインターンシップのためにThe Edgeで働いていました。\n\n印刷版および/またはデジタル コピーを購読して節約してください。\n\n追記: The Edge は Apple の App Store と Android の Google Play からも入手できます。\n\nLevel 3, Menara KLK, 1 Jalan PJU 7/6, Mutiara Damansara, 47810 Petaling Jaya, Selangor, Malaysia",
-   "summary_ja2": "この記事は、2025 年 11 月 3 日から 2025 年 11 月 9 日にかけて、フォーラム、The Edge Malaysia Weekly に初掲載されました。無国籍とは、簡単に言うと、自分の存在を証明する書類を持たずに育つことを意味します。マレーシアは出生による市民権を与えていないため、両親の書類がなければ、これらの子供たちは自分の市民権を取得することを拒否されます。",
-   "summary_ja": "コタキナバルに戻るといつも、私よりも年をとったようなリズムに戻ります。食卓にいる母の兄弟たち、外で焼かれる子羊の煙、庭の向こうに果てしなく広がる海。訪問するたびに、自分がここにどれほど根付いているかを思い出します。私たちは同じ水を共有しているかもしれませんが、同じではありません...",
-   "impact": 3,
-   "issues": [
-    "市民権の申請",
-    "出生登録",
-    "摘発・収容・送還",
-    "教育アクセス",
-    "医療アクセス"
-   ],
-   "figures": []
   }
  ],
- "enriched_at": "2026-12-10T23:23:13Z"
+ "enriched_at": "2026-12-11T15:39:34Z"
 }
