@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-13T22:05:42Z",
- "count": 338,
+ "updated": "2026-12-14T14:44:23Z",
+ "count": 342,
  "tags": {
-  "入管・摘発": 219,
+  "入管・摘発": 223,
   "市民権": 45,
   "無国籍": 39,
+  "子ども": 25,
   "難民": 24,
-  "子ども": 23,
   "政策・政治": 20,
   "人権・NGO": 11,
   "バジャウ": 11,
@@ -15,7 +15,7 @@
   "教育": 3
  },
  "sources": {
-  "TV Sabah News": 55,
+  "TV Sabah News": 56,
   "Sabah Media": 46,
   "Daily Express Malaysia": 29,
   "The Star": 20,
@@ -23,19 +23,19 @@
   "sabahnews.com.my": 14,
   "Borneo Post": 11,
   "Berita Harian": 10,
-  "Jesselton Times": 8,
+  "Jesselton Times": 9,
   "Astro Awani": 8,
   "Malay Mail": 7,
   "THE MALAYSIA PRESS": 6,
   "Free Malaysia Today": 6,
   "sabahnewstoday.net": 6,
+  "MalaysiaGazette": 5,
   "Malaysiakini": 5,
   "Saluran 122": 5,
   "Bernama": 5,
   "Sayang Sabah": 5,
   "Portal Berita RTM": 5,
   "Buletin TV3": 4,
-  "MalaysiaGazette": 4,
   "tvsabahnews.com": 4,
   "Harian Metro": 4,
   "Sabah Post": 4,
@@ -46,6 +46,7 @@
   "Sinar Harian": 2,
   "Warta Oriental": 2,
   "Newswav": 2,
+  "BusinessMirror": 2,
   "Utusan Malaysia": 2,
   "Utusan Borneo": 2,
   "PressReader": 2,
@@ -53,7 +54,6 @@
   "The Edge Malaysia": 1,
   "DayakDaily": 1,
   "Head Topics": 1,
-  "BusinessMirror": 1,
   "Inquirer.net": 1,
   "UNHCR - The UN Refugee Agency": 1,
   "Times Kuwait": 1,
@@ -76,6 +76,119 @@
   "Gempak": 1
  },
  "items": [
+  {
+   "title": "Imigresen Sabah Tahan 111 PATI Dalam 15 Operasi Di Empat Daerah",
+   "summary": "Oleh: Nurul.N",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQUzZieTJZblFFMldtWTVpZGNvSWkxRV9XV2JWc0N3VlZnSmk3QXNaQTFndGliQjAyQmRsNVdIbkR4TmhiV2tRVXVpSnp3dFZnUlZpREx6Sy1FcGZoSFkwOURVa2VxNVV5TmpuTFV1V1U1RWQzLXV1UnNPcGZKdWdhcUtfdE96RE1UN2VmMldhYlNQUQ?oc=5",
+   "source": "TV Sabah News",
+   "date": "2026-12-14T14:35:14Z",
+   "lang": "ms",
+   "origin": "news",
+   "query": "Sabah PATI",
+   "id": "bf7b97cc339f",
+   "tags": [
+    "入管・摘発"
+   ],
+   "title_ja": "サバ州入国管理局、4地区の15件の作戦で111人のPATIを拘束",
+   "summary_ja": "投稿者: Nurul.N",
+   "first_seen": "2026-12-14T14:44:15Z",
+   "impact": 0,
+   "issues": [
+    "摘発・収容・送還",
+    "労働・雇用"
+   ],
+   "figures": [
+    {
+     "n": 111,
+     "kind": "拘束",
+     "raw": "111 pendatang"
+    }
+   ],
+   "url_real": "https://tvsabahnews.com/imigresen-sabah-tahan-111-pati-dalam-15-operasi-di-empat-daerah/",
+   "image": "https://tvsabahnews.com/wp-content/uploads/2026/12/E389F23A-74AE-4F12-8668-69288D3AA664_B16C8FC8-204C-46A3-A09E-2536C24F0A62.jpeg",
+   "image_alt": "Imigresen Sabah tahan 111 PATI dalam 15 operasi di empat daerah",
+   "site_name": "TV Sabah | News Portals",
+   "enriched": "ok",
+   "enriched_v": 3,
+   "body": "KOTA KINABALU: Seramai 111 pendatang asing tanpa izin (PATI) ditahan Jabatan Imigresen Malaysia (JIM) Sabah menerusi 15 operasi penguatkuasaan di empat daerah, iaitu Keningau, Tenom, Lahad Datu dan Tawau, dari 9 hingga 11 Disember lalu.\n\nPenahanan itu dilakukan hasil pemeriksaan terhadap 256 individu di beberapa lokasi strategik di daerah terbabit.\n\nDari jumlah tangkapan, 76 orang merupakan warga Filipina, terdiri daripada 23 lelaki dewasa, 19 wanita dewasa, 14 kanak-kanak lelaki dan 19 kanak-kanak perempuan.\n\nManakala 34 orang lagi merupakan warga Indonesia, melibatkan 14 lelaki dewasa, 14 wanita dewasa, seorang kanak-kanak lelaki dan lima kanak-kanak perempuan.\n\nTurut ditahan seorang wanita dewasa warga China.\n\nJIM Sabah dalam kenyataannya memaklumkan operasi penguatkuasaan akan terus dipergiatkan secara berterusan di lokasi strategik seluruh negeri untuk memastikan pematuhan undang-undang imigresen dan membanteras kehadiran PATI.\n\nOrang ramai turut diingatkan supaya tidak melindungi, menggaji atau membantu warga asing yang melanggar undang-undang negara.",
+   "body_ja": "コタキナバル：12月9日から11日にかけて、ケニンガウ、テノム、ラハダトゥ、タワウの4地区で15回の取締りを実施し、サバ州入国管理局（JIM）により合計111人の不法移民（PATI）が逮捕された。\n\n逮捕は、関係地域のいくつかの戦略的場所で256人を検査した結果行われた。\n\n逮捕者総数のうち、成人男性23人、成人女性19人、少年14人、少女19人の計76人がフィリピン国民である。\n\n残りの34人はインドネシア国民で、成人男性14人、成人女性14人、少年1人、少女5人が含まれている。\n\n成人の中国人女性も逮捕された。\n\nジム・サバ州知事は声明の中で、移民法の順守を確保し、不法滞在者の存在と闘うために、州内の戦略的な場所で取り締まり活動が継続的に強化され続けると述べた。\n\nまた国民は、国の法律に違反する外国人を保護、雇用、援助しないよう注意喚起されています。",
+   "summary_ja2": "コタキナバル：12月9日から11日にかけて、ケニンガウ、テノム、ラハダトゥ、タワウの4地区で15回の取締りを実施し、サバ州入国管理局（JIM）により合計111人の不法移民（PATI）が逮捕された。逮捕者総数のうち、成人男性23人、成人女性19人、少年14人、少女19人の計76人がフィリピン国民である。残りの34人はインドネシア国民で、成人男性14人、成人女性14人、少年1人、少女5人が含まれている。"
+  },
+  {
+   "title": "111 Undocumented Migrants, Including 39 Children, Detained in Sabah Immigration Raids",
+   "summary": "KOTA KINABALU: Behind the latest immigration enforcement figures in Sabah are 39 children caught up in the challenges faced by families living without valid immigration status. A total of 111 undocumented migrants, including 39 children, were detained during 15 enforcement operations conducted by the Sabah Immigration Department across four districts over three days beginning December...",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQUDRsWTFMRXc0SXd5Sjg2YmtzVHFaM1RFdW11V2xKRnpoa05CUmhZNVJfaDg0alQ5UnJmOENQY1gwWk1vbjYzMWt4NWEzM1d0QWUtZ0o5UUV3bXhkZzk3cWxSNTQybGlPYnBMTGtRNmk0Q3lWSWRjUnpVMlg1UzRabndwSHVtN2VhVnZ6MjYyUldoZUNqOURHMzVLUVlUUHJNa2pESHhyd1dDVVZQRXlSd25zTWdvZDc3SXlMVTJBRdIBxAFBVV95cUxOLW1xS0hFbGxIaWd0QUc0TjFtX3J6eDJWd1BIdkhQNlRmbVR0SktlUTlRamlZaTJfWjVBb3NYNHNab1dWZW5sOXVFRDBSS2NkeXE2WWtYamJGOE5lejFVZ1loNjEyaDJDc3VSdzJ3WllpenhQWFpHc3h3MV90SkU1YTZaMmlFWXZZVngzT2FpU1E4MVp4WXdVRl9KRkY0cG5xTGJQRHFzUnhiamJCXzE4c3JoX182VG9YdEhjRnc4TUhObERO?oc=5",
+   "source": "Jesselton Times",
+   "date": "2026-12-14T09:46:45Z",
+   "lang": "en",
+   "origin": "news",
+   "query": "Sabah undocumented",
+   "id": "80c761a3fe62",
+   "tags": [
+    "入管・摘発",
+    "子ども"
+   ],
+   "title_ja": "サバ州の移民襲撃で子供39人を含む不法移民111人が拘束される",
+   "summary_ja": "コタキナバル：サバ州における最新の移民取締りの数字の裏には、有効な在留資格を持たずに暮らす家族が直面する困難に巻き込まれている39人の子供たちの存在がある。サバ州入国管理局が12月から3日間で4つの地区にわたって実施した15回の強制捜査で、39人の子供を含む合計111人の不法移民が拘束された。",
+   "first_seen": "2026-12-14T14:44:15Z",
+   "impact": 0,
+   "issues": [
+    "摘発・収容・送還",
+    "教育アクセス",
+    "医療アクセス"
+   ],
+   "figures": [
+    {
+     "n": 111,
+     "kind": "拘束",
+     "raw": "111 Undocumented"
+    },
+    {
+     "n": 39,
+     "kind": "拘束",
+     "raw": "39 Children"
+    },
+    {
+     "n": 256,
+     "kind": "拘束",
+     "raw": "256 individu"
+    }
+   ],
+   "url_real": "https://jesseltontimes.com/2026/12/14/111-undocumented-migrants-including-39-children-detained-in-sabah-immigration-raids/",
+   "image": "https://jesseltontimes.com/wp-content/uploads/2026/12/IMG_20261214_174200.jpg",
+   "image_alt": "IMG_20261214_174200",
+   "site_name": "Jesselton Times",
+   "body": "KOTA KINABALU: Behind the latest immigration enforcement figures in Sabah are 39 children caught up in the challenges faced by families living without valid immigration status.\n\nA total of 111 undocumented migrants, including 39 children, were detained during 15 enforcement operations conducted by the Sabah Immigration Department across four districts over three days beginning December 9.\n\nThe operations covered several locations in Keningau, Tenom, Lahad Datu and Tawau, where immigration officers inspected 256 individuals and detained 111 foreign nationals suspected of violating immigration regulations.\n\nAccording to a statement by the Sabah Immigration Department, those detained comprised 75 Filipinos, including 23 men, 19 women, 14 boys and 19 girls.\n\nAnother 34 Indonesian nationals were detained, comprising 14 men, 14 women and six children. The remaining detainees were a Chinese woman and an American man.\n\nThe presence of 39 children among those detained highlights the human dimension of undocumented migration, particularly the vulnerability of young people who may find themselves caught in difficult circumstances beyond their control.\n\nWhile immigration enforcement remains necessary to uphold national laws and safeguard border security, the situation also draws attention to the challenges faced by children in migrant families, including their access to education, healthcare and a secure living environment.\n\nThe department said the operations were aimed at curbing the presence of undocumented migrants and preventing the misuse of immigration facilities.\n\nIt added that enforcement activities would continue to be intensified at strategic locations throughout Sabah to ensure compliance with the country’s immigration laws.\n\nThe public was also reminded not to shelter, employ or assist foreigners who violate immigration regulations, and to channel relevant information to the Immigration Department through its official reporting channels.\n\nAs Sabah continues to strengthen its immigration enforcement efforts, the detention of dozens of children serves as a reminder that undocumented migration is not merely a matter of statistics and legal violations, but also a complex social issue involving vulnerable families and young lives.",
+   "body_ja": "コタキナバル：サバ州における最新の移民取締りの数字の裏には、有効な在留資格を持たずに暮らす家族が直面する困難に巻き込まれている39人の子供たちの存在がある。\n\n12月9日から3日間、サバ州入国管理局が4つの地区で実施した15回の強制執行で、39人の子供を含む合計111人の不法移民が拘束された。\n\nこの作戦はケニンガウ、テノム、ラハダトゥ、タワウの数カ所を対象とし、入国管理官は256人を検査し、入国規制違反の疑いのある外国人111人を拘束した。\n\nサバ州入国管理局の発表によると、拘束されたのは男性23人、女性19人、少年14人、少女19人を含む75人のフィリピン人だった。\n\nさらに男性14人、女性14人、子供6人を含むインドネシア人34人が拘束された。残りの拘束者は中国人女性とアメリカ人男性だった。\n\n拘束された人々の中に39人の子どもがいることは、不法移民の人的側面、特に自分の力ではどうすることもできない困難な状況に巻き込まれる可能性のある若者の脆弱さを浮き彫りにしている。\n\n国内法を遵守し、国境の安全を守るために移民取締りは引き続き必要である一方、この状況は、教育、医療、安全な生活環境へのアクセスなど、移民家庭の子どもたちが直面する課題にも注目を集めている。\n\n同省は、この作戦は不法移民の存在を抑制し、入国管理施設の悪用を防ぐことを目的としていると述べた。\n\n同国の移民法の順守を確保するため、サバ州全域の戦略的拠点で取り締まり活動が引き続き強化されると付け加えた。\n\nまた国民に対し、入国管理規制に違反する外国人を保護、雇用、支援しないこと、関連情報を公式の通報ルートを通じて入国管理局に伝えることも警告された。\n\nサバ州が移民取締りの取り組みを強化し続ける中、数十人の子どもたちの拘束は、不法移民が単なる統計や法律違反の問題ではなく、弱い立場にある家族や若い命が関わる複雑な社会問題であることを思い出させるものとなっている。",
+   "enriched": "ok",
+   "enriched_v": 3,
+   "summary_ja2": "コタキナバル：サバ州における最新の移民取締りの数字の裏には、有効な在留資格を持たずに暮らす家族が直面する困難に巻き込まれている39人の子供たちの存在がある。12月9日から3日間、サバ州入国管理局が4つの地区で実施した15回の強制執行で、39人の子供を含む合計111人の不法移民が拘束された。"
+  },
+  {
+   "title": "JIM Sabah tahan 111 PATI dalam 15 operasi di empat daerah",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOc2JpRHViczhmOGd2eUJpODA4bkhZc2dIcGFKZUtvQ3JLWUtFSDdwN3BIUmRSeG4xaUE1Qm00NlZjT25RdGtpdG1fUFpsQUEyeVlnV1o0dlIxOVIyOEVxd2ZfWi1HT0NmUERxTXhzajZQY1Bld0d1MG9vS2xLM1pBeUtWcllrX1FKQUZiX2xfWXp2N0tWUGtmcU44TF9sQQ?oc=5",
+   "source": "MalaysiaGazette",
+   "date": "2026-12-14T07:14:56Z",
+   "lang": "ms",
+   "origin": "news",
+   "query": "Sabah PATI",
+   "id": "b6691eea79c3",
+   "tags": [
+    "入管・摘発"
+   ],
+   "title_ja": "ジム・サバ州は4つの地域で15の作戦で111人のPATIを拘束した",
+   "summary_ja": "",
+   "first_seen": "2026-12-14T14:44:15Z",
+   "impact": 0,
+   "issues": [
+    "摘発・収容・送還"
+   ],
+   "figures": [],
+   "url_real": "https://malaysiagazette.com/2026/12/14/jim-sabah-tahan-111-pati-dalam-15-operasi-di-empat-daerah/",
+   "enriched": "blocked",
+   "enriched_v": 3
+  },
   {
    "title": "SUHAKAM sokong jawatankuasa khas tangani isu tanpa kewarganegaraan di Sabah",
    "summary": "SHAH ALAM – Cadangan penubuhan Jawatankuasa Pilihan Khas Dwipartisan Dewan Undangan Negeri (DUN) Sabah bagi menangani isu tanpa kewarganegaraan dan...",
@@ -1016,6 +1129,37 @@
    ]
   },
   {
+   "title": "Madius urges Home Ministry to present implementation timeline for RCI recommendations on Sabah’s illegal immigrants",
+   "summary": "KUALA LUMPUR: The Federal Government has been urged to clarify the status of recommendations made by the Royal Commission of Inquiry (RCI) on undocumented migrants in Sabah, including which measures have been implemented and which remain outstanding. Tuaran MP Datuk Seri Panglima Wilfred Madius Tangau said the Ministry of Home Affairs (KDN) should present a...",
+   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNLWRLQlpKLXdFTHZ4Vl9lRW9MbUhsMFlCWktpTXR0Zl9oQ3ZQeTg0bS1QLW9KRVZoRF8wYUlXUTd5SGIybXhJSW92ejBQVm9EOWFxWDRSR0JpbTV4N2ZRRzRXU09GWWYyYm1DTWNQZGRSOHFGY3JNOEI4S0RTWTRYWTB6MmpYd0ItOXRWMkFFeThzUGFIbFlsUGdhcWxYMjh5c2lOTERZLVh0TFF6RjBtMVp1UGZNLUZnTHRnWlNjZE1VcGVrTzhadEdySzhQaXVBU2R4b0Q3bXdPNzk4WFF3RmEzNkZnYVlf0gHuAUFVX3lxTE0tVXVxM2IzbExyY0ZuZWNxaktuaWtyWF9xRHRVYjI2aGEtZFNFVVBRaHBVdl8zZ3Faclg0MTB0N1RaRXZaa1oybnVFRE83X2syQWctVnFlNnhOZm01LTd4TUV3UzVubVg4b0M4QlUxQlJtR2hrTDY0RGVZcGU2bVllNjdIWExjbzNDcjVEZk42a1k5VXF0c1JWYTJvbEVsQ25vOGRwWTVza01mMkFUdkh5M1JHeTlIV2Q5ZF9IZGd4dml5SkpncXBidS14YWN4Z3FBYzEyTmRVbXBCcm1mS1NCYTBxQWh0SHN6bjZsaGc?oc=5",
+   "source": "Jesselton Times",
+   "date": "2026-11-13T08:00:00Z",
+   "lang": "en",
+   "origin": "news",
+   "query": "Sabah undocumented",
+   "id": "4381fc6a9339",
+   "tags": [
+    "政策・政治"
+   ],
+   "title_ja": "マディウス氏、サバ州の不法移民に関するRCI勧告の実施スケジュールを提示するよう内務省に要請",
+   "first_seen": "2026-11-13T07:04:42Z",
+   "url_real": "https://jesseltontimes.com/2026/11/13/madius-urges-home-ministry-to-present-implementation-timeline-for-rci-recommendations-on-sabahs-illegal-immigrants/",
+   "image": "https://jesseltontimes.com/wp-content/uploads/2026/11/IMG_20261113_061621.jpg",
+   "image_alt": "IMG_20261113_061621",
+   "site_name": "Jesselton Times",
+   "enriched": "ok",
+   "enriched_v": 3,
+   "body": "KUALA LUMPUR: The Federal Government has been urged to clarify the status of recommendations made by the Royal Commission of Inquiry (RCI) on undocumented migrants in Sabah, including which measures have been implemented and which remain outstanding.\n\nTuaran MP Datuk Seri Panglima Wilfred Madius Tangau said the Ministry of Home Affairs (KDN) should present a progress report on the recommendations alongside the Sabah State Government, so the public can clearly understand the efforts being made to address the issue.\n\nHe said this was important, particularly as KDN had stated in June 2024 that a digital data collection exercise involving foreign nationals was underway in Sabah as part of efforts to tackle the matter.\n\n“Tuaran calls on KDN and the Sabah Government to present the status of the RCI recommendations on foreign migrants. State what has been completed, what remains pending, and the reasons for the delays,” he said during the committee-stage debate on the 2027 Budget for the Ministry of Home Affairs in the Dewan Rakyat on Thursday.\n\nMadius also asked the ministry to detail the measures planned for 2027, including the agencies responsible, the allocations required and the implementation dates for each step.\n\nHe said that once implementation status had been confirmed, the government should explain the action to be taken in each category of case under the relevant laws, while also strengthening controls to prevent undocumented migrants from entering the country.\n\nHe stressed that the issue required a clear direction and implementation timeframe, rather than announcements limited to measures still being planned.\n\n“The people of Sabah have been waiting for a long time. I urge the Minister to set a date for presenting this report and action timeline to the House,” he said.",
+   "body_ja": "クアラルンプール：連邦政府は、サバ州の不法移民に関して王立調査委員会（RCI）が行った勧告の状況を明らかにするよう求められている。これには、どの措置が実施され、どの措置が未解決のままであるかが含まれる。\n\nトゥアラン議員ダトゥク・セリ・パングリマ・ウィルフレッド・マディウス・タンガウは、国民がこの問題に対処するために行われている取り組みを明確に理解できるように、内務省（KDN）はサバ州政府と並んで勧告に関する進捗報告を提示すべきであると述べた。\n\n同氏は、特にKDNが2024年6月に、この問題への取り組みの一環としてサバ州で外国人を含むデジタルデータ収集演習が進行中であると述べていたことから、これは重要であると述べた。\n\n「トゥアラン氏は、KDNとサバ州政府に対し、外国人移民に関するRCI勧告の状況を提示するよう求める。何が完了し、何が保留中なのか、そして遅延の理由を述べよ」と、木曜日にドゥワン・ラクヤットで内務省の2027年度予算に関する委員会段階の討論会で述べた。\n\nマディウス氏はまた、担当機関、必要な割り当て、各段階の実施日など、2027年に計画されている措置の詳細を同省に求めた。\n\n同氏は、実施状況が確認され次第、政府は関連法に基づいて事案のカテゴリーごとにとるべき措置を説明するとともに、不法移民の入国を阻止するための管理を強化する必要があると述べた。\n\n同氏は、この問題には、計画中の対策に限定した発表ではなく、明確な方向性と実施時期が必要だと強調した。\n\n「サバ州の人々は長い間待っていました。私は大臣に対し、この報告書と行動予定表を下院に提出する日を設定するよう強く求めます」と同氏は述べた。",
+   "summary_ja2": "クアラルンプール：連邦政府は、サバ州の不法移民に関して王立調査委員会（RCI）が行った勧告の状況を明らかにするよう求められている。トゥアラン議員ダトゥク・セリ・パングリマ・ウィルフレッド・マディウス・タンガウは、国民がこの問題に対処するために行われている取り組みを明確に理解できるように、内務省（KDN）はサバ州政府と並んで勧告に関する進捗報告を提示すべきであると述べた。",
+   "summary_ja": "クアラルンプール：連邦政府は、サバ州の不法移民に関して王立調査委員会（RCI）が行った勧告の状況を明らかにするよう求められている。これには、どの措置が実施され、どの措置が未解決のままであるかが含まれる。トゥアラン国会議員ダトゥク・セリ・パングリマ・ウィルフレッド・マディウス・タンガウは、内務省（KDN）は次のように述べた。",
+   "impact": 3,
+   "issues": [
+    "市民権の申請"
+   ],
+   "figures": []
+  },
+  {
    "title": "Ranau folks tip off Sabah Immigration Department on illegals",
    "summary": "RANAU: A total of 71 undocumented migrants were arrested by the Sabah Immigration Department in two separate enforcement operations in Ranau and Sandakan on Tue",
    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOdXJWU2txekdBeFYyOG5Tbkk2YUpLeUx0c3djUzZuWFlLaHViUHZoRnZ5S2F4eWRNd3phb1MxSEtYRUxUbnh1RnprWURZUW0tOEliRFM2dnp1Tkx3TEl0RnlWMlBQb0gxREpSZWtPNVNjRXJjVXBuek01ZXU5eWRTRllNVGtNVGx4V0pnQ2VyakFNUTFpWGRGWXJtM3NMazNqQ3dj?oc=5",
@@ -1073,37 +1217,6 @@
    "enriched": "ok",
    "enriched_v": 3,
    "summary_ja2": "Daily Express Online (マレーシア) は、サバ州でトップにランクされ、最も閲覧されている英語ニュース サイトです。ラナウ：火曜日、ラナウとサンダカンでの2つの別々の強制捜査により、サバ州入国管理局により合計71人の不法移民が逮捕された。ラナウでは国民の告訴を受けて約21人が逮捕され、サンダカンの5つの不法占拠居住地での強制捜査で子供25人を含む50人が拘束された。"
-  },
-  {
-   "title": "Madius urges Home Ministry to present implementation timeline for RCI recommendations on Sabah’s illegal immigrants",
-   "summary": "KUALA LUMPUR: The Federal Government has been urged to clarify the status of recommendations made by the Royal Commission of Inquiry (RCI) on undocumented migrants in Sabah, including which measures have been implemented and which remain outstanding. Tuaran MP Datuk Seri Panglima Wilfred Madius Tangau said the Ministry of Home Affairs (KDN) should present a...",
-   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNLWRLQlpKLXdFTHZ4Vl9lRW9MbUhsMFlCWktpTXR0Zl9oQ3ZQeTg0bS1QLW9KRVZoRF8wYUlXUTd5SGIybXhJSW92ejBQVm9EOWFxWDRSR0JpbTV4N2ZRRzRXU09GWWYyYm1DTWNQZGRSOHFGY3JNOEI4S0RTWTRYWTB6MmpYd0ItOXRWMkFFeThzUGFIbFlsUGdhcWxYMjh5c2lOTERZLVh0TFF6RjBtMVp1UGZNLUZnTHRnWlNjZE1VcGVrTzhadEdySzhQaXVBU2R4b0Q3bXdPNzk4WFF3RmEzNkZnYVlf0gHuAUFVX3lxTE0tVXVxM2IzbExyY0ZuZWNxaktuaWtyWF9xRHRVYjI2aGEtZFNFVVBRaHBVdl8zZ3Faclg0MTB0N1RaRXZaa1oybnVFRE83X2syQWctVnFlNnhOZm01LTd4TUV3UzVubVg4b0M4QlUxQlJtR2hrTDY0RGVZcGU2bVllNjdIWExjbzNDcjVEZk42a1k5VXF0c1JWYTJvbEVsQ25vOGRwWTVza01mMkFUdkh5M1JHeTlIV2Q5ZF9IZGd4dml5SkpncXBidS14YWN4Z3FBYzEyTmRVbXBCcm1mS1NCYTBxQWh0SHN6bjZsaGc?oc=5",
-   "source": "Jesselton Times",
-   "date": "2026-11-12T22:22:15Z",
-   "lang": "en",
-   "origin": "news",
-   "query": "Sabah undocumented",
-   "id": "4381fc6a9339",
-   "tags": [
-    "政策・政治"
-   ],
-   "title_ja": "マディウス氏、サバ州の不法移民に関するRCI勧告の実施スケジュールを提示するよう内務省に要請",
-   "first_seen": "2026-11-13T07:04:42Z",
-   "url_real": "https://jesseltontimes.com/2026/11/13/madius-urges-home-ministry-to-present-implementation-timeline-for-rci-recommendations-on-sabahs-illegal-immigrants/",
-   "image": "https://jesseltontimes.com/wp-content/uploads/2026/11/IMG_20261113_061621.jpg",
-   "image_alt": "IMG_20261113_061621",
-   "site_name": "Jesselton Times",
-   "enriched": "ok",
-   "enriched_v": 3,
-   "body": "KUALA LUMPUR: The Federal Government has been urged to clarify the status of recommendations made by the Royal Commission of Inquiry (RCI) on undocumented migrants in Sabah, including which measures have been implemented and which remain outstanding.\n\nTuaran MP Datuk Seri Panglima Wilfred Madius Tangau said the Ministry of Home Affairs (KDN) should present a progress report on the recommendations alongside the Sabah State Government, so the public can clearly understand the efforts being made to address the issue.\n\nHe said this was important, particularly as KDN had stated in June 2024 that a digital data collection exercise involving foreign nationals was underway in Sabah as part of efforts to tackle the matter.\n\n“Tuaran calls on KDN and the Sabah Government to present the status of the RCI recommendations on foreign migrants. State what has been completed, what remains pending, and the reasons for the delays,” he said during the committee-stage debate on the 2027 Budget for the Ministry of Home Affairs in the Dewan Rakyat on Thursday.\n\nMadius also asked the ministry to detail the measures planned for 2027, including the agencies responsible, the allocations required and the implementation dates for each step.\n\nHe said that once implementation status had been confirmed, the government should explain the action to be taken in each category of case under the relevant laws, while also strengthening controls to prevent undocumented migrants from entering the country.\n\nHe stressed that the issue required a clear direction and implementation timeframe, rather than announcements limited to measures still being planned.\n\n“The people of Sabah have been waiting for a long time. I urge the Minister to set a date for presenting this report and action timeline to the House,” he said.",
-   "body_ja": "クアラルンプール：連邦政府は、サバ州の不法移民に関して王立調査委員会（RCI）が行った勧告の状況を明らかにするよう求められている。これには、どの措置が実施され、どの措置が未解決のままであるかが含まれる。\n\nトゥアラン議員ダトゥク・セリ・パングリマ・ウィルフレッド・マディウス・タンガウは、国民がこの問題に対処するために行われている取り組みを明確に理解できるように、内務省（KDN）はサバ州政府と並んで勧告に関する進捗報告を提示すべきであると述べた。\n\n同氏は、特にKDNが2024年6月に、この問題への取り組みの一環としてサバ州で外国人を含むデジタルデータ収集演習が進行中であると述べていたことから、これは重要であると述べた。\n\n「トゥアラン氏は、KDNとサバ州政府に対し、外国人移民に関するRCI勧告の状況を提示するよう求める。何が完了し、何が保留中なのか、そして遅延の理由を述べよ」と、木曜日にドゥワン・ラクヤットで内務省の2027年度予算に関する委員会段階の討論会で述べた。\n\nマディウス氏はまた、担当機関、必要な割り当て、各段階の実施日など、2027年に計画されている措置の詳細を同省に求めた。\n\n同氏は、実施状況が確認され次第、政府は関連法に基づいて事案のカテゴリーごとにとるべき措置を説明するとともに、不法移民の入国を阻止するための管理を強化する必要があると述べた。\n\n同氏は、この問題には、計画中の対策に限定した発表ではなく、明確な方向性と実施時期が必要だと強調した。\n\n「サバ州の人々は長い間待っていました。私は大臣に対し、この報告書と行動予定表を下院に提出する日を設定するよう強く求めます」と同氏は述べた。",
-   "summary_ja2": "クアラルンプール：連邦政府は、サバ州の不法移民に関して王立調査委員会（RCI）が行った勧告の状況を明らかにするよう求められている。トゥアラン議員ダトゥク・セリ・パングリマ・ウィルフレッド・マディウス・タンガウは、国民がこの問題に対処するために行われている取り組みを明確に理解できるように、内務省（KDN）はサバ州政府と並んで勧告に関する進捗報告を提示すべきであると述べた。",
-   "summary_ja": "クアラルンプール：連邦政府は、サバ州の不法移民に関して王立調査委員会（RCI）が行った勧告の状況を明らかにするよう求められている。これには、どの措置が実施され、どの措置が未解決のままであるかが含まれる。トゥアラン国会議員ダトゥク・セリ・パングリマ・ウィルフレッド・マディウス・タンガウは、内務省（KDN）は次のように述べた。",
-   "impact": 3,
-   "issues": [
-    "市民権の申請"
-   ],
-   "figures": []
   },
   {
    "title": "Sabah Immigration Dept Repatriates 750 Filipino Illegal Immigrants, Employers Who Abet Face RM50,000 Fine",
@@ -1812,6 +1925,38 @@
      "raw": "58 kanak-kanak"
     }
    ]
+  },
+  {
+   "title": "Over 1,000 Filipinos, including 122 children, deported from Sabah as crackdown intensifies | Malou Talosig-Bartolome",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQTUczUDFzTHdkNlFVVGEwMkJZTkpMWWlSWWgxRmVFY3RIc0pGdlVQOFUzVGhfZHFMUG1FU05vTFJJNkxsaU9YV3M3a3FLR1NVOUZfV194Nm03d08zZzRlTWpCNV9TN3gtQnYtdXV6Z25YZEFkaWlpd2VaVjFESldDYkViMjBfS01yM2ZOR3J3eHBjWmhOUXhBeFVOWktQQzd6OTVBc0Rwa2ROd3pjQkljOUxRSEZ5aHBOdGVWQzJDZ09rTFpWVEZ5Tw?oc=5",
+   "source": "BusinessMirror",
+   "date": "2026-11-02T08:00:00Z",
+   "lang": "en",
+   "origin": "news",
+   "query": "Sabah immigration detention OR deportation",
+   "id": "789bab0d1cab",
+   "tags": [
+    "入管・摘発",
+    "子ども"
+   ],
+   "title_ja": "弾圧が激化する中、122人の子供を含む1,000人以上のフィリピン人がサバ州から強制送還 |マロウ・タロシグ＝バルトロメ",
+   "summary_ja": "",
+   "first_seen": "2026-12-14T14:44:15Z",
+   "impact": 0,
+   "issues": [
+    "摘発・収容・送還"
+   ],
+   "figures": [
+    {
+     "n": 122,
+     "kind": "送還",
+     "raw": "122 children"
+    }
+   ],
+   "url_real": "https://businessmirror.com.ph/2026/11/02/over-1000-filipinos-including-122-children-deported-from-sabah-as-crackdown-intensifies/?ki-cf-botcl=1",
+   "enriched": "blocked",
+   "enriched_v": 3
   },
   {
    "title": "Over 1,000 Filipinos, including 122 children, deported from Sabah as crackdown intensifies",
@@ -3771,7 +3916,7 @@
   {
    "title": "Lima negeri kegemaran geng seludup PATI",
    "summary": "Putrajaya: Pantai yang panjang, pulau kecil, muara sungai, kawasan bakau serta kedudukan berhampiran laluan maritim antarabangsa yang sering dieksploitasi sindiket penyeludupan menjadikan beberapa kawasan di Perak, Selangor, Melaka, Johor dan Sabah sebagai lokasi tumpuan pendaratan pendatang asing tanpa izin (PATI).",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNUk1HcE9XUGJYN3R5RW51a2ZNVGFnTjNlVmdDVS1WdVhmX0FZZ2lxREYzQUZpdTVVYnhUVVRoYk5zVUtlVmR2UjY5cEwyUWNockNmVmw0RGY4UmZGNTVoQzVlVG5fR2N0NkFMdXZsOWJXbk1yNW14dlBncGExV1IxVm5qbVlFMDV2VW5DSG85YnPSAZYBQVVfeXFMTVl1MTJaYk1maEplQTg1SUQ4Vk5kb0dCZ2FDVVpoOGNkZ1g1UU5NSUVvYmtXRHFWOWEwbDliaFlNajFUaVJZY1g1djk0b1g3QS1jRXNkaFkybVRPd29lSWdiYWhwUk5rbnhGRmFOWXh5dEhseUN2YXRSdDYtN2dRcURTVkhSUWdjaWVGLU5YRTNVSm9VM0RB?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOSnBpQnRDNFVkM0N1UVVOUXUwVFNtSzJQZTFwVWp1bi0yT1FFMUhLQnpMQ3JiaHVfMXYtX1NnZk56UzlTTXVOd3FYX0ZpRVFSOHpYZ3pmNnN4bXF1RGFheWN2SVBrbFJDMkVleDc2YUUzTTRDWkwwSm8td2VzRVEwU05IOWtmWWlQTlE5YV9PUGdObWx3SW92MWRSMTRvZDBGNGx30gGWAUFVX3lxTE1ZdTEyWmJNZmhKZUE4NUlEOFZOZG9HQmdhQ1VaaDhjZGdYNVFOTUlFb2JrV0RxVjlhMGw5YmhZTWoxVGlSWWNYNXY5NG9YN0EtY0VzZGhZMm1UT3dvZUlnYmFocFJOa254RkZhTll4eXRIbHlDdmF0UnQ2LTdnUXFEU1ZIUlFnY2llRi1OWEUzVUpvVTNEQQ?oc=5",
    "source": "Harian Metro",
    "date": "2026-09-17T07:00:00Z",
    "lang": "ms",
@@ -5677,7 +5822,7 @@
    "title_ja": "サバ州入国管理局（JIM）は、過密な収容施設とサバ州のフィリピン国民の死亡に関するソーシャルメディアでのウイルスの主張に関して、正式に否定を発表した。報道は、出回っている画像がジム・サバからのものではないことを明らかにしている",
    "first_seen": "2026-08-30T21:24:05Z",
    "url_real": "https://www.facebook.com/MalaysiaGazette/videos/jim-sabah-nafi-depot-tahanan-sesak-warga-filipina-mati-mgflash-katanya-semua-tah/1569617291421160/",
-   "image": "https://scontent-sea5-1.xx.fbcdn.net/v/t15.5256-10/755867915_2236356793576228_7363731188607789367_n.jpg?_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=596eb7&_nc_ohc=CAuJrvgy1zIQ7kNvwH3tRib&_nc_oc=AdqDRGqXs2bP4O2bRk061oViYVwwwQjn-mGhZqtxWjnExoN7X_C88tBoYJcUE-FNvx0&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&_nc_gid=B2NEun9WX5WxXArfWncwNA&_nc_ss=79389&oh=00_AQUlTvYkU9h8neSgavyEGZD4jgUHngXGfbmPK6d6Gqcxpg&oe=6B25052D",
+   "image": "https://scontent-iad3-2.xx.fbcdn.net/v/t15.5256-10/755867915_2236356793576228_7363731188607789367_n.jpg?_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=596eb7&_nc_ohc=CAuJrvgy1zIQ7kNvwEThdK5&_nc_oc=AdoTRrJscmySEB6ibW-HEOjvdmQ7agHQc9AicgwAGZm8VnVeMvWbowxuPAA3jWdilVg&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&_nc_gid=cKT8QYAFnKZHKWwWaHpTQA&_nc_ss=79389&oh=00_AQUUdKMumfu_rqxsqPdT6PZ0xvQhvEDsPULvFnd7U6GnIg&oe=6B25E62D",
    "image_alt": "405K views · 4.2K reactions | JIM Sabah Nafi Depot Tahanan Sesak, Warga Filipina Mati  #MGFlash \n\nKatanya, semua tahanan warganegara Filipina yang ditempatkan di Depot Tahanan Imigresen Sabah berada dalam keadaan baik sementara menunggu proses penghantaran pulang ke negara asal. \n\n#malaysiagazette #depottahananimigeresen | Malaysia Gazette",
    "enriched": "nobody",
    "enriched_v": 3,
@@ -7194,7 +7339,7 @@
    "title_ja": "マレーシア国際人道支援機関（MHO）は政府に対し、サバ州の無国籍者専用の身分証明書を直ちに作成し、無国籍者が社会から疎外され続けることを防ぐよう要請した。",
    "first_seen": "2026-10-09T18:28:03Z",
    "url_real": "https://www.facebook.com/MalaysiaGazette/posts/pertubuhan-kemanusiaan-masyarakat-antarabangsa-malaysia-mho-menggesa-kerajaan-se/1512165217621511/",
-   "image": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.99422-6/728819957_27245781978365036_6367236425848268632_n.png?stp=dst-jpg_tt6&cstp=mx1200x1500&ctp=p600x600&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=cae128&_nc_ohc=sH7jAuaq3YEQ7kNvwG1xAx6&_nc_oc=AdprmMdvSrISnD2G10zqzCzp51E2j2bJR0Ceo8gNaL2lV-riGXh4SzxlAaznWQDd--8&_nc_zt=14&_nc_ht=scontent-sea5-1.xx&_nc_gid=0iX-5PxO0yEh9LdR9OYErg&_nc_ss=79389&oh=00_AQUPA75KtxIpdoE6ASQTQytVFZIB3X8ACHiVM8BdG0VfCw&oe=6B24D5EF",
+   "image": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.99422-6/728819957_27245781978365036_6367236425848268632_n.png?stp=dst-jpg_tt6&cstp=mx1200x1500&ctp=p600x600&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=cae128&_nc_ohc=sH7jAuaq3YEQ7kNvwGhTOtc&_nc_oc=Adp2ja3XI7Fg3zn_tZLdGVU5yxDdMrLnyE3nzBBSp_kZ8kZzUkQkawlzwH3zU7WDPeQ&_nc_zt=14&_nc_ht=scontent-iad6-1.xx&_nc_gid=1335cXekNdslowE4hB0QrQ&_nc_ss=79389&oh=00_AQUm79PP6eP_R1yQfB83vLfjCDOhlzQ5A3_voICwIxtcuw&oe=6B25EF2F",
    "image_alt": "Malaysia Gazette",
    "enriched": "nobody",
    "enriched_v": 3,
@@ -8583,7 +8728,7 @@
    "title_ja": "MHO、プトラジャヤにサバ州のMyKas政策を見直すよう要請",
    "first_seen": "2026-09-20T16:23:55Z",
    "url_real": "https://www.dailyexpress.com.my/watch/bRTEfVf-5y0/mho-urges-putrajaya-to-review-mykas-policy-in-sabah/",
-   "enriched": "blocked",
+   "enriched": "failed",
    "enriched_v": 3,
    "summary_ja": "",
    "impact": 3,
@@ -12488,5 +12633,5 @@
    "figures": []
   }
  ],
- "enriched_at": "2026-12-13T22:08:26Z"
+ "enriched_at": "2026-12-14T14:47:53Z"
 }
