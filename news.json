@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-14T14:44:23Z",
+ "updated": "2026-12-15T14:18:27Z",
  "count": 342,
  "tags": {
   "入管・摘発": 223,
   "市民権": 45,
   "無国籍": 39,
-  "子ども": 25,
+  "子ども": 24,
   "難民": 24,
   "政策・政治": 20,
   "人権・NGO": 11,
@@ -18,7 +18,7 @@
   "TV Sabah News": 56,
   "Sabah Media": 46,
   "Daily Express Malaysia": 29,
-  "The Star": 20,
+  "The Star": 21,
   "NST Online": 17,
   "sabahnews.com.my": 14,
   "Borneo Post": 11,
@@ -46,7 +46,6 @@
   "Sinar Harian": 2,
   "Warta Oriental": 2,
   "Newswav": 2,
-  "BusinessMirror": 2,
   "Utusan Malaysia": 2,
   "Utusan Borneo": 2,
   "PressReader": 2,
@@ -54,6 +53,7 @@
   "The Edge Malaysia": 1,
   "DayakDaily": 1,
   "Head Topics": 1,
+  "BusinessMirror": 1,
   "Inquirer.net": 1,
   "UNHCR - The UN Refugee Agency": 1,
   "Times Kuwait": 1,
@@ -90,8 +90,17 @@
     "入管・摘発"
    ],
    "title_ja": "サバ州入国管理局、4地区の15件の作戦で111人のPATIを拘束",
-   "summary_ja": "投稿者: Nurul.N",
    "first_seen": "2026-12-14T14:44:15Z",
+   "url_real": "https://tvsabahnews.com/imigresen-sabah-tahan-111-pati-dalam-15-operasi-di-empat-daerah/",
+   "image": "https://tvsabahnews.com/wp-content/uploads/2026/12/E389F23A-74AE-4F12-8668-69288D3AA664_B16C8FC8-204C-46A3-A09E-2536C24F0A62.jpeg",
+   "image_alt": "Imigresen Sabah tahan 111 PATI dalam 15 operasi di empat daerah",
+   "site_name": "TV Sabah | News Portals",
+   "enriched": "ok",
+   "enriched_v": 3,
+   "body": "KOTA KINABALU: Seramai 111 pendatang asing tanpa izin (PATI) ditahan Jabatan Imigresen Malaysia (JIM) Sabah menerusi 15 operasi penguatkuasaan di empat daerah, iaitu Keningau, Tenom, Lahad Datu dan Tawau, dari 9 hingga 11 Disember lalu.\n\nPenahanan itu dilakukan hasil pemeriksaan terhadap 256 individu di beberapa lokasi strategik di daerah terbabit.\n\nDari jumlah tangkapan, 76 orang merupakan warga Filipina, terdiri daripada 23 lelaki dewasa, 19 wanita dewasa, 14 kanak-kanak lelaki dan 19 kanak-kanak perempuan.\n\nManakala 34 orang lagi merupakan warga Indonesia, melibatkan 14 lelaki dewasa, 14 wanita dewasa, seorang kanak-kanak lelaki dan lima kanak-kanak perempuan.\n\nTurut ditahan seorang wanita dewasa warga China.\n\nJIM Sabah dalam kenyataannya memaklumkan operasi penguatkuasaan akan terus dipergiatkan secara berterusan di lokasi strategik seluruh negeri untuk memastikan pematuhan undang-undang imigresen dan membanteras kehadiran PATI.\n\nOrang ramai turut diingatkan supaya tidak melindungi, menggaji atau membantu warga asing yang melanggar undang-undang negara.",
+   "body_ja": "コタキナバル：12月9日から11日にかけて、ケニンガウ、テノム、ラハダトゥ、タワウの4地区で15回の取締りを実施し、サバ州入国管理局（JIM）により合計111人の不法移民（PATI）が逮捕された。\n\n逮捕は、関係地域のいくつかの戦略的場所で256人を検査した結果行われた。\n\n逮捕者総数のうち、成人男性23人、成人女性19人、少年14人、少女19人の計76人がフィリピン国民である。\n\n残りの34人はインドネシア国民で、成人男性14人、成人女性14人、少年1人、少女5人が含まれている。\n\n成人の中国人女性も逮捕された。\n\nジム・サバ州知事は声明の中で、移民法の順守を確保し、不法滞在者の存在と闘うために、州内の戦略的な場所で取り締まり活動が継続的に強化され続けると述べた。\n\nまた国民は、国の法律に違反する外国人を保護、雇用、援助しないよう注意喚起されています。",
+   "summary_ja2": "コタキナバル：12月9日から11日にかけて、ケニンガウ、テノム、ラハダトゥ、タワウの4地区で15回の取締りを実施し、サバ州入国管理局（JIM）により合計111人の不法移民（PATI）が逮捕された。逮捕者総数のうち、成人男性23人、成人女性19人、少年14人、少女19人の計76人がフィリピン国民である。残りの34人はインドネシア国民で、成人男性14人、成人女性14人、少年1人、少女5人が含まれている。",
+   "summary_ja": "投稿者: Nurul.N",
    "impact": 0,
    "issues": [
     "摘発・収容・送還",
@@ -103,16 +112,7 @@
      "kind": "拘束",
      "raw": "111 pendatang"
     }
-   ],
-   "url_real": "https://tvsabahnews.com/imigresen-sabah-tahan-111-pati-dalam-15-operasi-di-empat-daerah/",
-   "image": "https://tvsabahnews.com/wp-content/uploads/2026/12/E389F23A-74AE-4F12-8668-69288D3AA664_B16C8FC8-204C-46A3-A09E-2536C24F0A62.jpeg",
-   "image_alt": "Imigresen Sabah tahan 111 PATI dalam 15 operasi di empat daerah",
-   "site_name": "TV Sabah | News Portals",
-   "enriched": "ok",
-   "enriched_v": 3,
-   "body": "KOTA KINABALU: Seramai 111 pendatang asing tanpa izin (PATI) ditahan Jabatan Imigresen Malaysia (JIM) Sabah menerusi 15 operasi penguatkuasaan di empat daerah, iaitu Keningau, Tenom, Lahad Datu dan Tawau, dari 9 hingga 11 Disember lalu.\n\nPenahanan itu dilakukan hasil pemeriksaan terhadap 256 individu di beberapa lokasi strategik di daerah terbabit.\n\nDari jumlah tangkapan, 76 orang merupakan warga Filipina, terdiri daripada 23 lelaki dewasa, 19 wanita dewasa, 14 kanak-kanak lelaki dan 19 kanak-kanak perempuan.\n\nManakala 34 orang lagi merupakan warga Indonesia, melibatkan 14 lelaki dewasa, 14 wanita dewasa, seorang kanak-kanak lelaki dan lima kanak-kanak perempuan.\n\nTurut ditahan seorang wanita dewasa warga China.\n\nJIM Sabah dalam kenyataannya memaklumkan operasi penguatkuasaan akan terus dipergiatkan secara berterusan di lokasi strategik seluruh negeri untuk memastikan pematuhan undang-undang imigresen dan membanteras kehadiran PATI.\n\nOrang ramai turut diingatkan supaya tidak melindungi, menggaji atau membantu warga asing yang melanggar undang-undang negara.",
-   "body_ja": "コタキナバル：12月9日から11日にかけて、ケニンガウ、テノム、ラハダトゥ、タワウの4地区で15回の取締りを実施し、サバ州入国管理局（JIM）により合計111人の不法移民（PATI）が逮捕された。\n\n逮捕は、関係地域のいくつかの戦略的場所で256人を検査した結果行われた。\n\n逮捕者総数のうち、成人男性23人、成人女性19人、少年14人、少女19人の計76人がフィリピン国民である。\n\n残りの34人はインドネシア国民で、成人男性14人、成人女性14人、少年1人、少女5人が含まれている。\n\n成人の中国人女性も逮捕された。\n\nジム・サバ州知事は声明の中で、移民法の順守を確保し、不法滞在者の存在と闘うために、州内の戦略的な場所で取り締まり活動が継続的に強化され続けると述べた。\n\nまた国民は、国の法律に違反する外国人を保護、雇用、援助しないよう注意喚起されています。",
-   "summary_ja2": "コタキナバル：12月9日から11日にかけて、ケニンガウ、テノム、ラハダトゥ、タワウの4地区で15回の取締りを実施し、サバ州入国管理局（JIM）により合計111人の不法移民（PATI）が逮捕された。逮捕者総数のうち、成人男性23人、成人女性19人、少年14人、少女19人の計76人がフィリピン国民である。残りの34人はインドネシア国民で、成人男性14人、成人女性14人、少年1人、少女5人が含まれている。"
+   ]
   },
   {
    "title": "111 Undocumented Migrants, Including 39 Children, Detained in Sabah Immigration Raids",
@@ -129,8 +129,17 @@
     "子ども"
    ],
    "title_ja": "サバ州の移民襲撃で子供39人を含む不法移民111人が拘束される",
-   "summary_ja": "コタキナバル：サバ州における最新の移民取締りの数字の裏には、有効な在留資格を持たずに暮らす家族が直面する困難に巻き込まれている39人の子供たちの存在がある。サバ州入国管理局が12月から3日間で4つの地区にわたって実施した15回の強制捜査で、39人の子供を含む合計111人の不法移民が拘束された。",
    "first_seen": "2026-12-14T14:44:15Z",
+   "url_real": "https://jesseltontimes.com/2026/12/14/111-undocumented-migrants-including-39-children-detained-in-sabah-immigration-raids/",
+   "image": "https://jesseltontimes.com/wp-content/uploads/2026/12/IMG_20261214_174200.jpg",
+   "image_alt": "IMG_20261214_174200",
+   "site_name": "Jesselton Times",
+   "enriched": "ok",
+   "enriched_v": 3,
+   "body": "KOTA KINABALU: Behind the latest immigration enforcement figures in Sabah are 39 children caught up in the challenges faced by families living without valid immigration status.\n\nA total of 111 undocumented migrants, including 39 children, were detained during 15 enforcement operations conducted by the Sabah Immigration Department across four districts over three days beginning December 9.\n\nThe operations covered several locations in Keningau, Tenom, Lahad Datu and Tawau, where immigration officers inspected 256 individuals and detained 111 foreign nationals suspected of violating immigration regulations.\n\nAccording to a statement by the Sabah Immigration Department, those detained comprised 75 Filipinos, including 23 men, 19 women, 14 boys and 19 girls.\n\nAnother 34 Indonesian nationals were detained, comprising 14 men, 14 women and six children. The remaining detainees were a Chinese woman and an American man.\n\nThe presence of 39 children among those detained highlights the human dimension of undocumented migration, particularly the vulnerability of young people who may find themselves caught in difficult circumstances beyond their control.\n\nWhile immigration enforcement remains necessary to uphold national laws and safeguard border security, the situation also draws attention to the challenges faced by children in migrant families, including their access to education, healthcare and a secure living environment.\n\nThe department said the operations were aimed at curbing the presence of undocumented migrants and preventing the misuse of immigration facilities.\n\nIt added that enforcement activities would continue to be intensified at strategic locations throughout Sabah to ensure compliance with the country’s immigration laws.\n\nThe public was also reminded not to shelter, employ or assist foreigners who violate immigration regulations, and to channel relevant information to the Immigration Department through its official reporting channels.\n\nAs Sabah continues to strengthen its immigration enforcement efforts, the detention of dozens of children serves as a reminder that undocumented migration is not merely a matter of statistics and legal violations, but also a complex social issue involving vulnerable families and young lives.",
+   "body_ja": "コタキナバル：サバ州における最新の移民取締りの数字の裏には、有効な在留資格を持たずに暮らす家族が直面する困難に巻き込まれている39人の子供たちの存在がある。\n\n12月9日から3日間、サバ州入国管理局が4つの地区で実施した15回の強制執行で、39人の子供を含む合計111人の不法移民が拘束された。\n\nこの作戦はケニンガウ、テノム、ラハダトゥ、タワウの数カ所を対象とし、入国管理官は256人を検査し、入国規制違反の疑いのある外国人111人を拘束した。\n\nサバ州入国管理局の発表によると、拘束されたのは男性23人、女性19人、少年14人、少女19人を含む75人のフィリピン人だった。\n\nさらに男性14人、女性14人、子供6人を含むインドネシア人34人が拘束された。残りの拘束者は中国人女性とアメリカ人男性だった。\n\n拘束された人々の中に39人の子どもがいることは、不法移民の人的側面、特に自分の力ではどうすることもできない困難な状況に巻き込まれる可能性のある若者の脆弱さを浮き彫りにしている。\n\n国内法を遵守し、国境の安全を守るために移民取締りは引き続き必要である一方、この状況は、教育、医療、安全な生活環境へのアクセスなど、移民家庭の子どもたちが直面する課題にも注目を集めている。\n\n同省は、この作戦は不法移民の存在を抑制し、入国管理施設の悪用を防ぐことを目的としていると述べた。\n\n同国の移民法の順守を確保するため、サバ州全域の戦略的拠点で取り締まり活動が引き続き強化されると付け加えた。\n\nまた国民に対し、入国管理規制に違反する外国人を保護、雇用、支援しないこと、関連情報を公式の通報ルートを通じて入国管理局に伝えることも警告された。\n\nサバ州が移民取締りの取り組みを強化し続ける中、数十人の子どもたちの拘束は、不法移民が単なる統計や法律違反の問題ではなく、弱い立場にある家族や若い命が関わる複雑な社会問題であることを思い出させるものとなっている。",
+   "summary_ja2": "コタキナバル：サバ州における最新の移民取締りの数字の裏には、有効な在留資格を持たずに暮らす家族が直面する困難に巻き込まれている39人の子供たちの存在がある。12月9日から3日間、サバ州入国管理局が4つの地区で実施した15回の強制執行で、39人の子供を含む合計111人の不法移民が拘束された。",
+   "summary_ja": "コタキナバル：サバ州における最新の移民取締りの数字の裏には、有効な在留資格を持たずに暮らす家族が直面する困難に巻き込まれている39人の子供たちの存在がある。サバ州入国管理局が12月から3日間で4つの地区にわたって実施した15回の強制捜査で、39人の子供を含む合計111人の不法移民が拘束された。",
    "impact": 0,
    "issues": [
     "摘発・収容・送還",
@@ -153,16 +162,48 @@
      "kind": "拘束",
      "raw": "256 individu"
     }
+   ]
+  },
+  {
+   "title": "Sabah Immigration detains American among 111 illegal immigrants",
+   "summary": "KOTA KINABALU: An American man was among 111 illegal immigrants arrested following a series of crackdowns across four districts in Sabah.",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNcEJkQWE0MXpEbFpNYzBWbmd3M3VoTGFhVFh1TmZvRzBLMkhVeXZXLUhCMlhfajRHdUxoRzBQVHhqOXRGelREdUlBZS1IbGluUVo0SXBaOWpKdEt0b0hBWEZoWGx5OThTUjFtQ0V2bzdybE0tanA0TnduLWVKcm9hZWJ6MThrN1hvMkRKcHlUN1h6MVd0WWEyNTNWa0tSWFZFMWU0MjZ6WDVQaU1JLU4xaXZydw?oc=5",
+   "source": "The Star",
+   "date": "2026-12-14T08:11:00Z",
+   "lang": "en",
+   "origin": "news",
+   "query": "Sabah undocumented",
+   "id": "82822264de34",
+   "tags": [
+    "入管・摘発"
    ],
-   "url_real": "https://jesseltontimes.com/2026/12/14/111-undocumented-migrants-including-39-children-detained-in-sabah-immigration-raids/",
-   "image": "https://jesseltontimes.com/wp-content/uploads/2026/12/IMG_20261214_174200.jpg",
-   "image_alt": "IMG_20261214_174200",
-   "site_name": "Jesselton Times",
-   "body": "KOTA KINABALU: Behind the latest immigration enforcement figures in Sabah are 39 children caught up in the challenges faced by families living without valid immigration status.\n\nA total of 111 undocumented migrants, including 39 children, were detained during 15 enforcement operations conducted by the Sabah Immigration Department across four districts over three days beginning December 9.\n\nThe operations covered several locations in Keningau, Tenom, Lahad Datu and Tawau, where immigration officers inspected 256 individuals and detained 111 foreign nationals suspected of violating immigration regulations.\n\nAccording to a statement by the Sabah Immigration Department, those detained comprised 75 Filipinos, including 23 men, 19 women, 14 boys and 19 girls.\n\nAnother 34 Indonesian nationals were detained, comprising 14 men, 14 women and six children. The remaining detainees were a Chinese woman and an American man.\n\nThe presence of 39 children among those detained highlights the human dimension of undocumented migration, particularly the vulnerability of young people who may find themselves caught in difficult circumstances beyond their control.\n\nWhile immigration enforcement remains necessary to uphold national laws and safeguard border security, the situation also draws attention to the challenges faced by children in migrant families, including their access to education, healthcare and a secure living environment.\n\nThe department said the operations were aimed at curbing the presence of undocumented migrants and preventing the misuse of immigration facilities.\n\nIt added that enforcement activities would continue to be intensified at strategic locations throughout Sabah to ensure compliance with the country’s immigration laws.\n\nThe public was also reminded not to shelter, employ or assist foreigners who violate immigration regulations, and to channel relevant information to the Immigration Department through its official reporting channels.\n\nAs Sabah continues to strengthen its immigration enforcement efforts, the detention of dozens of children serves as a reminder that undocumented migration is not merely a matter of statistics and legal violations, but also a complex social issue involving vulnerable families and young lives.",
-   "body_ja": "コタキナバル：サバ州における最新の移民取締りの数字の裏には、有効な在留資格を持たずに暮らす家族が直面する困難に巻き込まれている39人の子供たちの存在がある。\n\n12月9日から3日間、サバ州入国管理局が4つの地区で実施した15回の強制執行で、39人の子供を含む合計111人の不法移民が拘束された。\n\nこの作戦はケニンガウ、テノム、ラハダトゥ、タワウの数カ所を対象とし、入国管理官は256人を検査し、入国規制違反の疑いのある外国人111人を拘束した。\n\nサバ州入国管理局の発表によると、拘束されたのは男性23人、女性19人、少年14人、少女19人を含む75人のフィリピン人だった。\n\nさらに男性14人、女性14人、子供6人を含むインドネシア人34人が拘束された。残りの拘束者は中国人女性とアメリカ人男性だった。\n\n拘束された人々の中に39人の子どもがいることは、不法移民の人的側面、特に自分の力ではどうすることもできない困難な状況に巻き込まれる可能性のある若者の脆弱さを浮き彫りにしている。\n\n国内法を遵守し、国境の安全を守るために移民取締りは引き続き必要である一方、この状況は、教育、医療、安全な生活環境へのアクセスなど、移民家庭の子どもたちが直面する課題にも注目を集めている。\n\n同省は、この作戦は不法移民の存在を抑制し、入国管理施設の悪用を防ぐことを目的としていると述べた。\n\n同国の移民法の順守を確保するため、サバ州全域の戦略的拠点で取り締まり活動が引き続き強化されると付け加えた。\n\nまた国民に対し、入国管理規制に違反する外国人を保護、雇用、支援しないこと、関連情報を公式の通報ルートを通じて入国管理局に伝えることも警告された。\n\nサバ州が移民取締りの取り組みを強化し続ける中、数十人の子どもたちの拘束は、不法移民が単なる統計や法律違反の問題ではなく、弱い立場にある家族や若い命が関わる複雑な社会問題であることを思い出させるものとなっている。",
+   "title_ja": "サバ州移民局、不法移民111人のうちアメリカ人を拘束",
+   "summary_ja": "コタキナバル：サバ州の4つの地区にわたる一連の取り締まりの後に逮捕された不法移民111人の中にはアメリカ人男性も含まれていた。",
+   "first_seen": "2026-12-15T14:18:26Z",
+   "impact": 0,
+   "issues": [
+    "摘発・収容・送還"
+   ],
+   "figures": [
+    {
+     "n": 111,
+     "kind": "拘束",
+     "raw": "111 illegal immigrant"
+    },
+    {
+     "n": 22,
+     "kind": "拘束",
+     "raw": "22 children"
+    }
+   ],
+   "url_real": "https://www.thestar.com.my/news/nation/2026/12/14/sabah-immigration-detains-american-among-111-illegal-immigrants",
+   "image": "https://apicms.thestar.com.my/uploads/images/2026/12/14/4262329.jpg",
+   "site_name": "The Star",
+   "body": "KOTA KINABALU: An American man was among 111 illegal immigrants arrested following a series of crackdowns across four districts in Sabah.\n\nThe American was picked up alongside a female Chinese national, 75 Filipinos and 34 Indonesians, from Keningau, Tenom, Lahad Datu and Tawau between last Wednesday (Dec 9) and Friday, said the Sabah Immigration Department in a statement.\n\nIt said that the detainees were among 256 adults and children inspected throughout the operation.\n\nEarlier, the department had deported a total of 13 Chinese nationals comprising 11 men and two women detained at the Papar Immigration Depot last Friday to Guangzhou, China.\n\nThey are among 175 Chinese nationals deported from Sabah as of last Friday, the department said, adding that 274 Filipino nationals, including 22 children, detained in Tawau and Sandakan immigration depots were sent back to Zamboanga City in the Philippines last Thursday.\n\nOn the same day, a Pakistani detained at the Papar depot was also repatriated, bringing the total number of deportees of various nationalities to 11,190 as of last Friday.\n\nThe department urged the public to share information or make immigration related inquiries via the Public Complaints Management System (SISPAA) https://spab.gov.my or the online inquiry system (SPO) at https://eapp.imi.gov.my.",
+   "body_ja": "コタキナバル：サバ州の4つの地区にわたる一連の取り締まりの後に逮捕された不法移民111人の中にはアメリカ人男性も含まれていた。\n\nサバ州入国管理局の発表によると、米国人は先週水曜日（12月9日）から金曜日にかけて、ケニンガウ、テノム、ラハダトゥ、タワウで女性中国人、フィリピン人75人、インドネシア人34人とともに収容されたという。\n\n同紙によると、作戦中に検査を受けた成人と子供２５６人には拘束者も含まれていたという。\n\nこれに先立ち、同省は先週金曜日、パパール入国管理所で拘束されていた男性11人と女性2人の計13人の中国人を中国の広州に強制送還した。\n\n同省は、先週金曜日の時点でサバ州から強制送還された中国人175人のうちに彼らが含まれていると発表し、タワウとサンダカン入国管理所に拘留されていた22人の子供を含む274人のフィリピン人が先週木曜日にフィリピンのサンボアンガ市に送還されたと付け加えた。\n\n同じ日に、パパールの倉庫に拘留されていたパキスタン人も送還され、先週金曜日の時点で様々な国籍の強制送還者の総数は11,190人となった。\n\n同省は国民に対し、公的苦情管理システム（SISPAA）https://spab.gov.myまたはオンライン照会システム（SPO）https://eapp.imi.gov.myを通じて情報を共有したり、移民関連の問い合わせをしたりするよう促した。",
    "enriched": "ok",
    "enriched_v": 3,
-   "summary_ja2": "コタキナバル：サバ州における最新の移民取締りの数字の裏には、有効な在留資格を持たずに暮らす家族が直面する困難に巻き込まれている39人の子供たちの存在がある。12月9日から3日間、サバ州入国管理局が4つの地区で実施した15回の強制執行で、39人の子供を含む合計111人の不法移民が拘束された。"
+   "summary_ja2": "コタキナバル：サバ州の4つの地区にわたる一連の取り締まりの後に逮捕された不法移民111人の中にはアメリカ人男性も含まれていた。これに先立ち、同省は先週金曜日、パパール入国管理所で拘束されていた男性11人と女性2人の計13人の中国人を中国の広州に強制送還した。"
   },
   {
    "title": "JIM Sabah tahan 111 PATI dalam 15 operasi di empat daerah",
@@ -178,16 +219,16 @@
     "入管・摘発"
    ],
    "title_ja": "ジム・サバ州は4つの地域で15の作戦で111人のPATIを拘束した",
-   "summary_ja": "",
    "first_seen": "2026-12-14T14:44:15Z",
+   "url_real": "https://malaysiagazette.com/2026/12/14/jim-sabah-tahan-111-pati-dalam-15-operasi-di-empat-daerah/",
+   "enriched": "blocked",
+   "enriched_v": 3,
+   "summary_ja": "",
    "impact": 0,
    "issues": [
     "摘発・収容・送還"
    ],
-   "figures": [],
-   "url_real": "https://malaysiagazette.com/2026/12/14/jim-sabah-tahan-111-pati-dalam-15-operasi-di-empat-daerah/",
-   "enriched": "blocked",
-   "enriched_v": 3
+   "figures": []
   },
   {
    "title": "SUHAKAM sokong jawatankuasa khas tangani isu tanpa kewarganegaraan di Sabah",
@@ -241,14 +282,15 @@
    "title_ja": "スハカムはサバ州の無国籍問題に対処するJPKを支援",
    "first_seen": "2026-12-11T15:36:06Z",
    "url_real": "https://www.buletintv3.my/nasional/suhakam-sokong-jpk-tangani-isu-tanpa-kewarganegaraan-di-sabah/",
-   "enriched": "failed",
+   "enriched": "thin",
    "enriched_v": 3,
    "summary_ja": "",
    "impact": 3,
    "issues": [
     "市民権の申請"
    ],
-   "figures": []
+   "figures": [],
+   "site_name": "Buletin TV3"
   },
   {
    "title": "SUHAKAM sokong penubuhan Jawatankuasa Khas Pilihan tangani isu orang tanpa kewarganegaraan, dokumentasi di Sabah",
@@ -806,7 +848,7 @@
   {
    "title": "Refugee card holders barred from Sabah, Sarawak and Labuan, says Home Ministry",
    "summary": "KUALA LUMPUR: Holders of the Refugee Registration Document (DPP) card, which the government began issuing on Jan 1, are barred from entering Sabah, Sarawak and the Federal Territory of Labuan.",
-   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQNFU1dUtsNDJNa2ljUjV3Nk1IQ2ZzMUZ4d2pxN05pcVlNVkRaWnFXdU12VEdCV2dMdTUySm9NS1hKOGZmSHFiU1ZhS2xjOUNJOGRhNzFMX2RpWTBndEdmcGx2QzRhbno3YWJrbkIzSTVPQmhCOVE4RkhrR1ZFd3FILVJ1VWJaV1dUaDhVUHppM3k0Y0hvUmxPb2pfUy1WRXIzVE5RMTh1V1k3dmhWdm92bnIzRWdNUDFIeTJCMDNSUlZ6TllYSG1BSXBwQkhXMGo4NGhXbHRUZVVFMkhybTYtVnl2NnFNQXlTLThxMQ?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOVWdnZDFjcVAwcmJiWGR6N2ZNbXRMRmNpWHI5eWFjeW1vQ1QzRWZwNDZmUlhsdi1DN3p4X0dGbUx6enB1VEtIZ0EtaFl3dXEyZWRiTWxocDZUdVlNX0l3NGYxd2F6c3dnXzUzOXZDOHZtTXZIaUp4aG4xSU9LTjdGS29qNFplV0x5MFUxRjRpVDBGSzBBaElKT2lsR3dsTVZiZkc2T1BPdHp5Sk1VMFBnRTdONHo4SjkwZF9JMF9KUlFsU3Bl?oc=5",
    "source": "The Star",
    "date": "2026-11-20T08:00:00Z",
    "lang": "en",
@@ -1925,38 +1967,6 @@
      "raw": "58 kanak-kanak"
     }
    ]
-  },
-  {
-   "title": "Over 1,000 Filipinos, including 122 children, deported from Sabah as crackdown intensifies | Malou Talosig-Bartolome",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQTUczUDFzTHdkNlFVVGEwMkJZTkpMWWlSWWgxRmVFY3RIc0pGdlVQOFUzVGhfZHFMUG1FU05vTFJJNkxsaU9YV3M3a3FLR1NVOUZfV194Nm03d08zZzRlTWpCNV9TN3gtQnYtdXV6Z25YZEFkaWlpd2VaVjFESldDYkViMjBfS01yM2ZOR3J3eHBjWmhOUXhBeFVOWktQQzd6OTVBc0Rwa2ROd3pjQkljOUxRSEZ5aHBOdGVWQzJDZ09rTFpWVEZ5Tw?oc=5",
-   "source": "BusinessMirror",
-   "date": "2026-11-02T08:00:00Z",
-   "lang": "en",
-   "origin": "news",
-   "query": "Sabah immigration detention OR deportation",
-   "id": "789bab0d1cab",
-   "tags": [
-    "入管・摘発",
-    "子ども"
-   ],
-   "title_ja": "弾圧が激化する中、122人の子供を含む1,000人以上のフィリピン人がサバ州から強制送還 |マロウ・タロシグ＝バルトロメ",
-   "summary_ja": "",
-   "first_seen": "2026-12-14T14:44:15Z",
-   "impact": 0,
-   "issues": [
-    "摘発・収容・送還"
-   ],
-   "figures": [
-    {
-     "n": 122,
-     "kind": "送還",
-     "raw": "122 children"
-    }
-   ],
-   "url_real": "https://businessmirror.com.ph/2026/11/02/over-1000-filipinos-including-122-children-deported-from-sabah-as-crackdown-intensifies/?ki-cf-botcl=1",
-   "enriched": "blocked",
-   "enriched_v": 3
   },
   {
    "title": "Over 1,000 Filipinos, including 122 children, deported from Sabah as crackdown intensifies",
@@ -5822,7 +5832,7 @@
    "title_ja": "サバ州入国管理局（JIM）は、過密な収容施設とサバ州のフィリピン国民の死亡に関するソーシャルメディアでのウイルスの主張に関して、正式に否定を発表した。報道は、出回っている画像がジム・サバからのものではないことを明らかにしている",
    "first_seen": "2026-08-30T21:24:05Z",
    "url_real": "https://www.facebook.com/MalaysiaGazette/videos/jim-sabah-nafi-depot-tahanan-sesak-warga-filipina-mati-mgflash-katanya-semua-tah/1569617291421160/",
-   "image": "https://scontent-iad3-2.xx.fbcdn.net/v/t15.5256-10/755867915_2236356793576228_7363731188607789367_n.jpg?_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=596eb7&_nc_ohc=CAuJrvgy1zIQ7kNvwEThdK5&_nc_oc=AdoTRrJscmySEB6ibW-HEOjvdmQ7agHQc9AicgwAGZm8VnVeMvWbowxuPAA3jWdilVg&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&_nc_gid=cKT8QYAFnKZHKWwWaHpTQA&_nc_ss=79389&oh=00_AQUUdKMumfu_rqxsqPdT6PZ0xvQhvEDsPULvFnd7U6GnIg&oe=6B25E62D",
+   "image": "https://scontent-sea5-1.xx.fbcdn.net/v/t15.5256-10/755867915_2236356793576228_7363731188607789367_n.jpg?_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=596eb7&_nc_ohc=qyLYL14fo70Q7kNvwER-YSp&_nc_oc=AdqLsN0AQwDsFqlXg8eVyiBEwCEYWhLxFLxEDpHiyrcCA1sRIRisZTVMHns9LAIItMc&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&_nc_gid=-VfoE3Fxn-ZKbfkYz-znlg&_nc_ss=79389&oh=00_AQXbIpShSeGmPC9LX5wFXoaYOcDFwGkZBjm_PxajFGRssg&oe=6B2737AD",
    "image_alt": "405K views · 4.2K reactions | JIM Sabah Nafi Depot Tahanan Sesak, Warga Filipina Mati  #MGFlash \n\nKatanya, semua tahanan warganegara Filipina yang ditempatkan di Depot Tahanan Imigresen Sabah berada dalam keadaan baik sementara menunggu proses penghantaran pulang ke negara asal. \n\n#malaysiagazette #depottahananimigeresen | Malaysia Gazette",
    "enriched": "nobody",
    "enriched_v": 3,
@@ -7180,7 +7190,7 @@
   {
    "title": "Hampir 4,000 PATI sudah diusir dari Sabah tahun ini",
    "summary": "TAWAU: Seramai 351 pendatang asing tanpa izin (PATI) warga Indonesia dan Filipina dihantar pulang ke negara asal menerusi Program Pemindahan Tahanan PATI Siri 7/2026, menjadikan keseluruhan 3,990 PATI sudah diusir dari Sabah setakat enam bulan tahun ini.",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNWnBrY3J6MGdJS1RLS0dsbnJBYzhfenBFRFBBZE5aWG4yeU8zZlhLV3ZrUXJLdm5UREtNUXdranRQTmxKY3JlaDdSSzhuOW40RkdlemI1RXlxcm1NcjF2ZFkxQVlSd2NmLTZRbkFXRjZlX24wWFdxOHNERVJvOGEyM0V0V3pmV1E2OTdGaTFPcUlBeXNEdWFVZ1JOQVZfbUhJMjlCLThmZ1p5X0RZZ3fSAbMBQVVfeXFMUFRLYjliTUJZajJkM0Z2SWxlMWlkLUE3OVhzTFRSQldpV2xoaUFNVjB1Y0xxSTB5YWtKNjlNQTlKTDc4Xy13LUNZUzd1M1VXV3l1NTdWbGZMaFNpOGNORHZVQU5LTWlKbFJCbjZCRThTUVNBTFVmZFlBWmNCSEFjaDlNSzVzRlJDa1JoN2VBbnVCeUJMMVFiT0lXem5ycGRVVVJBNkdZczFsVkRRU2ZfLTdPU1E?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQcmhJZlFvY21IOVU2cGRXekkxdFlILVJFZkJSbjdPZXd0ZllTdXAtWVd1WjQ2TFBiSHEyUlRjaS1SVmF2cm92Y3RDZFRPT2pZaUJfRW95cC14VnAyRHMxR2VHTFZfYWQ3UWg4YUdUUkw1VldrRF9vSG80bWo3RlpnSFZQMWtOWXgzWk9sczJxeGc2RVhwX3JKckRUM2ZIVGxNTWdtVzdYdkVDMFhRQ2QtalBZSVVPQllaR2djdmdZQ3XSAbMBQVVfeXFMUFRLYjliTUJZajJkM0Z2SWxlMWlkLUE3OVhzTFRSQldpV2xoaUFNVjB1Y0xxSTB5YWtKNjlNQTlKTDc4Xy13LUNZUzd1M1VXV3l1NTdWbGZMaFNpOGNORHZVQU5LTWlKbFJCbjZCRThTUVNBTFVmZFlBWmNCSEFjaDlNSzVzRlJDa1JoN2VBbnVCeUJMMVFiT0lXem5ycGRVVVJBNkdZczFsVkRRU2ZfLTdPU1E?oc=5",
    "source": "Berita Harian",
    "date": "2026-06-25T07:00:00Z",
    "lang": "ms",
@@ -7339,7 +7349,7 @@
    "title_ja": "マレーシア国際人道支援機関（MHO）は政府に対し、サバ州の無国籍者専用の身分証明書を直ちに作成し、無国籍者が社会から疎外され続けることを防ぐよう要請した。",
    "first_seen": "2026-10-09T18:28:03Z",
    "url_real": "https://www.facebook.com/MalaysiaGazette/posts/pertubuhan-kemanusiaan-masyarakat-antarabangsa-malaysia-mho-menggesa-kerajaan-se/1512165217621511/",
-   "image": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.99422-6/728819957_27245781978365036_6367236425848268632_n.png?stp=dst-jpg_tt6&cstp=mx1200x1500&ctp=p600x600&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=cae128&_nc_ohc=sH7jAuaq3YEQ7kNvwGhTOtc&_nc_oc=Adp2ja3XI7Fg3zn_tZLdGVU5yxDdMrLnyE3nzBBSp_kZ8kZzUkQkawlzwH3zU7WDPeQ&_nc_zt=14&_nc_ht=scontent-iad6-1.xx&_nc_gid=1335cXekNdslowE4hB0QrQ&_nc_ss=79389&oh=00_AQUm79PP6eP_R1yQfB83vLfjCDOhlzQ5A3_voICwIxtcuw&oe=6B25EF2F",
+   "image": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.99422-6/728819957_27245781978365036_6367236425848268632_n.png?stp=dst-jpg_tt6&cstp=mx1200x1500&ctp=p600x600&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=cae128&_nc_ohc=sH7jAuaq3YEQ7kNvwEqBb9j&_nc_oc=Adq4xK6Sk7fU_leMPXvFNB-wFWmB0I3uXMCxKhX0RcMcW5Bd_FzKj55egiEsoFbguHI&_nc_zt=14&_nc_ht=scontent-sea5-1.xx&_nc_gid=iZkdDXB_QXadWskuzOShPg&_nc_ss=79389&oh=00_AQXKPQQjuPQvF6gf91_f8dpv7ZrZI0XzF626semi1RI2yg&oe=6B27086F",
    "image_alt": "Malaysia Gazette",
    "enriched": "nobody",
    "enriched_v": 3,
@@ -8144,7 +8154,7 @@
    "date": "2026-06-05T07:00:00Z",
    "lang": "en",
    "origin": "news",
-   "query": "Sabah immigration detention OR deportation",
+   "query": "Sabah IMM13 OR MyKAS",
    "id": "f42ba8aaaa81",
    "tags": [
     "市民権"
@@ -8728,7 +8738,7 @@
    "title_ja": "MHO、プトラジャヤにサバ州のMyKas政策を見直すよう要請",
    "first_seen": "2026-09-20T16:23:55Z",
    "url_real": "https://www.dailyexpress.com.my/watch/bRTEfVf-5y0/mho-urges-putrajaya-to-review-mykas-policy-in-sabah/",
-   "enriched": "failed",
+   "enriched": "blocked",
    "enriched_v": 3,
    "summary_ja": "",
    "impact": 3,
@@ -9342,7 +9352,7 @@
   {
    "title": "MHO gesa syarat MyKas untuk kumpulan 'stateless' di Sabah dilonggarkan, diurus KDN dan JPN",
    "summary": "KUALA LUMPUR: Kerajaan digesa melonggarkan syarat permohonan Kad Pengenalan Pemastautin Sementara atau MyKas bagi membolehkan golongan ‘stateless’ (tanpa negara) terutama di Sabah mendapat dokumen pengenalan diri atas dasar kemanusiaan.",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOODFscjNUeU5lVjJUZGg5U2VTZFJyRGhTRmJ0elVJTk42WG1TemczdS1Obm5JV2I1ZF82cTBBU1BpX0s5NEFwZjBramw3V3Bqc01JbXk2T2lseERjSmt4a2RpaEtnWjB1dFdmWm1xcWZLb0MwdEJWaVFHWExjTG9NR3htaEhLVmxtNFlReENwTFNfX0c2MFAzbE05QWV6MDVWVzFBRGd3TEFjRkJtQWExUlRtLUNnWUFTbldvN2xuNTMtOTFtT3fSAcsBQVVfeXFMTlhNdDZ1UzRYc3JZLUZUTVBwTW9XX2J1Y1c4RDBTZ0pKTm93TEJncVNaMUxQdG9yR2tCVEtULVV6TVg4ZFZnQUpfbm5xVHp5bTNITGFZVWE4Rk1KNm5WYl8yVnBlRHRzMTM5cW5OZGJDQVdqMTlYQmE4ZzBHc1ZYNGpJU1ZEYXBWeE9ZdlM5XzMyOGM5cWNSZExkNGlUcm9CZEJueHBkWkQ3ZVVfY3dtSUpJWHlYUGlRWkxJdDh5eDVwUmpsamxOT3Y3aVk?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPc3RXc3lBZnZjY2M5MVEzWmxhbE1iUkZNRDNNUFV5Z2JPOFVnaHNjd3laTng4QWZqZlFxVloxel9DM0RkMVlpMWtLbzNvcVlGS1F2QTdnenZfbDlscGNnbnp5LTVaaE5CeGxteGtNRGVhYTFCd2lyTUZMdmVtTkItb0RiVUg4RnN5cGNCbWdWOTJYSGZ4N3dWVkFObUFNaTZnZXhzT3NZeURSaEFnQmlEUUxUbjhSMDAyLUZ6TUxqeXhzR0I1dE82cGYwZXdmY0J4QzNlcmRmUW_SAcsBQVVfeXFMTlhNdDZ1UzRYc3JZLUZUTVBwTW9XX2J1Y1c4RDBTZ0pKTm93TEJncVNaMUxQdG9yR2tCVEtULVV6TVg4ZFZnQUpfbm5xVHp5bTNITGFZVWE4Rk1KNm5WYl8yVnBlRHRzMTM5cW5OZGJDQVdqMTlYQmE4ZzBHc1ZYNGpJU1ZEYXBWeE9ZdlM5XzMyOGM5cWNSZExkNGlUcm9CZEJueHBkWkQ3ZVVfY3dtSUpJWHlYUGlRWkxJdDh5eDVwUmpsamxOT3Y3aVk?oc=5",
    "source": "Berita Harian",
    "date": "2026-05-05T07:00:00Z",
    "lang": "ms",
@@ -12633,5 +12643,5 @@
    "figures": []
   }
  ],
- "enriched_at": "2026-12-14T14:47:53Z"
+ "enriched_at": "2026-12-15T14:21:19Z"
 }
