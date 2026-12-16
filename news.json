@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-15T14:18:27Z",
- "count": 342,
+ "updated": "2026-12-16T08:46:13Z",
+ "count": 345,
  "tags": {
-  "入管・摘発": 223,
+  "入管・摘発": 226,
   "市民権": 45,
   "無国籍": 39,
-  "子ども": 24,
+  "子ども": 25,
   "難民": 24,
   "政策・政治": 20,
   "人権・NGO": 11,
@@ -17,7 +17,7 @@
  "sources": {
   "TV Sabah News": 56,
   "Sabah Media": 46,
-  "Daily Express Malaysia": 29,
+  "Daily Express Malaysia": 30,
   "The Star": 21,
   "NST Online": 17,
   "sabahnews.com.my": 14,
@@ -25,27 +25,28 @@
   "Berita Harian": 10,
   "Jesselton Times": 9,
   "Astro Awani": 8,
-  "Malay Mail": 7,
-  "THE MALAYSIA PRESS": 6,
+  "Malay Mail": 8,
+  "THE MALAYSIA PRESS": 7,
   "Free Malaysia Today": 6,
   "sabahnewstoday.net": 6,
   "MalaysiaGazette": 5,
   "Malaysiakini": 5,
   "Saluran 122": 5,
-  "Bernama": 5,
   "Sayang Sabah": 5,
   "Portal Berita RTM": 5,
   "Buletin TV3": 4,
+  "Bernama": 4,
   "tvsabahnews.com": 4,
   "Harian Metro": 4,
   "Sabah Post": 4,
-  "The Sun Malaysia": 3,
+  "Newswav": 3,
   "Sabah News": 3,
   "Sabah Kini2": 3,
   "Nabalu News": 3,
   "Sinar Harian": 2,
   "Warta Oriental": 2,
-  "Newswav": 2,
+  "The Sun Malaysia": 2,
+  "BusinessMirror": 2,
   "Utusan Malaysia": 2,
   "Utusan Borneo": 2,
   "PressReader": 2,
@@ -53,7 +54,6 @@
   "The Edge Malaysia": 1,
   "DayakDaily": 1,
   "Head Topics": 1,
-  "BusinessMirror": 1,
   "Inquirer.net": 1,
   "UNHCR - The UN Refugee Agency": 1,
   "Times Kuwait": 1,
@@ -76,6 +76,68 @@
   "Gempak": 1
  },
  "items": [
+  {
+   "title": "Imigresen Sabah pindah 11480 PATI sejak Januari",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPOWRUeWFCVkh6cjcweUQ0VkswN2NGb2tOZXNSZEV0bDJMYkd6MGhUd0pHZTUzUWJHZDR1S3l1dVRJMzBmTXU2WGFiWmJTOV9qSC1vdWs1by1VZG1odjdTVUNkZVVlUkRKNkRLZmhxTkI3X0lVZTZ4RHUtT1hGOWsyRWFMOA?oc=5",
+   "source": "THE MALAYSIA PRESS",
+   "date": "2026-12-16T04:50:37Z",
+   "lang": "ms",
+   "origin": "news",
+   "query": "Sabah PATI",
+   "id": "b59578698781",
+   "tags": [
+    "入管・摘発"
+   ],
+   "title_ja": "サバ州移民局は1月以来11480 PATIを移転",
+   "summary_ja": "",
+   "first_seen": "2026-12-16T08:46:10Z",
+   "impact": 1,
+   "issues": [
+    "摘発・収容・送還"
+   ],
+   "figures": [],
+   "url_real": "https://themalaysiapress.com/imigresen-sabah-pindah-11480-pati-sejak-januari/",
+   "enriched": "failed",
+   "enriched_v": 3
+  },
+  {
+   "title": "290 Indonesians deported from Tawau Port",
+   "summary": "TAWAU: A total of 290 Indonesian nationals were deported to their home country by the Sabah Immigration Department (JIM Sabah) via a commercial ferry service fr",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQbDFEQzAtRkkxa1M3NnV6ZF9rcnlOQWwzS0hnRURnd1NOT252engwR1JrQzdnQTdGSFVRWk5ycDNZMnlOQU4zcU5IVUhVYWZlbHZNejVSMGZjNDlUa3N3bzZhbnRHdkZJR3hlc1BWLWVTSFZEUXBndUdHckd0dlBwT1ZsbjNhOUNs?oc=5",
+   "source": "Newswav",
+   "date": "2026-12-16T04:10:30Z",
+   "lang": "en",
+   "origin": "news",
+   "query": "Sabah immigration detention OR deportation",
+   "id": "9910884ad876",
+   "tags": [
+    "入管・摘発"
+   ],
+   "title_ja": "インドネシア人290人がタワウ港から強制送還",
+   "summary_ja": "タワウ：サバ州入国管理局（JIM Sabah）により、合計290人のインドネシア人が商業フェリーサービスを通じて母国に強制送還された。",
+   "first_seen": "2026-12-16T08:46:10Z",
+   "impact": 0,
+   "issues": [
+    "摘発・収容・送還",
+    "労働・雇用"
+   ],
+   "figures": [
+    {
+     "n": 2300,
+     "kind": "送還",
+     "raw": "2,300 illegal immigrant"
+    }
+   ],
+   "url_real": "https://newswav.com/article/290-indonesians-deported-from-tawau-port-A2612_eW3IZm",
+   "image": "https://www.dailyexpress.com.my/uploads/news2/2026/12/Indon_deported.jpg",
+   "site_name": "Newswav",
+   "body": "Daily Express Online (Malaysia) is Sabah's top-ranked & most viewed English news site. It is also Sabah's leading & most circulated daily English newspaper.\n\nTAWAU: A total of 290 Indonesian nationals were deported to their home country by the Sabah Immigration Department (JIM Sabah) via a commercial ferry service from Tawau Port here on Monday. Sabah Immigration Director Datuk Sh Sitti Saleha Habib Yussof said the deportation involved detainees from the Kota Kinabalu, Papar and Tawau Immigration depots, who were transferred to Nunukan Port in Indonesia. “The deportees, aged between one and 81, comprised 198 adult men, 67 adult women, 14 boys and 12 girls. The repatriation exercise was carried out in cooperation with the Indonesian Embassy,” she said. Sitti Saleha said all children involved in the programme were accompanied by their respective parents or guardians during the deportation process. She said a total of 2,300 illegal immigrants had been deported to Indonesia as of Dec 14, bringing the cumulative number of deportees under the Sabah Illegal Immigrant Detention Deportation Programme (PPTPATI) to 11,489. “JIM Sabah remains committed to ensuring that all detainee repatriation exercises are carried out in an orderly and safe manner, in compliance with established procedures and prevailing immigration laws,” she said. Sitti Saleha also urged the public to channel information on illegal immigrants’ activities through JIM Sabah’s official complaint channels, including the Public Complaints Management System (SISPAA) at https://spab.gov.my or the Online Enquiry System (SPO) at https://eapp.imi.gov.my. At the same time, she called on the public to remain vigilant in their communities and refrain from abetting, harbouring or employing illegal immigrants, warning that those found committing such offences would face stern action. “Any individual or employer found guilty of abetting or harbouring illegal immigrants may face severe penalties under the Immigration Act 1959/63, including fines of up to RM50,000, imprisonment and whipping,” she said.\n\nNewswav is an online content aggregator and obtains its content from different online sources. The content in the app do not belong to Newswav nor do they reflect the opinions of Newswav and its staff. Your use of this app indicates your understanding and acceptance of this information.",
+   "body_ja": "",
+   "enriched": "ok",
+   "enriched_v": 3,
+   "summary_ja2": "タワウ：サバ州入国管理局（JIM Sabah）により、合計290人のインドネシア人が商業フェリーサービスを通じて母国に強制送還された。"
+  },
   {
    "title": "Imigresen Sabah Tahan 111 PATI Dalam 15 Operasi Di Empat Daerah",
    "summary": "Oleh: Nurul.N",
@@ -231,6 +293,40 @@
    "figures": []
   },
   {
+   "title": "SUHAKAM sokong penubuhan Jawatankuasa Khas Pilihan tangani isu orang tanpa kewarganegaraan, dokumentasi di Sabah",
+   "summary": "KUALA LUMPUR: Inisiatif penubuhan Jawatankuasa Pilihan Khas (JPK) dwipartisan di bawah Dewan Undangan Negeri (DUN) Sabah mengenai isu orang tanpa kewarganegaraan dan dokumentasi pengenalan diri, satu langkah konstruktif ke arah menangani isu berkenaan yang berlarutan di negeri itu.",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQcXdaOXJjMUM2NEk1YWc1eEN1bk1EYzJLNk1CWld3SGY3MjFpWnJwOVBPTGFWTVVFa0p4dnlpczlaZ2ZPVEM2czJxcTBDM2xOeGxkWjVQNUlmb052OU16SHFNYmlmcWgwOU5aVzhQNW9uNnFVdUVwV0VpZDlXd0FtNXo5VVNJYTVCWmFiWEdyeElMVUdwYUEtRThvdnVIdVU4aU5PbjhpNDgzUElzS3AxSmNrUExrc1F3N25sZktsWFRxRVJtSVHSAcsBQVVfeXFMTlVIN0lrbTg2NnUyVk1lRWt1WGItVDg4dkltNUVyWkFranoyRXBjUF90YWdNX0VNWVpYdE9mSmw5WW8wVTNkRF9kLVF1YTNqcGx0RDdLdmdKV0JzZEx6bndSTkMxbjhxSW9zWjhQRnlla1oyQkpaZzVtV1BqNTBZLWNpOWtmaXdFWGNyMmZrdlpJWHIwamZpZkdvYjd6YnJIVU9XemYxajJmMVB3VndQMmJ3dXlOQzB4WnRaQ2syLWxVTGh5MHQ1NnF4RWM?oc=5",
+   "source": "Berita Harian",
+   "date": "2026-12-13T16:08:00Z",
+   "lang": "ms",
+   "origin": "news",
+   "query": "Sabah tanpa kewarganegaraan",
+   "id": "3efb0b1e5f23",
+   "tags": [
+    "無国籍",
+    "市民権",
+    "人権・NGO"
+   ],
+   "title_ja": "スハカムはサバ州での無国籍者問題や文書化問題に対処するための特別特別委員会の設立を支持する",
+   "first_seen": "2026-12-11T15:36:06Z",
+   "url_real": "https://www.bharian.com.my/berita/nasional/2026/12/1755532/suhakam-sokong-penubuhan-jawatankuasa-khas-pilihan-tangani-isu-orang?source=widget",
+   "image": "https://assets.bharian.com.my/images/articles/BHSOHKANG_BHfield_image_socialmedia.var_1796982928.jpg",
+   "site_name": "Berita Harian",
+   "enriched": "ok",
+   "enriched_v": 3,
+   "body": "KUALA LUMPUR: Inisiatif penubuhan Jawatankuasa Pilihan Khas (JPK) dwipartisan di bawah Dewan Undangan Negeri (DUN) Sabah mengenai isu orang tanpa kewarganegaraan dan dokumentasi pengenalan diri, satu langkah konstruktif ke arah menangani isu berkenaan yang berlarutan di negeri itu.\n\nSuruhanjaya Hak Asasi Manusia Malaysia (SUHAKAM) berkata, usaha menangani isu berkenaan perlu mengambil kira keadaan setiap individu yang terkesan serta berpandukan data dan penyelidikan yang boleh dipercayai.\n\nMenurutnya, pendekatan menyeluruh itu penting bagi memastikan penyelesaian yang dilaksanakan bersifat adil, tanpa diskriminasi dan mengambil kira keperluan berbeza setiap individu.\n\n\"Kepentingan mengani hak kanak-kanak juga perlu diberikan perhatian khusus.\n\n\"SUHAKAM turut berharap supaya jawatankuasa itu menyediakan ruang yang bermakna kepada komuniti terkesan, organisasi masyarakat dan pihak berkepentingan yang berkaitan untuk menyuarakan pandangan dan maklum balas,\" katanya dalam kenyataan hari ini.\n\nSUHAKAM berkata, jawatankuasa berkenaan juga perlu melaksanakan libat urus dengan komuniti yang terkesan bagi memastikan penyelesaian yang dicadangkan praktikal, mampan serta mengambil kira realiti di lapangan.\n\n\"SUHAKAM bersedia menyumbang pandangan bebas, berkongsi dapatan penyelidikan dan syor, serta pengalaman dalam melaksanakan libat urus dengan komuniti terkesan dan pihak berkepentingan bagi menyokong jawatankuasa itu,\" katanya.\n\nMenurut SUHAKAM, pihaknya menyambut baik inisiatif berkenaan kerana ia membuka ruang untuk meneliti semula syor Suruhanjaya Siasatan Diraja (RCI) mengenai Pendatang Asing di Sabah yang diumumkan pada 2014, selain mempertimbangkan langkah praktikal bagi pelaksanaannya.\n\nKatanya, penubuhan jawatankuasa itu juga berpotensi memperkukuh usaha sedia ada menerusi pendekatan lebih teratur dan inklusif.\n\n\"SUHAKAM secara konsisten mengadakan libat urus dengan pelbagai pihak berkepentingan berhubung cabaran berkaitan isu orang tanpa kewarganegaraan dan dokumentasi di Sabah.\n\n\"Pada November 2024, SUHAKAM telah menganjurkan Kolokium Mengenai Isu Identiti di Sabah yang menghimpunkan penggubal dasar, wakil masyarakat, organisasi sivil dan pihak berkepentingan lain,\" katanya.\n\nSUHAKAM berkata, perbincangan dalam kolokium itu merangkumi aspek dasar dan kepimpinan, pengalaman sebenar individu terkesan, inisiatif diterajui komuniti serta langkah praktikal bagi menangani cabaran berkenaan.\n\nLaporan kolokium itu turut mengesyorkan pendekatan menyeluruh yang tidak berpihak kepada mana-mana parti, penambahbaikan data dan penyelidikan, peningkatan kesedaran awam serta penjelasan proses mendapatkan dokumentasi.\n\n\"SUHAKAM berharap dapatan dan syor daripada kolokium ini dapat dijadikan rujukan oleh jawatankuasa yang dicadangkan itu.\n\n\"Isu dokumentasi yang tidak dapat diselesaikan boleh menjejaskan akses individu kepada pendidikan, penjagaan kesihatan, pekerjaan dan perkhidmatan asas yang lain.\n\n\"Kanak-kanak adalah antara golongan yang paling terkesan, memandangkan isu ini boleh menjejaskan pendidikan, kesejahteraan dan masa depan mereka,\" katanya.",
+   "body_ja": "クアラルンプール：無国籍者と身分証明書の問題に関して、サバ州立法議会（DUN）の下に超党派の特別特別委員会（JPK）を設置するという取り組みは、州内で長引く問題に対処するための建設的な一歩である。\n\nマレーシア人権委員会（SUHAKAM）は、この問題に対処する取り組みは、影響を受ける各個人の状況を考慮し、信頼できるデータと調査に基づいて行う必要があると述べた。\n\n同氏によれば、実装されるソリューションが公平かつ無差別であることを保証し、各個人の異なるニーズを考慮するためには、包括的なアプローチが重要であるとのことです。\n\n「子どもの権利を守ることの重要性にも特別な注意を払う必要があります。\n\n「SUHAKAM氏はまた、影響を受けた地域社会、地域組織、関係者が意見やフィードバックを表明できる有意義な場を委員会が提供することを望んでいる」と同氏は本日の声明で述べた。\n\nSUHAKAM氏は、提案された解決策が現実的で持続可能であり、現場の現実を考慮したものであることを保証するために、委員会は影響を受けるコミュニティと連携する必要もあると述べた。\n\n「SUHAKAMは、独立した見解を提供し、調査結果や推奨事項を共有するだけでなく、影響を受けたコミュニティや利害関係者と協力して委員会を支援した経験も共有する用意がある」と同氏は述べた。\n\nスハカム氏によると、同党はこのイニシアチブを歓迎している。なぜなら、このイニシアチブは、その実施に向けた実際的な措置を検討することに加え、2014年に発表されたサバ州の外国移民に関する王立調査委員会（RCI）の勧告を再検討する余地を与えるものだからである。\n\n同委員会の設立は、より組織的で包括的なアプローチを通じて既存の取り組みを強化する可能性もある、と同氏は述べた。\n\n「SUHAKAMは、サバ州の無国籍者および文書化の問題に関連する課題に関して、さまざまな関係者と一貫して関与しています。\n\n「2024年11月、スハカムは政策立案者、地域社会の代表者、市民団体、その他の関係者を集めてサバ州でアイデンティティ問題に関するコロキウムを開催した」と同氏は述べた。\n\nスハカム氏は、コロキウムでの議論には、政策とリーダーシップ、影響を受けた個人の実際の経験、コミュニティ主導の取り組み、そして課題に対処するための実践的なステップなどの側面が含まれていたと述べた。\n\nコロキウムの報告書はまた、データと研究を改善し、国民の意識を高め、文書を入手するプロセスを明確にする、包括的な超党派のアプローチを推奨しています。\n\n「SUHAKAMは、このコロキウムからの発見と勧告が提案された委員会の参考として使用できることを望んでいます。\n\n「未解決の文書化問題は、教育、医療、雇用、その他の基本的なサービスへの個人のアクセスに影響を与える可能性があります。\n\n「この問題は子どもたちの教育、福祉、将来に影響を与える可能性があるため、子どもたちは最も影響を受けるグループの一つです」と同氏は述べた。",
+   "summary_ja2": "クアラルンプール：無国籍者と身分証明書の問題に関して、サバ州立法議会（DUN）の下に超党派の特別特別委員会（JPK）を設置するという取り組みは、州内で長引く問題に対処するための建設的な一歩である。「SUHAKAMは、独立した見解を提供し、調査結果や推奨事項を共有するだけでなく、影響を受けたコミュニティや利害関係者と協力して委員会を支援した経験も共有する用意がある」と同氏は述べた。",
+   "summary_ja": "クアラルンプール：無国籍者と身分証明書の問題に関して、サバ州立法議会（DUN）の下に超党派の特別特別委員会（JPK）を設置するという取り組みは、州内で長引く問題に対処するための建設的な一歩である。",
+   "impact": 4,
+   "issues": [
+    "市民権の申請",
+    "教育アクセス",
+    "医療アクセス"
+   ],
+   "figures": []
+  },
+  {
    "title": "SUHAKAM sokong jawatankuasa khas tangani isu tanpa kewarganegaraan di Sabah",
    "summary": "SHAH ALAM – Cadangan penubuhan Jawatankuasa Pilihan Khas Dwipartisan Dewan Undangan Negeri (DUN) Sabah bagi menangani isu tanpa kewarganegaraan dan...",
    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNOS1jY3hPd3ExUWdHVmxySThaems5OGJHTzNYaWhfeXFOMGVnWjJCdnVkQl80VWxMdDludmd5d25PY1dxbndvbHZVbGFBaEE2Z25CcWpsYURseWg2Z201dWZlN2ZRNFZoemJJMnFxcG1wWUx3ZGpkT3cwVnFRSnlZZE95MVlXSmh3N1JqNGFHZ0h6S2ZBN1V0Z2JPODBiMzZOVDZMTjQ2Z29xTllLZkRTbFlUQzdSRk1yZUs1WkVZWjdhNUQ4WGJCVzFGNEg4TEVQVEJF0gFcQVVfeXFMUE5TOUU3UG55VTRSWTFRQWtOTnE0TDFRZElDaG5mWDRaZWgwNzI4VXlVclN2aE0zOWJUb183U0hwWktra2ZkQ3FrY3hTYWNrNkF1QS12VVN5THZfTU8?oc=5",
@@ -266,7 +362,7 @@
   },
   {
    "title": "SUHAKAM sokong JPK tangani isu tanpa kewarganegaraan di Sabah",
-   "summary": "",
+   "summary": "Oleh: Mukhriz Mat Husin KUALA LUMPUR: Suruhanjaya Hak Asasi Manusia Malaysia (SUHAKAM) menyokong penubuhan Jawatankuasa Pilihan Khas (JPK) dwipartisan di bawah Dewan Undangan Negeri (DUN) Sabah bagi menangani isu orang tanpa kewarganegaraan dan do...",
    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPTnVkQUxkeFVnMlZuSDRIUXF2aU5UazR2ZU1ad3BLZXJZQ1c3S1ZRMDgyVmhUUmNIS2J0MW5BMGVKWVllZ3NxZ0RJaUVoVDhDWjNya28wRk9Ld1pVbFQ0OWRKUG9wc25aQnFQTV9GWkZXN2toZDZ6YXkwZTBhWmZBWG9iTlRHS1RjUGpXb3VPLVZMOWF2WTRzbnJWeThWUQ?oc=5",
    "source": "Buletin TV3",
    "date": "2026-12-11T10:17:28Z",
@@ -282,49 +378,21 @@
    "title_ja": "スハカムはサバ州の無国籍問題に対処するJPKを支援",
    "first_seen": "2026-12-11T15:36:06Z",
    "url_real": "https://www.buletintv3.my/nasional/suhakam-sokong-jpk-tangani-isu-tanpa-kewarganegaraan-di-sabah/",
-   "enriched": "thin",
-   "enriched_v": 3,
-   "summary_ja": "",
-   "impact": 3,
-   "issues": [
-    "市民権の申請"
-   ],
-   "figures": [],
-   "site_name": "Buletin TV3"
-  },
-  {
-   "title": "SUHAKAM sokong penubuhan Jawatankuasa Khas Pilihan tangani isu orang tanpa kewarganegaraan, dokumentasi di Sabah",
-   "summary": "KUALA LUMPUR: Inisiatif penubuhan Jawatankuasa Pilihan Khas (JPK) dwipartisan di bawah Dewan Undangan Negeri (DUN) Sabah mengenai isu orang tanpa kewarganegaraan dan dokumentasi pengenalan diri, satu langkah konstruktif ke arah menangani isu berkenaan yang berlarutan di negeri itu.",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQcXdaOXJjMUM2NEk1YWc1eEN1bk1EYzJLNk1CWld3SGY3MjFpWnJwOVBPTGFWTVVFa0p4dnlpczlaZ2ZPVEM2czJxcTBDM2xOeGxkWjVQNUlmb052OU16SHFNYmlmcWgwOU5aVzhQNW9uNnFVdUVwV0VpZDlXd0FtNXo5VVNJYTVCWmFiWEdyeElMVUdwYUEtRThvdnVIdVU4aU5PbjhpNDgzUElzS3AxSmNrUExrc1F3N25sZktsWFRxRVJtSVHSAcsBQVVfeXFMTlVIN0lrbTg2NnUyVk1lRWt1WGItVDg4dkltNUVyWkFranoyRXBjUF90YWdNX0VNWVpYdE9mSmw5WW8wVTNkRF9kLVF1YTNqcGx0RDdLdmdKV0JzZEx6bndSTkMxbjhxSW9zWjhQRnlla1oyQkpaZzVtV1BqNTBZLWNpOWtmaXdFWGNyMmZrdlpJWHIwamZpZkdvYjd6YnJIVU9XemYxajJmMVB3VndQMmJ3dXlOQzB4WnRaQ2syLWxVTGh5MHQ1NnF4RWM?oc=5",
-   "source": "Berita Harian",
-   "date": "2026-12-11T09:55:30Z",
-   "lang": "ms",
-   "origin": "news",
-   "query": "Sabah tanpa kewarganegaraan",
-   "id": "3efb0b1e5f23",
-   "tags": [
-    "人権・NGO",
-    "市民権",
-    "無国籍"
-   ],
-   "title_ja": "スハカムはサバ州での無国籍者問題や文書化問題に対処するための特別特別委員会の設立を支持する",
-   "first_seen": "2026-12-11T15:36:06Z",
-   "url_real": "https://www.bharian.com.my/berita/nasional/2026/12/1755532/suhakam-sokong-penubuhan-jawatankuasa-khas-pilihan-tangani-isu-orang?source=widget",
-   "image": "https://assets.bharian.com.my/images/articles/BHSOHKANG_BHfield_image_socialmedia.var_1796982928.jpg",
-   "site_name": "Berita Harian",
+   "site_name": "Buletin TV3",
    "enriched": "ok",
    "enriched_v": 3,
-   "body": "KUALA LUMPUR: Inisiatif penubuhan Jawatankuasa Pilihan Khas (JPK) dwipartisan di bawah Dewan Undangan Negeri (DUN) Sabah mengenai isu orang tanpa kewarganegaraan dan dokumentasi pengenalan diri, satu langkah konstruktif ke arah menangani isu berkenaan yang berlarutan di negeri itu.\n\nSuruhanjaya Hak Asasi Manusia Malaysia (SUHAKAM) berkata, usaha menangani isu berkenaan perlu mengambil kira keadaan setiap individu yang terkesan serta berpandukan data dan penyelidikan yang boleh dipercayai.\n\nMenurutnya, pendekatan menyeluruh itu penting bagi memastikan penyelesaian yang dilaksanakan bersifat adil, tanpa diskriminasi dan mengambil kira keperluan berbeza setiap individu.\n\n\"Kepentingan mengani hak kanak-kanak juga perlu diberikan perhatian khusus.\n\n\"SUHAKAM turut berharap supaya jawatankuasa itu menyediakan ruang yang bermakna kepada komuniti terkesan, organisasi masyarakat dan pihak berkepentingan yang berkaitan untuk menyuarakan pandangan dan maklum balas,\" katanya dalam kenyataan hari ini.\n\nSUHAKAM berkata, jawatankuasa berkenaan juga perlu melaksanakan libat urus dengan komuniti yang terkesan bagi memastikan penyelesaian yang dicadangkan praktikal, mampan serta mengambil kira realiti di lapangan.\n\n\"SUHAKAM bersedia menyumbang pandangan bebas, berkongsi dapatan penyelidikan dan syor, serta pengalaman dalam melaksanakan libat urus dengan komuniti terkesan dan pihak berkepentingan bagi menyokong jawatankuasa itu,\" katanya.\n\nMenurut SUHAKAM, pihaknya menyambut baik inisiatif berkenaan kerana ia membuka ruang untuk meneliti semula syor Suruhanjaya Siasatan Diraja (RCI) mengenai Pendatang Asing di Sabah yang diumumkan pada 2014, selain mempertimbangkan langkah praktikal bagi pelaksanaannya.\n\nKatanya, penubuhan jawatankuasa itu juga berpotensi memperkukuh usaha sedia ada menerusi pendekatan lebih teratur dan inklusif.\n\n\"SUHAKAM secara konsisten mengadakan libat urus dengan pelbagai pihak berkepentingan berhubung cabaran berkaitan isu orang tanpa kewarganegaraan dan dokumentasi di Sabah.\n\n\"Pada November 2024, SUHAKAM telah menganjurkan Kolokium Mengenai Isu Identiti di Sabah yang menghimpunkan penggubal dasar, wakil masyarakat, organisasi sivil dan pihak berkepentingan lain,\" katanya.\n\nSUHAKAM berkata, perbincangan dalam kolokium itu merangkumi aspek dasar dan kepimpinan, pengalaman sebenar individu terkesan, inisiatif diterajui komuniti serta langkah praktikal bagi menangani cabaran berkenaan.\n\nLaporan kolokium itu turut mengesyorkan pendekatan menyeluruh yang tidak berpihak kepada mana-mana parti, penambahbaikan data dan penyelidikan, peningkatan kesedaran awam serta penjelasan proses mendapatkan dokumentasi.\n\n\"SUHAKAM berharap dapatan dan syor daripada kolokium ini dapat dijadikan rujukan oleh jawatankuasa yang dicadangkan itu.\n\n\"Isu dokumentasi yang tidak dapat diselesaikan boleh menjejaskan akses individu kepada pendidikan, penjagaan kesihatan, pekerjaan dan perkhidmatan asas yang lain.\n\n\"Kanak-kanak adalah antara golongan yang paling terkesan, memandangkan isu ini boleh menjejaskan pendidikan, kesejahteraan dan masa depan mereka,\" katanya.",
-   "body_ja": "クアラルンプール：無国籍者と身分証明書の問題に関して、サバ州立法議会（DUN）の下に超党派の特別特別委員会（JPK）を設置するという取り組みは、州内で長引く問題に対処するための建設的な一歩である。\n\nマレーシア人権委員会（SUHAKAM）は、この問題に対処する取り組みは、影響を受ける各個人の状況を考慮し、信頼できるデータと調査に基づいて行う必要があると述べた。\n\n同氏によれば、実装されるソリューションが公平かつ無差別であることを保証し、各個人の異なるニーズを考慮するためには、包括的なアプローチが重要であるとのことです。\n\n「子どもの権利を守ることの重要性にも特別な注意を払う必要があります。\n\n「SUHAKAM氏はまた、影響を受けた地域社会、地域組織、関係者が意見やフィードバックを表明できる有意義な場を委員会が提供することを望んでいる」と同氏は本日の声明で述べた。\n\nSUHAKAM氏は、提案された解決策が現実的で持続可能であり、現場の現実を考慮したものであることを保証するために、委員会は影響を受けるコミュニティと連携する必要もあると述べた。\n\n「SUHAKAMは、独立した見解を提供し、調査結果や推奨事項を共有するだけでなく、影響を受けたコミュニティや利害関係者と協力して委員会を支援した経験も共有する用意がある」と同氏は述べた。\n\nスハカム氏によると、同党はこのイニシアチブを歓迎している。なぜなら、このイニシアチブは、その実施に向けた実際的な措置を検討することに加え、2014年に発表されたサバ州の外国移民に関する王立調査委員会（RCI）の勧告を再検討する余地を与えるものだからである。\n\n同委員会の設立は、より組織的で包括的なアプローチを通じて既存の取り組みを強化する可能性もある、と同氏は述べた。\n\n「SUHAKAMは、サバ州の無国籍者および文書化の問題に関連する課題に関して、さまざまな関係者と一貫して関与しています。\n\n「2024年11月、スハカムは政策立案者、地域社会の代表者、市民団体、その他の関係者を集めてサバ州でアイデンティティ問題に関するコロキウムを開催した」と同氏は述べた。\n\nスハカム氏は、コロキウムでの議論には、政策とリーダーシップ、影響を受けた個人の実際の経験、コミュニティ主導の取り組み、そして課題に対処するための実践的なステップなどの側面が含まれていたと述べた。\n\nコロキウムの報告書はまた、データと研究を改善し、国民の意識を高め、文書を入手するプロセスを明確にする、包括的な超党派のアプローチを推奨しています。\n\n「SUHAKAMは、このコロキウムからの発見と勧告が提案された委員会の参考として使用できることを望んでいます。\n\n「未解決の文書化問題は、教育、医療、雇用、その他の基本的なサービスへの個人のアクセスに影響を与える可能性があります。\n\n「この問題は子どもたちの教育、福祉、将来に影響を与える可能性があるため、子どもたちは最も影響を受けるグループの一つです」と同氏は述べた。",
-   "summary_ja2": "クアラルンプール：無国籍者と身分証明書の問題に関して、サバ州立法議会（DUN）の下に超党派の特別特別委員会（JPK）を設置するという取り組みは、州内で長引く問題に対処するための建設的な一歩である。「SUHAKAMは、独立した見解を提供し、調査結果や推奨事項を共有するだけでなく、影響を受けたコミュニティや利害関係者と協力して委員会を支援した経験も共有する用意がある」と同氏は述べた。",
-   "summary_ja": "クアラルンプール：無国籍者と身分証明書の問題に関して、サバ州立法議会（DUN）の下に超党派の特別特別委員会（JPK）を設置するという取り組みは、州内で長引く問題に対処するための建設的な一歩である。",
+   "summary_ja": "投稿者: Mukhriz Mat Husin クアラルンプール: マレーシア人権委員会 (SUHAKAM) は、無国籍者問題に対処し、以下のことを行うためサバ州立法議会 (DUN) の下に超党派の特別特別委員会 (JPK) を設立することを支持しています。",
    "impact": 4,
    "issues": [
     "市民権の申請",
     "教育アクセス",
     "医療アクセス"
    ],
-   "figures": []
+   "figures": [],
+   "image": "https://media.buletintv3.my/2026/05/LOGO-SUHAKAM.jpg",
+   "body": "KUALA LUMPUR: Suruhanjaya Hak Asasi Manusia Malaysia (SUHAKAM) menyokong penubuhan Jawatankuasa Pilihan Khas (JPK) dwipartisan di bawah Dewan Undangan Negeri (DUN) Sabah bagi menangani isu orang tanpa kewarganegaraan dan dokumentasi pengenalan diri di negeri itu.\n\nSUHAKAM menyifatkan inisiatif berkenaan sebagai langkah konstruktif ke arah menangani isu berlarutan itu, namun menegaskan penyelesaian perlu mengambil kira keadaan setiap individu terkesan serta berpandukan data dan penyelidikan yang boleh dipercayai.\n\nMenurutnya, pendekatan menyeluruh penting bagi memastikan penyelesaian dilaksanakan secara adil, tanpa diskriminasi dan mengambil kira keperluan berbeza setiap individu, khususnya membabitkan hak kanak-kanak.\n\n“Kepentingan mengani hak kanak-kanak juga perlu diberikan perhatian khusus.\n\n“SUHAKAM turut berharap supaya jawatankuasa itu menyediakan ruang yang bermakna kepada komuniti terkesan, organisasi masyarakat dan pihak berkepentingan yang berkaitan untuk menyuarakan pandangan dan maklum balas,” katanya dalam kenyataan hari ini.\n\nSUHAKAM berkata, jawatankuasa itu juga perlu mengadakan libat urus dengan komuniti terkesan bagi memastikan penyelesaian dicadangkan praktikal, mampan dan mengambil kira realiti di lapangan.\n\n“SUHAKAM bersedia menyumbang pandangan bebas, berkongsi dapatan penyelidikan dan syor, serta pengalaman dalam melaksanakan libat urus dengan komuniti terkesan dan pihak berkepentingan bagi menyokong jawatankuasa itu,” katanya.\n\nSuruhanjaya itu turut menyambut baik penubuhan JPK kerana ia membuka ruang meneliti semula syor Suruhanjaya Siasatan Diraja (RCI) mengenai Pendatang Asing di Sabah yang diumumkan pada 2014, selain mempertimbangkan langkah praktikal untuk pelaksanaannya.\n\nKatanya, SUHAKAM sebelum ini turut mengadakan Kolokium Mengenai Isu Identiti di Sabah pada November 2024 yang menghimpunkan penggubal dasar, wakil masyarakat, organisasi sivil dan pihak berkepentingan lain bagi membincangkan cabaran berkaitan isu berkenaan.\n\nPerbincangan itu merangkumi aspek dasar dan kepimpinan, pengalaman individu terkesan, inisiatif diterajui komuniti serta langkah praktikal, manakala laporan kolokium mengesyorkan pendekatan menyeluruh tanpa berpihak kepada mana-mana parti, penambahbaikan data dan penyelidikan serta peningkatan kesedaran awam mengenai proses mendapatkan dokumentasi.\n\n“SUHAKAM berharap dapatan dan syor daripada kolokium ini dapat dijadikan rujukan oleh jawatankuasa yang dicadangkan itu.\n\n“Isu dokumentasi yang tidak dapat diselesaikan boleh menjejaskan akses individu kepada pendidikan, penjagaan kesihatan, pekerjaan dan perkhidmatan asas yang lain.\n\n“Kanak-kanak adalah antara golongan yang paling terkesan, memandangkan isu ini boleh menjejaskan pendidikan, kesejahteraan dan masa depan mereka,” katanya.",
+   "body_ja": "クアラルンプール：マレーシア人権委員会（SUHAKAM）は、サバ州立法議会（DUN）の下に、州内の無国籍者と身分証明書の問題に対処するための超党派の特別特別委員会（JPK）の設立を支持する。\n\nスハカム氏は、この取り組みは長引く問題に対処するための建設的な一歩であると説明したが、解決策は影響を受ける各個人の状態を考慮し、信頼できるデータと研究に基づいたものである必要があると強調した。\n\n同氏によると、特に子どもの権利に関して、差別なく、各個人のさまざまなニーズを考慮して、解決策が公平に実施されるようにするためには、包括的なアプローチが重要であるという。\n\n「子どもの権利を守ることの重要性にも特別な注意を払う必要があります。\n\n「SUHAKAM氏はまた、委員会が影響を受けた地域社会、地域組織、関連利害関係者に意見やフィードバックを表明するための有意義な場を提供することを望んでいる」と同氏は本日の声明で述べた。\n\nSUHAKAM氏は、提案された解決策が現実的で持続可能であり、現場の現実を考慮したものであることを保証するために、委員会は影響を受けるコミュニティと連携する必要もあると述べた。\n\n「SUHAKAMは、独立した見解を提供し、調査結果や推奨事項を共有するだけでなく、影響を受けたコミュニティや利害関係者と協力して委員会を支援した経験も共有する用意がある」と同氏は述べた。\n\n同委員会はまた、JPKの設立により、2014年に発表されたサバ州の外国移民に関する王立調査委員会（RCI）の勧告を再検討する余地が開かれるとともに、その実施に向けた実際的な措置を検討する余地が開かれることを歓迎している。\n\n同氏によると、スハカム氏は以前、2024年11月にサバ州でアイデンティティ問題に関するコロキウムを開催し、政策立案者、地域社会の代表者、市民団体、その他の利害関係者が集まり、この問題に関連する課題について話し合ったと述べた。\n\n議論では、政策とリーダーシップの側面、影響を受ける個人の経験、コミュニティ主導の取り組みと実際的な対策が取り上げられ、一方コロキウムの報告書では、包括的な超党派のアプローチ、データと調査の改善、文書入手プロセスに対する国民の意識の向上が推奨されました。\n\n「SUHAKAMは、このコロキウムからの発見と勧告が提案された委員会の参考として使用できることを望んでいます。\n\n「未解決の文書化問題は、教育、医療、雇用、その他の基本的なサービスへの個人のアクセスに影響を与える可能性があります。\n\n「この問題は子どもたちの教育、福祉、将来に影響を与える可能性があるため、子どもたちは最も影響を受けるグループの一つです」と同氏は述べた。",
+   "summary_ja2": "クアラルンプール：マレーシア人権委員会（SUHAKAM）は、サバ州立法議会（DUN）の下に、州内の無国籍者と身分証明書の問題に対処するための超党派の特別特別委員会（JPK）の設立を支持する。「SUHAKAMは、独立した見解を提供し、調査結果や推奨事項を共有するだけでなく、影響を受けたコミュニティや利害関係者と協力して委員会を支援した経験も共有する用意がある」と同氏は述べた。"
   },
   {
    "title": "274 PATI warga Filipina pulang ke negara asal",
@@ -533,8 +601,8 @@
   {
    "title": "Sabah’s undocumented immigrant issue linked to economic leakages nearing 10% of GDP",
    "summary": "Economic leakages linked to Sabah’s undocumented immigrant issue are estimated at almost 10% of the state’s GDP, according to IDS Sabah CEO Datuk Dr Ramzah Dambul.",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPVUhrNjlOTVZNOHUzcUhQOUp4WmtDNE1jRnNuZnlLOFFkWFU1OUoteWMzazBDY01QY1Mtc1ZXeFJwdzZidVFlNjJuWjFfSWNZNEJob0RMamNadWh1N1RsUkFuZ0pnOEpJZWhiQ1dvZXdTN1dvRkt4SWotM0luVjhRbFZnMkhCU0c2bERMNksxV19sRGRsT1hSeVpHcHpiSTRPblZzc1hsc2U?oc=5",
-   "source": "The Sun Malaysia",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPdFBwNUt0Z1NXYnQ1WTVScy1uMXRTcFA1SjBDaDNVdHBKMjJwQktBSUdxWUlhUGhaTjJ6Y1JIV0ZhMGJQREEwbGxJZVVHTVFZb2RkbzBrbHVNV0hOZ2JZR3JSdFN3OHgwanVOYU5RZVdEOVp0RVFBRFZDb1pLZlNBY1Q5cHhRU3l4UU9Rb3JNSklhMVhRUzRnNkEyMWkyczIyck1YX3k0U2tyUWFDOUF6blRfazVJaXc?oc=5",
+   "source": "Newswav",
    "date": "2026-12-07T05:03:36Z",
    "lang": "en",
    "origin": "news",
@@ -1128,6 +1196,65 @@
    "figures": []
   },
   {
+   "title": "Ranau folks tip off Sabah Immigration Department on illegals",
+   "summary": "RANAU: A total of 71 undocumented migrants were arrested by the Sabah Immigration Department in two separate enforcement operations in Ranau and Sandakan on Tue",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNYVJxaXRaUWQxYkM5NDlzOUV4ZFBOZ1NsU3J1azVCTkhtRUlTdHpzdm5fQ2VqTFFYTDAwbGxEUEItYkg3VUs4MTlSTnFNTEFwTnU4VVdZc0dOSXNxZ2pzTnlld3RFU3ZoSjBmdzA3Q01PTS1zbTlHWHZoSUNMdVdmTkZ6Z0p4S3Bwek5Vb0s0VGpLNnMzU2dHMVU3RDh4c2FYa1ZtY0pqV2M?oc=5",
+   "source": "Daily Express Malaysia",
+   "date": "2026-11-13T08:00:00Z",
+   "lang": "en",
+   "origin": "news",
+   "query": "Sabah undocumented",
+   "id": "d6419f0c9a09",
+   "tags": [
+    "入管・摘発"
+   ],
+   "title_ja": "ラナウの人々がサバ州入国管理局に不法滞在者について密告",
+   "first_seen": "2026-11-19T20:53:57Z",
+   "url_real": "https://newswav.com/article/ranau-folks-tip-off-sabah-immigration-department-on-illegals-A2611_yYlRKE",
+   "image": "https://www.dailyexpress.com.my/uploads/news2/2026/11/Ranau_Illegals.jpg",
+   "site_name": "Newswav",
+   "enriched": "ok",
+   "enriched_v": 3,
+   "body": "Daily Express Online (Malaysia) is Sabah's top-ranked & most viewed English news site. It is also Sabah's leading & most circulated daily English newspaper.\n\nRANAU: A total of 71 undocumented migrants were arrested by the Sabah Immigration Department in two separate enforcement operations in Ranau and Sandakan on Tuesday. Some 21 were arrested in Ranau following public complaints, while another 50, including 25 children, were detained in raids at five squatter settlements in Sandakan. In Ranau, 14 immigration officers, assisted by district Civil Defence Department (Rela) personnel, conducted operations at three locations following complaints about the presence of suspicious foreigners. Checks on 24 individuals resulted in the arrest of 21 Filipinos suspected of immigration offences. Meanwhile, in Sandakan, Ops Sapu was launched at 1.35am by 15 enforcement officers, targeting five squatter settlements. The locations were Kampung Ulu Dusun Batu 30 along Jalan Labuk, Kampung Bimbim Batu 16, Kampung Gum-Gum Kuari 7 and Kuari 2, and Flat Taman Sejati Batu 7 along Jalan Airport. The surprise raids resulted in checks on 83 individuals, with 50 undocumented migrants, including 25 children, arrested. Overall, 107 individuals were checked in both operations, with 71 arrested, comprising 68 Filipinos and three Indonesians. All those detained are being investigated under Section 6(1)(c) of the Immigration Act 1959/63 for further action. The Sabah Immigration Department urged the public to continue providing information on the presence of undocumented migrants through the Public ComplaintsManagement System (SISPAA) at https://spab.gov.my or the Online Enquiry System (SPO) at https://eapp.imi.gov.my. Public cooperation is essential in helping curb the presence of undocumented migrants and safeguarding national sovereignty and security.\n\nNewswav is an online content aggregator and obtains its content from different online sources. The content in the app do not belong to Newswav nor do they reflect the opinions of Newswav and its staff. Your use of this app indicates your understanding and acceptance of this information.",
+   "body_ja": "Daily Express Online (マレーシア) は、サバ州でトップにランクされ、最も閲覧されている英語ニュース サイトです。サバ州を代表する、最も発行部数の多い日刊英字新聞でもあります。\n\nラナウ：火曜日、ラナウとサンダカンでの2つの別々の強制捜査により、サバ州入国管理局により合計71人の不法移民が逮捕された。ラナウでは国民の告訴を受けて約21人が逮捕され、サンダカンの5つの不法占拠居住地での強制捜査で子供25人を含む50人が拘束された。ラナウでは、不審な外国人の存在に関する苦情を受けて、14人の入国管理官が地区民間防衛局（Rela）職員の支援を受けて3か所で作戦を実施した。 24人に対する検査の結果、入国犯罪の疑いで21人のフィリピン人が逮捕された。一方、サンダカンでは午前1時35分に15人の執行官によってオプスサプが開始され、不法占拠者居住地5か所が対象となった。場所は、ジャラン・ラブク沿いのカンポン・ウル・ドゥスン・バトゥ30、カンポン・ビンビン・バトゥ16、カンプン・ガムガム・クアリ7とクアリ2、ジャラン空港沿いのフラット・タマン・セジャティ・バトゥ7です。奇襲捜査の結果、83人が検査され、子供25人を含む不法移民50人が逮捕された。両方の作戦で全体として107人が検査され、フィリピン人68人、インドネシア人3人を含む71人が逮捕された。拘束された全員は、さらなる措置のために1959/63年移民法第6条(1)(c)に基づいて調査されている。サバ州入国管理局は、公的苦情管理システム (SISPAA) (https://spab.gov.my) またはオンライン照会システム (SPO) (https://eapp.imi.gov.my) を通じて、不法移民の存在に関する情報を提供し続けるよう国民に呼びかけました。不法移民の存在を抑制し、国家主権と安全を守るには国民の協力が不可欠です。\n\nNewswav はオンライン コンテンツ アグリゲータであり、さまざまなオンライン ソースからコンテンツを取得します。アプリ内のコンテンツは Newswav に属さず、Newswav とそのスタッフの意見を反映するものでもありません。このアプリを使用すると、この情報を理解し、同意したことになります。",
+   "summary_ja2": "Daily Express Online (マレーシア) は、サバ州でトップにランクされ、最も閲覧されている英語ニュース サイトです。ラナウ：火曜日、ラナウとサンダカンでの2つの別々の強制捜査により、サバ州入国管理局により合計71人の不法移民が逮捕された。ラナウでは国民の告訴を受けて約21人が逮捕され、サンダカンの5つの不法占拠居住地での強制捜査で子供25人を含む50人が拘束された。",
+   "summary_ja": "ラナウ：火曜日、ラナウとサンダカンでの2つの別々の取締りで、サバ州入国管理局により合計71人の不法移民が逮捕された。",
+   "impact": 0,
+   "issues": [],
+   "figures": [
+    {
+     "n": 71,
+     "kind": "拘束",
+     "raw": "71 undocumented"
+    },
+    {
+     "n": 25,
+     "kind": "拘束",
+     "raw": "25 children"
+    },
+    {
+     "n": 24,
+     "kind": "拘束",
+     "raw": "24 individu"
+    },
+    {
+     "n": 83,
+     "kind": "拘束",
+     "raw": "83 individu"
+    },
+    {
+     "n": 50,
+     "kind": "拘束",
+     "raw": "50 undocumented"
+    },
+    {
+     "n": 107,
+     "kind": "拘束",
+     "raw": "107 individu"
+    }
+   ]
+  },
+  {
    "title": "29 PATI ditahan, JIM tegas mahu kehadiran PATI dimaklumkan",
    "summary": "KOTA KINABALU: Jabatan Imigresen Malaysia (JIM) Sabah menahan seramai 29 pendatang asing tanpa izin (PATI) menerusi operasi bersepadu di enam lokasi sekitar",
    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQM1Nqcm5DMVRaQVNfU2dySW54bGRfOEsydWd4X2J3LWZvdmxTZmpyejRCWmpET1A4MlY2Sm1iR3BZaV93ckhQeFR5WV9yNjg1MTk3Nk5mU01oYmFzYkhIYjF0UF85am0zbWo5dTB6bTVfVE5YRUFZd3dWUzRoTjBkOXlqUE1tcmRqR0E?oc=5",
@@ -1200,65 +1327,6 @@
     "市民権の申請"
    ],
    "figures": []
-  },
-  {
-   "title": "Ranau folks tip off Sabah Immigration Department on illegals",
-   "summary": "RANAU: A total of 71 undocumented migrants were arrested by the Sabah Immigration Department in two separate enforcement operations in Ranau and Sandakan on Tue",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOdXJWU2txekdBeFYyOG5Tbkk2YUpLeUx0c3djUzZuWFlLaHViUHZoRnZ5S2F4eWRNd3phb1MxSEtYRUxUbnh1RnprWURZUW0tOEliRFM2dnp1Tkx3TEl0RnlWMlBQb0gxREpSZWtPNVNjRXJjVXBuek01ZXU5eWRTRllNVGtNVGx4V0pnQ2VyakFNUTFpWGRGWXJtM3NMazNqQ3dj?oc=5",
-   "source": "Newswav",
-   "date": "2026-11-13T01:30:52Z",
-   "lang": "en",
-   "origin": "news",
-   "query": "Sabah undocumented",
-   "id": "d6419f0c9a09",
-   "tags": [
-    "入管・摘発"
-   ],
-   "title_ja": "ラナウの人々がサバ州入国管理局に不法滞在者について密告",
-   "summary_ja": "ラナウ：火曜日、ラナウとサンダカンでの2つの別々の取締りで、サバ州入国管理局により合計71人の不法移民が逮捕された。",
-   "first_seen": "2026-11-19T20:53:57Z",
-   "impact": 0,
-   "issues": [],
-   "figures": [
-    {
-     "n": 71,
-     "kind": "拘束",
-     "raw": "71 undocumented"
-    },
-    {
-     "n": 25,
-     "kind": "拘束",
-     "raw": "25 children"
-    },
-    {
-     "n": 24,
-     "kind": "拘束",
-     "raw": "24 individu"
-    },
-    {
-     "n": 83,
-     "kind": "拘束",
-     "raw": "83 individu"
-    },
-    {
-     "n": 50,
-     "kind": "拘束",
-     "raw": "50 undocumented"
-    },
-    {
-     "n": 107,
-     "kind": "拘束",
-     "raw": "107 individu"
-    }
-   ],
-   "url_real": "https://newswav.com/article/ranau-folks-tip-off-sabah-immigration-department-on-illegals-A2611_yYlRKE",
-   "image": "https://www.dailyexpress.com.my/uploads/news2/2026/11/Ranau_Illegals.jpg",
-   "site_name": "Newswav",
-   "body": "Daily Express Online (Malaysia) is Sabah's top-ranked & most viewed English news site. It is also Sabah's leading & most circulated daily English newspaper.\n\nRANAU: A total of 71 undocumented migrants were arrested by the Sabah Immigration Department in two separate enforcement operations in Ranau and Sandakan on Tuesday. Some 21 were arrested in Ranau following public complaints, while another 50, including 25 children, were detained in raids at five squatter settlements in Sandakan. In Ranau, 14 immigration officers, assisted by district Civil Defence Department (Rela) personnel, conducted operations at three locations following complaints about the presence of suspicious foreigners. Checks on 24 individuals resulted in the arrest of 21 Filipinos suspected of immigration offences. Meanwhile, in Sandakan, Ops Sapu was launched at 1.35am by 15 enforcement officers, targeting five squatter settlements. The locations were Kampung Ulu Dusun Batu 30 along Jalan Labuk, Kampung Bimbim Batu 16, Kampung Gum-Gum Kuari 7 and Kuari 2, and Flat Taman Sejati Batu 7 along Jalan Airport. The surprise raids resulted in checks on 83 individuals, with 50 undocumented migrants, including 25 children, arrested. Overall, 107 individuals were checked in both operations, with 71 arrested, comprising 68 Filipinos and three Indonesians. All those detained are being investigated under Section 6(1)(c) of the Immigration Act 1959/63 for further action. The Sabah Immigration Department urged the public to continue providing information on the presence of undocumented migrants through the Public ComplaintsManagement System (SISPAA) at https://spab.gov.my or the Online Enquiry System (SPO) at https://eapp.imi.gov.my. Public cooperation is essential in helping curb the presence of undocumented migrants and safeguarding national sovereignty and security.\n\nNewswav is an online content aggregator and obtains its content from different online sources. The content in the app do not belong to Newswav nor do they reflect the opinions of Newswav and its staff. Your use of this app indicates your understanding and acceptance of this information.",
-   "body_ja": "Daily Express Online (マレーシア) は、サバ州でトップにランクされ、最も閲覧されている英語ニュース サイトです。サバ州を代表する、最も発行部数の多い日刊英字新聞でもあります。\n\nラナウ：火曜日、ラナウとサンダカンでの2つの別々の強制捜査により、サバ州入国管理局により合計71人の不法移民が逮捕された。ラナウでは国民の告訴を受けて約21人が逮捕され、サンダカンの5つの不法占拠居住地での強制捜査で子供25人を含む50人が拘束された。ラナウでは、不審な外国人の存在に関する苦情を受けて、14人の入国管理官が地区民間防衛局（Rela）職員の支援を受けて3か所で作戦を実施した。 24人に対する検査の結果、入国犯罪の疑いで21人のフィリピン人が逮捕された。一方、サンダカンでは午前1時35分に15人の執行官によってオプスサプが開始され、不法占拠者居住地5か所が対象となった。場所は、ジャラン・ラブク沿いのカンポン・ウル・ドゥスン・バトゥ30、カンポン・ビンビン・バトゥ16、カンプン・ガムガム・クアリ7とクアリ2、ジャラン空港沿いのフラット・タマン・セジャティ・バトゥ7です。奇襲捜査の結果、83人が検査され、子供25人を含む不法移民50人が逮捕された。両方の作戦で全体として107人が検査され、フィリピン人68人、インドネシア人3人を含む71人が逮捕された。拘束された全員は、さらなる措置のために1959/63年移民法第6条(1)(c)に基づいて調査されている。サバ州入国管理局は、公的苦情管理システム (SISPAA) (https://spab.gov.my) またはオンライン照会システム (SPO) (https://eapp.imi.gov.my) を通じて、不法移民の存在に関する情報を提供し続けるよう国民に呼びかけました。不法移民の存在を抑制し、国家主権と安全を守るには国民の協力が不可欠です。\n\nNewswav はオンライン コンテンツ アグリゲータであり、さまざまなオンライン ソースからコンテンツを取得します。アプリ内のコンテンツは Newswav に属さず、Newswav とそのスタッフの意見を反映するものでもありません。このアプリを使用すると、この情報を理解し、同意したことになります。",
-   "enriched": "ok",
-   "enriched_v": 3,
-   "summary_ja2": "Daily Express Online (マレーシア) は、サバ州でトップにランクされ、最も閲覧されている英語ニュース サイトです。ラナウ：火曜日、ラナウとサンダカンでの2つの別々の強制捜査により、サバ州入国管理局により合計71人の不法移民が逮捕された。ラナウでは国民の告訴を受けて約21人が逮捕され、サンダカンの5つの不法占拠居住地での強制捜査で子供25人を含む50人が拘束された。"
   },
   {
    "title": "Sabah Immigration Dept Repatriates 750 Filipino Illegal Immigrants, Employers Who Abet Face RM50,000 Fine",
@@ -1967,6 +2035,38 @@
      "raw": "58 kanak-kanak"
     }
    ]
+  },
+  {
+   "title": "Over 1,000 Filipinos, including 122 children, deported from Sabah as crackdown intensifies | Malou Talosig-Bartolome",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQTUczUDFzTHdkNlFVVGEwMkJZTkpMWWlSWWgxRmVFY3RIc0pGdlVQOFUzVGhfZHFMUG1FU05vTFJJNkxsaU9YV3M3a3FLR1NVOUZfV194Nm03d08zZzRlTWpCNV9TN3gtQnYtdXV6Z25YZEFkaWlpd2VaVjFESldDYkViMjBfS01yM2ZOR3J3eHBjWmhOUXhBeFVOWktQQzd6OTVBc0Rwa2ROd3pjQkljOUxRSEZ5aHBOdGVWQzJDZ09rTFpWVEZ5Tw?oc=5",
+   "source": "BusinessMirror",
+   "date": "2026-11-02T08:00:00Z",
+   "lang": "en",
+   "origin": "news",
+   "query": "Sabah immigration detention OR deportation",
+   "id": "789bab0d1cab",
+   "tags": [
+    "入管・摘発",
+    "子ども"
+   ],
+   "title_ja": "弾圧が激化する中、122人の子供を含む1,000人以上のフィリピン人がサバ州から強制送還 |マロウ・タロシグ・バルトロメ",
+   "summary_ja": "",
+   "first_seen": "2026-12-16T08:46:10Z",
+   "impact": 0,
+   "issues": [
+    "摘発・収容・送還"
+   ],
+   "figures": [
+    {
+     "n": 122,
+     "kind": "送還",
+     "raw": "122 children"
+    }
+   ],
+   "url_real": "https://businessmirror.com.ph/2026/11/02/over-1000-filipinos-including-122-children-deported-from-sabah-as-crackdown-intensifies/?ki-cf-botcl=1",
+   "enriched": "blocked",
+   "enriched_v": 3
   },
   {
    "title": "Over 1,000 Filipinos, including 122 children, deported from Sabah as crackdown intensifies",
@@ -5753,11 +5853,11 @@
    ]
   },
   {
-   "title": "Sabah Immigration Denies Viral Claim Of Filipino Detainee Deaths At Depot",
+   "title": "Sabah Immigration denies viral claim of Filipino detainee deaths at depot",
    "summary": "Sabah, Immigration, claims, denies, Filipino, det",
-   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE55NDVVQTNpVGlnMHl1WFgxWFA5RG52THJFQUFJTUMyV2ZCZ2pTQWUwTEo1QzNsMGotS0RTcHJaY3JlUFpnSV8wTF9qT01RLWhwa1JjUw?oc=5",
-   "source": "Bernama",
-   "date": "2026-07-26T06:56:01Z",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPY2pLX0tOLWNEOFRYWW5hRGZIZnhTNkNOWmpLdDlXdE9uM3pmY25QUVBCTDZnNmktLTRyOThFZzJ4ajRpeHExaEdhcFZ1a1BpT1pHZVJLLVMwN041OGhTV0VBdVpSU3FfOV9LTE9TQ2VDU3ZZZXZia1d0dEVyV1NjanZ6SWRZcUg0LU1ZeEtTZnB2Njc1YzREd0JQX1ZWTlZzaXkyLW96MmZIaHRMNEhWeEZKQzIxMnZBZVcwMW13bDFId3lGMGlNYkxMNNIB0AFBVV95cUxNY1NVdm9WTGJIcDA3VldyX3VDQVk1aWFLOUhreEc0dnVCUG12LXF2RHFaZDg4a1RGQTA1OFlrTGRRSHJlN3RocVZFc0RGeXVuMWJUQ2tIYXE2NWFuNEFxZ3FvOGtvM3JZMExfczNkZGVnTjVJMW90SDNUX294RlFvSE94aV9rUW42Z21RTjdvdWs5cGN2clA1X3Rkb040R1p1T0hmdWpJNE5Pd3FmX0NyWFd4WVRXMF8tWTBaQVE5T3pTUGFUZ1hoQVJna2hkRnpX?oc=5",
+   "source": "Malay Mail",
+   "date": "2026-07-26T07:00:00Z",
    "lang": "en",
    "origin": "news",
    "query": "Sabah immigration detention OR deportation",
@@ -5832,7 +5932,7 @@
    "title_ja": "サバ州入国管理局（JIM）は、過密な収容施設とサバ州のフィリピン国民の死亡に関するソーシャルメディアでのウイルスの主張に関して、正式に否定を発表した。報道は、出回っている画像がジム・サバからのものではないことを明らかにしている",
    "first_seen": "2026-08-30T21:24:05Z",
    "url_real": "https://www.facebook.com/MalaysiaGazette/videos/jim-sabah-nafi-depot-tahanan-sesak-warga-filipina-mati-mgflash-katanya-semua-tah/1569617291421160/",
-   "image": "https://scontent-sea5-1.xx.fbcdn.net/v/t15.5256-10/755867915_2236356793576228_7363731188607789367_n.jpg?_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=596eb7&_nc_ohc=qyLYL14fo70Q7kNvwER-YSp&_nc_oc=AdqLsN0AQwDsFqlXg8eVyiBEwCEYWhLxFLxEDpHiyrcCA1sRIRisZTVMHns9LAIItMc&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&_nc_gid=-VfoE3Fxn-ZKbfkYz-znlg&_nc_ss=79389&oh=00_AQXbIpShSeGmPC9LX5wFXoaYOcDFwGkZBjm_PxajFGRssg&oe=6B2737AD",
+   "image": "https://scontent-iad3-2.xx.fbcdn.net/v/t15.5256-10/755867915_2236356793576228_7363731188607789367_n.jpg?_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=596eb7&_nc_ohc=qyLYL14fo70Q7kNvwFNXNml&_nc_oc=Ado0s2iv62pidlwazjv-nV7bB0FE-RxOUw_bMrIeZlXIocQxPbMvuJjLvmSASU5xxLc&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&_nc_gid=I9Kg_Cb95yGUruaYb27lMg&_nc_ss=79389&oh=00_AQV8LW8ha5ScvwWx5_WbHrTvtFh2MbIEelDqULBDwg6lzQ&oe=6B2818AD",
    "image_alt": "405K views · 4.2K reactions | JIM Sabah Nafi Depot Tahanan Sesak, Warga Filipina Mati  #MGFlash \n\nKatanya, semua tahanan warganegara Filipina yang ditempatkan di Depot Tahanan Imigresen Sabah berada dalam keadaan baik sementara menunggu proses penghantaran pulang ke negara asal. \n\n#malaysiagazette #depottahananimigeresen | Malaysia Gazette",
    "enriched": "nobody",
    "enriched_v": 3,
@@ -7348,10 +7448,10 @@
    ],
    "title_ja": "マレーシア国際人道支援機関（MHO）は政府に対し、サバ州の無国籍者専用の身分証明書を直ちに作成し、無国籍者が社会から疎外され続けることを防ぐよう要請した。",
    "first_seen": "2026-10-09T18:28:03Z",
-   "url_real": "https://www.facebook.com/MalaysiaGazette/posts/pertubuhan-kemanusiaan-masyarakat-antarabangsa-malaysia-mho-menggesa-kerajaan-se/1512165217621511/",
+   "url_real": "https://www.facebook.com/login/?next=https%3A%2F%2Fwww.facebook.com%2FMalaysiaGazette%2Fposts%2Fpertubuhan-kemanusiaan-masyarakat-antarabangsa-malaysia-mho-menggesa-kerajaan-se%2F1512165217621511%2F",
    "image": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.99422-6/728819957_27245781978365036_6367236425848268632_n.png?stp=dst-jpg_tt6&cstp=mx1200x1500&ctp=p600x600&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=cae128&_nc_ohc=sH7jAuaq3YEQ7kNvwEqBb9j&_nc_oc=Adq4xK6Sk7fU_leMPXvFNB-wFWmB0I3uXMCxKhX0RcMcW5Bd_FzKj55egiEsoFbguHI&_nc_zt=14&_nc_ht=scontent-sea5-1.xx&_nc_gid=iZkdDXB_QXadWskuzOShPg&_nc_ss=79389&oh=00_AQXKPQQjuPQvF6gf91_f8dpv7ZrZI0XzF626semi1RI2yg&oe=6B27086F",
    "image_alt": "Malaysia Gazette",
-   "enriched": "nobody",
+   "enriched": "thin",
    "enriched_v": 3,
    "summary_ja2": "マレーシア国際人道機関（MHO）は、政府に対し、サバ州の無国籍者専用の身分証明書を直ちに作成し、危険を回避するよう要請している。",
    "summary_ja": "マレーシア国際人道機関（MHO）は、政府に対し、サバ州の無国籍者専用の身分証明書を直ちに作成し、危険を回避するよう要請している。",
@@ -12643,5 +12743,5 @@
    "figures": []
   }
  ],
- "enriched_at": "2026-12-15T14:21:19Z"
+ "enriched_at": "2026-12-16T08:49:55Z"
 }
