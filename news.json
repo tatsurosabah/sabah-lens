@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-19T12:39:42Z",
- "count": 349,
+ "updated": "2026-12-19T21:36:08Z",
+ "count": 352,
  "tags": {
-  "入管・摘発": 230,
+  "入管・摘発": 233,
   "市民権": 45,
   "無国籍": 39,
-  "子ども": 25,
+  "子ども": 26,
   "難民": 24,
   "政策・政治": 21,
   "人権・NGO": 11,
@@ -16,7 +16,7 @@
  },
  "sources": {
   "TV Sabah News": 57,
-  "Sabah Media": 46,
+  "Sabah Media": 47,
   "Daily Express Malaysia": 29,
   "The Star": 21,
   "NST Online": 17,
@@ -34,18 +34,19 @@
   "Malaysiakini": 5,
   "Saluran 122": 5,
   "Portal Berita RTM": 5,
+  "Sabah News": 4,
   "Buletin TV3": 4,
   "Bernama": 4,
   "tvsabahnews.com": 4,
   "Harian Metro": 4,
   "Sabah Post": 4,
   "The Sun Malaysia": 3,
-  "Sabah News": 3,
   "Sabah Kini2": 3,
   "Nabalu News": 3,
   "Newswav": 2,
   "Sinar Harian": 2,
   "Warta Oriental": 2,
+  "BusinessMirror": 2,
   "Utusan Malaysia": 2,
   "Utusan Borneo": 2,
   "PressReader": 2,
@@ -54,7 +55,6 @@
   "The Edge Malaysia": 1,
   "DayakDaily": 1,
   "Head Topics": 1,
-  "BusinessMirror": 1,
   "Inquirer.net": 1,
   "UNHCR - The UN Refugee Agency": 1,
   "Times Kuwait": 1,
@@ -77,6 +77,43 @@
   "Gempak": 1
  },
  "items": [
+  {
+   "title": "111 PATI Ditahan di Empat Daerah, Majoriti Warga Filipina",
+   "summary": "TAWAU: Seramai 111 pendatang asing tanpa izin (PATI), majoritinya warga Filipina, ditahan Jabatan Imigresen Malaysia (JIM) Sabah menerusi 15 operasi penguatkuasaan di empat daerah pada 9 hingga 11 Disember lalu. Pengarah Imigresen Sabah, Datuk SH Sitti Saleha Habib Yussof berkata, daripada jumlah itu, 75 merupakan warga Filipina, 34 warga Indonesia serta masing-masing seorang warga China […]",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQVHg3Rk55eHNCVHZPV3JiM1lHTUNhNzRucHd4eFV0c0RDZGhMODZISzRWWkEwYjh2VWgtaVpkZjFhWjEzOFdNa013VGZCWWc4clIxZFNFaHotXzBkMGI2UGFWU0ZUOGwxVHE1N2tHUmdqQmdLSTNqaFlVZXo2QXV5SHFsTUlEZnZrYnc?oc=5",
+   "source": "Sabah News",
+   "date": "2026-12-19T15:53:50Z",
+   "lang": "ms",
+   "origin": "news",
+   "query": "Sabah PATI",
+   "id": "388e46deb6dc",
+   "tags": [
+    "入管・摘発"
+   ],
+   "title_ja": "4つの地区で外国人111人を逮捕、大半がフィリピン人",
+   "summary_ja": "タワウ：昨年12月9日から11日にかけて、マレーシア入国管理局（JIM）はサバ州の4地区で15回の執行活動を通じて、その大部分がフィリピン人である合計111人の不法滞在者（PATI）を逮捕した。サバ州入国管理局長ダトゥク・SH・シッティ・サレハ・ハビブ・ユソフ氏は、このうち75人がフィリピン人、34人がインドネシア人、1人が中国人であると述べた。それぞれ […]",
+   "first_seen": "2026-12-19T21:36:05Z",
+   "impact": 0,
+   "issues": [
+    "摘発・収容・送還",
+    "労働・雇用"
+   ],
+   "figures": [
+    {
+     "n": 111,
+     "kind": "拘束",
+     "raw": "111 PATI"
+    }
+   ],
+   "url_real": "https://sabahnews.com.my/111-pati-ditahan-di-empat-daerah-majoriti-warga-filipina/",
+   "image": "https://sabahnews.com.my/wp-content/uploads/2026/12/IMG_8541.jpeg",
+   "site_name": "Sabah News - Bebas Bersuara",
+   "body": "TAWAU: Seramai 111 pendatang asing tanpa izin (PATI), majoritinya warga Filipina, ditahan Jabatan Imigresen Malaysia (JIM) Sabah menerusi 15 operasi penguatkuasaan di empat daerah pada 9 hingga 11 Disember lalu.\n\nPengarah Imigresen Sabah, Datuk SH Sitti Saleha Habib Yussof berkata, daripada jumlah itu, 75 merupakan warga Filipina, 34 warga Indonesia serta masing-masing seorang warga China dan Amerika Syarikat.\n\nBeliau berkata, seramai 256 individu diperiksa sepanjang operasi yang dijalankan di beberapa lokasi strategik di Keningau, Tenom, Lahad Datu dan Tawau, sebelum 111 daripadanya ditahan kerana disyaki melanggar undang-undang imigresen.\n\nSementara itu, tangkapan warga Indonesia membabitkan 14 lelaki dan 14 wanita dewasa serta enam kanak-kanak.\n\nSitti Saleha berkata, JIM Sabah akan terus mempergiat operasi penguatkuasaan di seluruh negeri bagi membanteras kehadiran PATI serta mengekang penyalahgunaan kemudahan imigresen.\n\nOrang ramai turut diingatkan supaya tidak melindungi, menggaji atau membantu warga asing yang melanggar undang-undang negara.\n\nSebarang maklumat berkaitan kegiatan PATI boleh disalurkan menerusi Sistem Pengurusan Aduan Awam (SISPAA) di https://spab.gov.my⁠ atau Sistem Pertanyaan Online (SPO) di https://eapp.imi.gov.my⁠.",
+   "body_ja": "タワウ：昨年12月9日から11日にかけて、サバ州のマレーシア入国管理局（JIM）は4つの地区で15回の取締りを実施し、その大部分がフィリピン人である合計111人の不法滞在者（PATI）を逮捕した。\n\nサバ州入国管理局長ダトゥクSHシッティ・サレハ・ハビブ・ユソフ氏は、このうち75人がフィリピン人、34人がインドネシア人、そして中国と米国からそれぞれ1人ずつだったと述べた。\n\n同氏は、ケニンガウ、テノム、ラハダトゥ、タワウのいくつかの戦略的な場所で実施された作戦中に合計256人が検査され、そのうち111人が移民法違反の疑いで逮捕されたと述べた。\n\n一方、インドネシア人の逮捕には男性14名、成人女性14名、子供6名が関与していた。\n\nシッティ・サレハ氏は、ジム・サバ州は不法滞在者の存在と闘い、入国管理施設の乱用を抑制するために州全域で引き続き取り締まり活動を強化すると述べた。\n\nまた、国民は、国の法律に違反する外国人を保護、雇用、援助しないよう注意喚起されています。\n\nPATI 活動に関連する情報は、公的苦情管理システム (SISPAA) (https://spab.gov.my⁠) またはオンライン照会システム (SPO) (https://eapp.imi.gov.my⁠) を通じて送信できます。",
+   "enriched": "ok",
+   "enriched_v": 3,
+   "summary_ja2": "タワウ：昨年12月9日から11日にかけて、サバ州のマレーシア入国管理局（JIM）は4つの地区で15回の取締りを実施し、その大部分がフィリピン人である合計111人の不法滞在者（PATI）を逮捕した。同氏は、ケニンガウ、テノム、ラハダトゥ、タワウのいくつかの戦略的な場所で実施された作戦中に合計256人が検査され、そのうち111人が移民法違反の疑いで逮捕されたと述べた。"
+  },
   {
    "title": "SUHAKAM sokong penubuhan Jawatankuasa Khas Pilihan tangani isu orang tanpa kewarganegaraan, dokumentasi di Sabah",
    "summary": "KUALA LUMPUR: Inisiatif penubuhan Jawatankuasa Pilihan Khas (JPK) dwipartisan di bawah Dewan Undangan Negeri (DUN) Sabah mengenai isu orang tanpa kewarganegaraan dan dokumentasi pengenalan diri, satu langkah konstruktif ke arah menangani isu berkenaan yang berlarutan di negeri itu.",
@@ -745,6 +782,36 @@
      "raw": "530 individu"
     }
    ]
+  },
+  {
+   "title": "Benarkan dua PATI berada di kafe, lelaki didenda RM10,000",
+   "summary": "Seorang lelaki didenda RM10,000 kerana membenarkan dua pendatang asing tanpa izin (PATI) tinggal di premis di bawah kawalannya.",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNbFl6TG9VdmNBdXY3MjExQ09OZmRiZktuejBLcDZxdnJ5ZWM5N2d1OUNESllZN3pHT3FCSTYyWHhxMVFqVnBKaDd0cHlYUWF4S2tRY0dxT1pfSXNuTnpEaEt3SEZ5QWJmQVp6MGUyTGdwYURyVzRjRHRfTHFiNDE2ek15WEpxSjg3aVJzUDU4SDBZRUF2?oc=5",
+   "source": "Sabah Media",
+   "date": "2026-12-03T08:00:00Z",
+   "lang": "ms",
+   "origin": "news",
+   "query": "Sabah PATI",
+   "id": "ff6921f345a4",
+   "tags": [
+    "入管・摘発"
+   ],
+   "title_ja": "カフェに2人のPATIを許可した場合、その男性にはRM10,000の罰金が科せられる",
+   "summary_ja": "男性は、2人の不法移民（PATI）を自分の管理下の敷地内に住まわせたとして、RM10,000の罰金を科せられた。",
+   "first_seen": "2026-12-19T21:36:05Z",
+   "impact": 0,
+   "issues": [
+    "摘発・収容・送還"
+   ],
+   "figures": [],
+   "url_real": "https://sabahmedia.com/2026/12/03/benarkan-dua-pati-berada-di-kafe-lelaki-didenda-rm10000/",
+   "image": "https://sabahmedia.com/wp-content/uploads/2026/07/IMG-20260723-WA0237.jpg",
+   "site_name": "Sabah Media",
+   "enriched": "ok",
+   "enriched_v": 3,
+   "body": "KOTA KINABALU: Seorang lelaki didenda RM10,000 kerana membenarkan dua pendatang asing tanpa izin (PATI) tinggal di premis di bawah kawalannya.\n\nHakim Mahkamah Sesyen Hurman Hussain menjatuhkan hukuman itu terhadap Law Wen Kong, 52, selepas tertuduh mengaku bersalah atas pertuduhan yang dikemukakan terhadapnya.\n\nLaw didenda RM5,000 atau penjara enam bulan jika gagal membayar denda bagi setiap PATI terbabit, menjadikan keseluruhan denda RM10,000.\n\nLaw telah membenarkan dua wanita warga Filipina berusia 19 dan 23 tahun yang tidak memiliki sebarang dokumen untuk masuk ke dalam sebuah kafe di Inanam.\n\nKesalahan itu dilakukan pada jam 2.50 petang, 15 Julai lalu.\n\nPertuduhan dikemukakan mengikut Seksyen 55E(1) Akta Imigresen 1959/63 yang memperuntukkan hukuman penjara maksimum setahun atau denda antara RM5,000 hingga RM30,000 atau kedua-duanya bagi setiap PATI terbabit.\n\nSementara itu, enam PATI masing-masing dijatuhi hukuman penjara empat bulan kerana memasuki negeri ini secara tidak sah.\n\nKesemua PATI yang terdiri daripada warga Filipina dan Indonesia itu mengaku bersalah atas pertuduhan masing-masing.\n\nMereka ditahan di sekitar bandar raya ini, Keningau dan Kudat dalam operasi yang dijalankan Jabatan Imigresen selepas gagal mengemukakan dokumen pengenalan diri kepada pihak berkuasa.\n\nMahkamah memerintahkan kesemua PATI terbabit dirujuk kepada Jabatan Imigresen untuk tindakan lanjut selepas selesai menjalani hukuman penjara.\n\nPendakwaan dikendalikan Pegawai Pendakwa Mohd Sharifuddin Salim daripada Jabatan Imigresen.",
+   "body_ja": "コタキナバル：男性は、2人の不法滞在者（PATI）を自分の管理下の敷地内に居住させたとしてRM10,000の罰金を科せられた。\n\nセッションズ裁判所のハーマン・フセイン判事は、被告が起訴された罪状について有罪を認めた後、ロー・ウェン・コン被告（52）に判決を言い渡した。\n\nローは、関与した各PATIに対する罰金を支払わなかった場合、RM5,000の罰金または6か月の懲役が科せられ、合計罰金はRM10,000となります。\n\n法律は、19歳と23歳の不法滞在のフィリピン人女性2人がイナナムのカフェに入るのを許可した。\n\n犯行は昨年7月15日午後2時50分に行われた。\n\nこの罪状は、1959/63 年移民法第 55E(1) 条に従って提出され、関係する各 PATI に対して最高 1 年の懲役刑または RM5,000 から RM30,000 の罰金、またはその両方が規定されています。\n\n一方、外国人6人は不法入国の罪でそれぞれ懲役4か月を言い渡された。\n\nフィリピンとインドネシアからの不法移民は全員、それぞれの罪状を認めた。\n\n彼らは当局への身分証明書の提出を怠ったため、入国管理局が実施した捜査でこの都市、ケニンガウ、クダット周辺で逮捕された。\n\n裁判所は、関与したすべての不法滞在者に対し、懲役刑を終えた後、更なる措置のため入国管理局に送致するよう命じた。\n\n訴追は入国管理局の検察官モフド・シャリフディン・サリムが担当した。",
+   "summary_ja2": "コタキナバル：男性は、2人の不法滞在者（PATI）を自分の管理下の敷地内に居住させたとしてRM10,000の罰金を科せられた。ローは、関与した各PATIに対する罰金を支払わなかった場合、RM5,000の罰金または6か月の懲役が科せられ、合計罰金はRM10,000となります。"
   },
   {
    "title": "Born in Malaysia without valid identity, MHO appeals for MyKAS issuance",
@@ -2291,6 +2358,41 @@
      "raw": "122 children"
     }
    ]
+  },
+  {
+   "title": "Over 1,000 Filipinos, including 122 children, deported from Sabah as crackdown intensifies",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQTUczUDFzTHdkNlFVVGEwMkJZTkpMWWlSWWgxRmVFY3RIc0pGdlVQOFUzVGhfZHFMUG1FU05vTFJJNkxsaU9YV3M3a3FLR1NVOUZfV194Nm03d08zZzRlTWpCNV9TN3gtQnYtdXV6Z25YZEFkaWlpd2VaVjFESldDYkViMjBfS01yM2ZOR3J3eHBjWmhOUXhBeFVOWktQQzd6OTVBc0Rwa2ROd3pjQkljOUxRSEZ5aHBOdGVWQzJDZ09rTFpWVEZ5Tw?oc=5",
+   "source": "BusinessMirror",
+   "date": "2026-11-02T08:00:00Z",
+   "lang": "en",
+   "origin": "news",
+   "query": "Sabah immigration detention OR deportation",
+   "id": "2b5f244bb12e",
+   "tags": [
+    "入管・摘発",
+    "子ども"
+   ],
+   "title_ja": "弾圧激化で122人の子供を含む1,000人以上のフィリピン人がサバ州から強制送還",
+   "summary_ja": "",
+   "first_seen": "2026-12-19T21:36:05Z",
+   "impact": 0,
+   "issues": [
+    "摘発・収容・送還"
+   ],
+   "figures": [
+    {
+     "n": 122,
+     "kind": "送還",
+     "raw": "122 children"
+    }
+   ],
+   "url_real": "https://businessmirror.com.ph/2026/11/02/over-1000-filipinos-including-122-children-deported-from-sabah-as-crackdown-intensifies/?ki-cf-botcl=1",
+   "enriched": "ok",
+   "enriched_v": 3,
+   "body": "This website uses a security service to protect against malicious bots. This page is displayed while the website verifies you are not a bot.\n\nThis verification can take longer due to an older computer or a slow internet connection.",
+   "body_ja": "この Web サイトは、悪意のあるボットから保護するためにセキュリティ サービスを使用しています。このページは、Web サイトがボットではないことを確認しているときに表示されます。\n\n古いコンピュータやインターネット接続が遅い場合、この検証にはさらに時間がかかることがあります。",
+   "summary_ja2": "この Web サイトは、悪意のあるボットから保護するためにセキュリティ サービスを使用しています。このページは、Web サイトがボットではないことを確認しているときに表示されます。古いコンピュータやインターネット接続が遅い場合、この検証にはさらに時間がかかることがあります。"
   },
   {
    "title": "800 deportees arrive in Zamboanga from Sabah",
@@ -6106,8 +6208,8 @@
    "title_ja": "サバ州入国管理局（JIM）は、過密な収容施設とサバ州のフィリピン国民の死亡に関するソーシャルメディアでのウイルスの主張に関して、正式に否定を発表した。報道は、出回っている画像がジム・サバからのものではないことを明らかにしている",
    "first_seen": "2026-08-30T21:24:05Z",
    "url_real": "https://www.facebook.com/MalaysiaGazette/videos/jim-sabah-nafi-depot-tahanan-sesak-warga-filipina-mati-mgflash-katanya-semua-tah/1569617291421160/",
-   "image": "https://scontent-ord5-2.xx.fbcdn.net/v/t15.5256-10/755867915_2236356793576228_7363731188607789367_n.jpg?_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=596eb7&_nc_ohc=ndpAr_5HEPQQ7kNvwHPct5t&_nc_oc=AdoOrfujd05t4hEMeNQL5Xd9Gr_K2Lu0OhNv2vTaWQFLCK9268_-VOJkrHbKvrsJ2d0&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&_nc_gid=9DKIhwy72UclYwWqZCCPFA&_nc_ss=79389&oh=00_AQUDqKKmpbKEcYNtZzP-y6HTBDW7x_Y8SQgRXCNeTDX_6A&oe=6B2C456D",
-   "image_alt": "405K views · 4.2K reactions | JIM Sabah Nafi Depot Tahanan Sesak, Warga Filipina Mati  #MGFlash \n\nKatanya, semua tahanan warganegara Filipina yang ditempatkan di Depot Tahanan Imigresen Sabah berada dalam keadaan baik sementara menunggu proses penghantaran pulang ke negara asal. \n\n#malaysiagazette #depottahananimigeresen | Malaysia Gazette",
+   "image": "https://scontent-lga3-1.xx.fbcdn.net/v/t15.5256-10/755867915_2236356793576228_7363731188607789367_n.jpg?_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=596eb7&_nc_ohc=ndpAr_5HEPQQ7kNvwFFLVmX&_nc_oc=Adox6v0syzahl8P_nvEq0kfo0nB5jlzVNSSXbxSbEL81JpLOLk52cJoCABMf1Cn53v4&_nc_zt=23&_nc_ht=scontent-lga3-1.xx&_nc_gid=VxnBnFHv52SWSRbMRqQJvQ&_nc_ss=79389&oh=00_AQWCq2nTgCWuD184ai8LzMbqdMlU5wgH_JYm7s9RlplePg&oe=6B2CB5ED",
+   "image_alt": "4.2K reactions · 1.2K shares | JIM Sabah Nafi Depot Tahanan Sesak, Warga Filipina Mati  #MGFlash \n\nKatanya, semua tahanan warganegara Filipina yang ditempatkan di Depot Tahanan Imigresen Sabah berada dalam keadaan baik sementara menunggu proses penghantaran pulang ke negara asal. \n\n#malaysiagazette #depottahananimigeresen | Malaysia Gazette",
    "enriched": "nobody",
    "enriched_v": 3,
    "summary_ja2": "ジム・サバ州、超満員の拘置所を否定、フィリピン人死亡 #MGFlash   同氏は、サバ州入国管理所に収容されているフィリピン人全員の健康状態は良好だと述べた。",
@@ -7417,7 +7519,7 @@
   {
    "title": "351 PATI diusir pulang ke negara asal",
    "summary": "Tawau: Seramai 351 pendatang asing tanpa izin (PATI) warga Indonesia dan Filipina dihantar pulang ke negara asal menerusi Program Pemindahan Tahanan PATI Siri 7/2026, menjadikan keseluruhan 3,990 PATI sudah diusir dari Sabah setakat enam bulan pertama tahun ini.",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNbjdyT0lkSjY0eTdfSHVvd3BLRWJqQmxIcDVtdnpLcU9XLVZmNGx2a2ZFTmxaMWpJV2J6WTRJT28zNERYOTlhenhKM09xWkZldW5xREhMaHo5eDZiSkRsLXlxRWlKZ3ZCbDZGZUNsLW5JNU5WcXJ2c182ZXc3cVpBd1djNEJtQUJSVjA2NHM4VGxkZy1XWER1endlSm9rMHlBa0FyVNIBlwFBVV95cUxQNzIyMlJRQ1NvdHhDVTVOVGVnZXNleElnTkdJcXRlaHoxWWhBaW1QRmIwUUM3bEZncG5FMm1OdmNxVHFPQklOT1RTQlZJNUpZZ1JxeThiMjdhcWRRTDNHakhIRi0xdU1IcF9NMFBxRzNBWE1qN3kzc0dqd1NlbE15bGFtbGwxTkNnNGtoWkFDTDBab1dSTzVr?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPM3NBTTZ1RUlsNVk1bENGWDZISXphZDVMUjBONklzU1R5WFVMWE82Wm5SUVhhNTdVblpXMF91N3VIODk4LVRKOG5hdE5UR2JwRlpMNjBzRjBna05FNUQ1SmJiUmFibWNjZVZVVzVLM1ZkY2hhYzN1ak9XcjF1eEtkRUJweG10NmxRb2wtemF0QjBmd9IBlwFBVV95cUxQNzIyMlJRQ1NvdHhDVTVOVGVnZXNleElnTkdJcXRlaHoxWWhBaW1QRmIwUUM3bEZncG5FMm1OdmNxVHFPQklOT1RTQlZJNUpZZ1JxeThiMjdhcWRRTDNHakhIRi0xdU1IcF9NMFBxRzNBWE1qN3kzc0dqd1NlbE15bGFtbGwxTkNnNGtoWkFDTDBab1dSTzVr?oc=5",
    "source": "Harian Metro",
    "date": "2026-06-25T07:00:00Z",
    "lang": "ms",
@@ -7623,7 +7725,7 @@
    "title_ja": "マレーシア国際人道支援機関（MHO）は政府に対し、サバ州の無国籍者専用の身分証明書を直ちに作成し、無国籍者が社会から疎外され続けることを防ぐよう要請した。",
    "first_seen": "2026-10-09T18:28:03Z",
    "url_real": "https://www.facebook.com/MalaysiaGazette/posts/pertubuhan-kemanusiaan-masyarakat-antarabangsa-malaysia-mho-menggesa-kerajaan-se/1512165217621511/",
-   "image": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.99422-6/728819957_27245781978365036_6367236425848268632_n.png?stp=dst-jpg_tt6&cstp=mx1200x1500&ctp=p600x600&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=cae128&_nc_ohc=pBtdDoMNxX8Q7kNvwEWHjel&_nc_oc=Adq_T8_Y8wszMQTYVUCOwLhwl0SGzFYzk3hxM8l8CyW-_j57vLGigimYj5r7o4OJ5Ys&_nc_zt=14&_nc_ht=scontent-ord5-1.xx&_nc_gid=LcBztMvRpXoa0r52dKqXDw&_nc_ss=79389&oh=00_AQUVE2AFpzpfRVN1Jrktai36nJgU8_mR1qQWXWObmnuDcg&oe=6B2C4E6F",
+   "image": "https://scontent-lga3-1.xx.fbcdn.net/v/t39.99422-6/728819957_27245781978365036_6367236425848268632_n.png?stp=dst-jpg_tt6&cstp=mx1200x1500&ctp=p600x600&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=cae128&_nc_ohc=pBtdDoMNxX8Q7kNvwHp1JSo&_nc_oc=AdpaGKBNt1GkuuIugPm_judyJeyctMtB2t-Ms16goUDCoby2CeELKXkn-E3g_FjwADk&_nc_zt=14&_nc_ht=scontent-lga3-1.xx&_nc_gid=s0XWkXezB4cwjmc8q1qlCA&_nc_ss=79389&oh=00_AQXKe8Qi1evjDF2vdESRq5KN5Nkiq34Dtlry8TPsCDeOvw&oe=6B2CBEEF",
    "image_alt": "Malaysia Gazette",
    "enriched": "nobody",
    "enriched_v": 3,
@@ -9012,7 +9114,7 @@
    "title_ja": "MHO、プトラジャヤにサバ州のMyKas政策を見直すよう要請",
    "first_seen": "2026-09-20T16:23:55Z",
    "url_real": "https://www.dailyexpress.com.my/watch/bRTEfVf-5y0/mho-urges-putrajaya-to-review-mykas-policy-in-sabah/",
-   "enriched": "failed",
+   "enriched": "blocked",
    "enriched_v": 3,
    "summary_ja": "",
    "impact": 3,
@@ -12921,5 +13023,5 @@
    "figures": []
   }
  ],
- "enriched_at": "2026-12-19T12:42:20Z"
+ "enriched_at": "2026-12-19T21:39:27Z"
 }
