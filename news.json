@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-19T05:37:25Z",
- "count": 351,
+ "updated": "2026-12-19T12:39:42Z",
+ "count": 349,
  "tags": {
-  "入管・摘発": 231,
+  "入管・摘発": 230,
   "市民権": 45,
-  "無国籍": 40,
-  "子ども": 26,
+  "無国籍": 39,
+  "子ども": 25,
   "難民": 24,
   "政策・政治": 21,
   "人権・NGO": 11,
@@ -17,7 +17,7 @@
  "sources": {
   "TV Sabah News": 57,
   "Sabah Media": 46,
-  "Daily Express Malaysia": 30,
+  "Daily Express Malaysia": 29,
   "The Star": 21,
   "NST Online": 17,
   "sabahnews.com.my": 14,
@@ -46,7 +46,6 @@
   "Newswav": 2,
   "Sinar Harian": 2,
   "Warta Oriental": 2,
-  "BusinessMirror": 2,
   "Utusan Malaysia": 2,
   "Utusan Borneo": 2,
   "PressReader": 2,
@@ -55,6 +54,7 @@
   "The Edge Malaysia": 1,
   "DayakDaily": 1,
   "Head Topics": 1,
+  "BusinessMirror": 1,
   "Inquirer.net": 1,
   "UNHCR - The UN Refugee Agency": 1,
   "Times Kuwait": 1,
@@ -609,38 +609,6 @@
    "figures": []
   },
   {
-   "title": "Sabah proposes bipartisan committee to tackle statelessness",
-   "summary": "KOTA KINABALU: The Sabah government has proposed the establishment of a bipartisan select committee in the State Legislative Assembly to comprehensively examine issues involving residents without identity documents and stateless persons in the state.",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNdC1oakJubXFtaTBrYjlXY2o0SlJ4dWxpYWd3dWk2MTk3b3k4ZFY4TXItVkNwSkJoSzhJWDhRalBwc3hZdUxCN2dESDlybUpUZl9fMC1MY0pjLUwyVzVJTDk2aGFITlg4SXZkWWhBSjVKWVY3UGpZUU9DUGkyd0ZLTEw5VXRVSlh3cXkwSU0yLWR1ZDFITUExaXR4MnlfdVl0TzEwd0RNelliUDFmQnfSAbMBQVVfeXFMUGRmamVxYVRwbDRYcm5LOExNUl8tSG9zZUJIXzJJMzFxRmZ1NnZQb21SUllFelRaM3I1SzUxdEY3QnltV2l4MnNMRTZrVmVKbHdZdVNFQm9EeGVvT0Vxdk56eTQtZG8zbTIzdGl2cmgwUV9LRGtGb0FZMGFqeml0UGxzWExiM0lQRkNQQ2dPLWJiUnktaXI4RmRvX1BZVUFWVzg1ZHhsS1RZQTFIdDgtbzR5dFE?oc=5",
-   "source": "NST Online",
-   "date": "2026-12-10T09:57:30Z",
-   "lang": "en",
-   "origin": "news",
-   "query": "Sabah stateless",
-   "id": "f1881e83570d",
-   "tags": [
-    "無国籍"
-   ],
-   "title_ja": "サバ州、無国籍問題に取り組む超党派の委員会を提案",
-   "first_seen": "2026-12-10T23:20:21Z",
-   "url_real": "https://www.nst.com.my/news/regional/2026/12/1596481/sabah-proposes-bipartisan-committee-tackle-statelessness",
-   "image": "https://storage.googleapis.com/origin-awsassets.nst.com.my/images/socialmedia/4044E98653C5229AB7C5E503DDEC8D56_data.jpg",
-   "site_name": "NST Online",
-   "enriched": "ok",
-   "enriched_v": 3,
-   "body": "KOTA KINABALU: The Sabah government has proposed the establishment of a bipartisan select committee in the State Legislative Assembly to comprehensively examine issues involving residents without identity documents and stateless persons in the state.\n\nChief Minister Datuk Seri Hajiji Noor said the committee should comprise representatives from both the government and opposition to enable both sides to jointly examine the issue and submit appropriate recommendations.\n\nHe said the state government recognised that the issue was extremely complex and had persisted for several decades.\n\n\"It involves not only humanitarian considerations but also has implications for security, law, demography, socio-economic conditions, as well as the rights and interests of the people of Sabah.\"\n\nHajiji made the proposal in response to an adjournment motion entitled \"Ending Intergenerational Marginalisation in Sabah\", tabled by appointed assemblyman Datuk Roger Chin Ken Fong at the State Legislative Assembly sitting here.\n\nHe said the state government was already working with the Federal Government through the Sabah Foreigners Management Committee (JKPWAS), established on Dec 3, 2014, following recommendations by the Royal Commission of Inquiry on illegal immigrants in Sabah.\n\nHajiji said both governments had also agreed to conduct a digital data collection exercise on foreigners in Sabah to obtain a more accurate picture of their numbers, locations, distribution, backgrounds and documentation status.\n\nHe said the exercise was intended to support policy planning and determine appropriate interventions, but would not automatically confer citizenship, permanent resident status or permission to reside in the state.\n\nOn efforts to address cases involving residents without identity documents, Hajiji said a Special Citizenship Status Committee (JKKSK) had been established to ensure applications under Article 15A of the Federal Constitution were thoroughly examined in accordance with existing legal provisions.\n\nHe said a Special Task Force (PPK) to address issues involving Sabah residents without identity documents had also been established under JKPWAS.\n\n\"To date, the PPK has successfully conducted two pilot projects in two districts, namely Beaufort and Tongod,\" he said.\n\nPreliminary data had also been collected in Membakut, Tambunan, Menumbok, Kuala Penyu, Sipitang and Papar to identify target groups and potential locations for further operations.\n\nHajiji said the state government also acknowledged the need to give special attention to children whose mother or father was a Malaysian citizen, including cases where either parent could not be traced or where their parents faced difficulties registering their marriages.\n\nHowever, he said the determination and granting of citizenship fell under the jurisdiction of the Federal Government, as provided for under the Federal Constitution.\n\nThe Federal Government, through the Education and Health ministries, had undertaken various initiatives to expand access to education and healthcare services, including for non-citizens.",
-   "body_ja": "コタキナバル：サバ州政府は、身分証明書を持たない住民や州内の無国籍者に関わる問題を包括的に調査するため、州立法議会に超党派の選出委員会を設置することを提案した。\n\nダトゥク・セリ・ハジジ・ヌール州首相は、委員会は政府と野党双方の代表で構成され、双方がこの問題を共同で検討し、適切な勧告を提出できるようにすべきだと述べた。\n\n同氏は、この問題が極めて複雑で数十年にわたって続いていることを州政府が認識していると述べた。\n\n「これには人道的配慮だけでなく、サバ州の人々の権利や利益だけでなく、安全保障、法律、人口動態、社会経済状況にも影響が及ぶ。」\n\nハジジ氏は、ここに座っている州立法議会で指名議員ダトゥク・ロジャー・チン・ケン・フォン氏が提出した「サバ州における世代間の疎外を終わらせる」と題した閉会動議に応えてこの提案を行った。\n\n同氏は、サバ州の不法移民に関する王立調査委員会の勧告を受けて、2014年12月3日に設立されたサバ州外国人管理委員会（JKPWAS）を通じて州政府がすでに連邦政府と協力していると述べた。\n\nハジジ氏は、両国政府はまた、サバ州の外国人についてデジタルデータ収集演習を実施し、外国人の数、場所、分布、経歴、書類の状況をより正確に把握することに合意したと述べた。\n\n同氏は、この演習は政策立案を支援し、適切な介入を決定することを目的としているが、自動的に市民権、永住権、州内居住許可を与えるものではないと述べた。\n\n身分証明書のない住民が関与した事件に対処する取り組みについて、ハジジ氏は、連邦憲法第15条Aに基づく申請が現行の法規定に従って徹底的に審査されることを保証するために、特別市民権ステータス委員会（JKKSK）が設立されたと述べた。\n\n同氏は、身分証明書を持たないサバ州住民の問題に対処するための特別タスクフォース（PPK）もJKPWASのもとに設立されたと述べた。\n\n同氏は、「現在までに、PPKはビューフォートとトンゴッドの2つの地区で2つのパイロットプロジェクトを成功裏に実施した」と述べた。\n\nさらなる作戦の標的グループと潜在的な場所を特定するために、メンバクット、タンブナン、メヌンボク、クアラ・ペニュ、シピタン、パパールでも予備データが収集された。\n\nハジジ氏は、州政府も、両親のどちらかが追跡できない場合や、両親が婚姻届を提出するのが困難な場合など、母親または父親がマレーシア国民である子供たちに特別な配慮を払う必要があることを認めたと述べた。\n\nしかし、市民権の決定と付与は連邦憲法で規定されているように、連邦政府の管轄下にあると述べた。\n\n連邦政府は、教育省と保健省を通じて、非国民を含む教育と医療サービスへのアクセスを拡大するためのさまざまな取り組みを行ってきました。",
-   "summary_ja2": "コタキナバル：サバ州政府は、身分証明書を持たない住民や州内の無国籍者に関わる問題を包括的に調査するため、州立法議会に超党派の選出委員会を設置することを提案した。同氏は、身分証明書を持たないサバ州住民の問題に対処するための特別タスクフォース（PPK）もJKPWASのもとに設立されたと述べた。",
-   "summary_ja": "コタキナバル：サバ州政府は、身分証明書を持たない住民や州内の無国籍者に関わる問題を包括的に調査するため、州立法議会に超党派の選出委員会を設置することを提案した。",
-   "impact": 3,
-   "issues": [
-    "市民権の申請",
-    "教育アクセス",
-    "医療アクセス"
-   ],
-   "figures": []
-  },
-  {
    "title": "State assembly backs bipartisan study on statelessness in Sabah",
    "summary": "KOTA KINABALU: The Sabah State Assembly has approved setting up a bipartisan Select Committee to study longstanding citizenship, statelessness and documentation issues affecting thousands of people in the state.",
    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPc3BEeW1MSjIxM0pYeVFNdzdtYlduMlFYS3VrWWhVYUJOV2NhbjZGT19EaGl1b3c1a2ZEM3FhZlE4ZjJfcGRwN2ZSZ3RIcDJOSzVUdmN5MlRzREJEZF9HWGwxT292YVhmSVNXLVRGb1hHelN2MV9xVlZUZ0k0akg4VU4tMThWTFZ2WEc3VHVhVmdnbVgtSlZHWFFoRUwtcExRcmhiT2VFZFR2MnNnX0lNRmU5aw?oc=5",
@@ -675,6 +643,38 @@
    "figures": []
   },
   {
+   "title": "Sabah proposes bipartisan committee to tackle statelessness",
+   "summary": "KOTA KINABALU: The Sabah government has proposed the establishment of a bipartisan select committee in the State Legislative Assembly to comprehensively examine issues involving residents without identity documents and stateless persons in the state.",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNdC1oakJubXFtaTBrYjlXY2o0SlJ4dWxpYWd3dWk2MTk3b3k4ZFY4TXItVkNwSkJoSzhJWDhRalBwc3hZdUxCN2dESDlybUpUZl9fMC1MY0pjLUwyVzVJTDk2aGFITlg4SXZkWWhBSjVKWVY3UGpZUU9DUGkyd0ZLTEw5VXRVSlh3cXkwSU0yLWR1ZDFITUExaXR4MnlfdVl0TzEwd0RNelliUDFmQnfSAbMBQVVfeXFMUGRmamVxYVRwbDRYcm5LOExNUl8tSG9zZUJIXzJJMzFxRmZ1NnZQb21SUllFelRaM3I1SzUxdEY3QnltV2l4MnNMRTZrVmVKbHdZdVNFQm9EeGVvT0Vxdk56eTQtZG8zbTIzdGl2cmgwUV9LRGtGb0FZMGFqeml0UGxzWExiM0lQRkNQQ2dPLWJiUnktaXI4RmRvX1BZVUFWVzg1ZHhsS1RZQTFIdDgtbzR5dFE?oc=5",
+   "source": "NST Online",
+   "date": "2026-12-10T08:00:00Z",
+   "lang": "en",
+   "origin": "news",
+   "query": "Sabah stateless",
+   "id": "f1881e83570d",
+   "tags": [
+    "無国籍"
+   ],
+   "title_ja": "サバ州、無国籍問題に取り組む超党派の委員会を提案",
+   "first_seen": "2026-12-10T23:20:21Z",
+   "url_real": "https://www.nst.com.my/news/regional/2026/12/1596481/sabah-proposes-bipartisan-committee-tackle-statelessness",
+   "image": "https://storage.googleapis.com/origin-awsassets.nst.com.my/images/socialmedia/4044E98653C5229AB7C5E503DDEC8D56_data.jpg",
+   "site_name": "NST Online",
+   "enriched": "ok",
+   "enriched_v": 3,
+   "body": "KOTA KINABALU: The Sabah government has proposed the establishment of a bipartisan select committee in the State Legislative Assembly to comprehensively examine issues involving residents without identity documents and stateless persons in the state.\n\nChief Minister Datuk Seri Hajiji Noor said the committee should comprise representatives from both the government and opposition to enable both sides to jointly examine the issue and submit appropriate recommendations.\n\nHe said the state government recognised that the issue was extremely complex and had persisted for several decades.\n\n\"It involves not only humanitarian considerations but also has implications for security, law, demography, socio-economic conditions, as well as the rights and interests of the people of Sabah.\"\n\nHajiji made the proposal in response to an adjournment motion entitled \"Ending Intergenerational Marginalisation in Sabah\", tabled by appointed assemblyman Datuk Roger Chin Ken Fong at the State Legislative Assembly sitting here.\n\nHe said the state government was already working with the Federal Government through the Sabah Foreigners Management Committee (JKPWAS), established on Dec 3, 2014, following recommendations by the Royal Commission of Inquiry on illegal immigrants in Sabah.\n\nHajiji said both governments had also agreed to conduct a digital data collection exercise on foreigners in Sabah to obtain a more accurate picture of their numbers, locations, distribution, backgrounds and documentation status.\n\nHe said the exercise was intended to support policy planning and determine appropriate interventions, but would not automatically confer citizenship, permanent resident status or permission to reside in the state.\n\nOn efforts to address cases involving residents without identity documents, Hajiji said a Special Citizenship Status Committee (JKKSK) had been established to ensure applications under Article 15A of the Federal Constitution were thoroughly examined in accordance with existing legal provisions.\n\nHe said a Special Task Force (PPK) to address issues involving Sabah residents without identity documents had also been established under JKPWAS.\n\n\"To date, the PPK has successfully conducted two pilot projects in two districts, namely Beaufort and Tongod,\" he said.\n\nPreliminary data had also been collected in Membakut, Tambunan, Menumbok, Kuala Penyu, Sipitang and Papar to identify target groups and potential locations for further operations.\n\nHajiji said the state government also acknowledged the need to give special attention to children whose mother or father was a Malaysian citizen, including cases where either parent could not be traced or where their parents faced difficulties registering their marriages.\n\nHowever, he said the determination and granting of citizenship fell under the jurisdiction of the Federal Government, as provided for under the Federal Constitution.\n\nThe Federal Government, through the Education and Health ministries, had undertaken various initiatives to expand access to education and healthcare services, including for non-citizens.",
+   "body_ja": "コタキナバル：サバ州政府は、身分証明書を持たない住民や州内の無国籍者に関わる問題を包括的に調査するため、州立法議会に超党派の選出委員会を設置することを提案した。\n\nダトゥク・セリ・ハジジ・ヌール州首相は、委員会は政府と野党双方の代表で構成され、双方がこの問題を共同で検討し、適切な勧告を提出できるようにすべきだと述べた。\n\n同氏は、この問題が極めて複雑で数十年にわたって続いていることを州政府が認識していると述べた。\n\n「これには人道的配慮だけでなく、サバ州の人々の権利や利益だけでなく、安全保障、法律、人口動態、社会経済状況にも影響が及ぶ。」\n\nハジジ氏は、ここに座っている州立法議会で指名議員ダトゥク・ロジャー・チン・ケン・フォン氏が提出した「サバ州における世代間の疎外を終わらせる」と題した閉会動議に応えてこの提案を行った。\n\n同氏は、サバ州の不法移民に関する王立調査委員会の勧告を受けて、2014年12月3日に設立されたサバ州外国人管理委員会（JKPWAS）を通じて州政府がすでに連邦政府と協力していると述べた。\n\nハジジ氏は、両国政府はまた、サバ州の外国人についてデジタルデータ収集演習を実施し、外国人の数、場所、分布、経歴、書類の状況をより正確に把握することに合意したと述べた。\n\n同氏は、この演習は政策立案を支援し、適切な介入を決定することを目的としているが、自動的に市民権、永住権、州内居住許可を与えるものではないと述べた。\n\n身分証明書のない住民が関与した事件に対処する取り組みについて、ハジジ氏は、連邦憲法第15条Aに基づく申請が現行の法規定に従って徹底的に審査されることを保証するために、特別市民権ステータス委員会（JKKSK）が設立されたと述べた。\n\n同氏は、身分証明書を持たないサバ州住民の問題に対処するための特別タスクフォース（PPK）もJKPWASのもとに設立されたと述べた。\n\n同氏は、「現在までに、PPKはビューフォートとトンゴッドの2つの地区で2つのパイロットプロジェクトを成功裏に実施した」と述べた。\n\nさらなる作戦の標的グループと潜在的な場所を特定するために、メンバクット、タンブナン、メヌンボク、クアラ・ペニュ、シピタン、パパールでも予備データが収集された。\n\nハジジ氏は、州政府も、両親のどちらかが追跡できない場合や、両親が婚姻届を提出するのが困難な場合など、母親または父親がマレーシア国民である子供たちに特別な配慮を払う必要があることを認めたと述べた。\n\nしかし、市民権の決定と付与は連邦憲法で規定されているように、連邦政府の管轄下にあると述べた。\n\n連邦政府は、教育省と保健省を通じて、非国民を含む教育と医療サービスへのアクセスを拡大するためのさまざまな取り組みを行ってきました。",
+   "summary_ja2": "コタキナバル：サバ州政府は、身分証明書を持たない住民や州内の無国籍者に関わる問題を包括的に調査するため、州立法議会に超党派の選出委員会を設置することを提案した。同氏は、身分証明書を持たないサバ州住民の問題に対処するための特別タスクフォース（PPK）もJKPWASのもとに設立されたと述べた。",
+   "summary_ja": "コタキナバル：サバ州政府は、身分証明書を持たない住民や州内の無国籍者に関わる問題を包括的に調査するため、州立法議会に超党派の選出委員会を設置することを提案した。",
+   "impact": 3,
+   "issues": [
+    "市民権の申請",
+    "教育アクセス",
+    "医療アクセス"
+   ],
+   "figures": []
+  },
+  {
    "title": "Sabah’s undocumented immigrant issue linked to economic leakages nearing 10% of GDP",
    "summary": "Economic leakages linked to Sabah’s undocumented immigrant issue are estimated at almost 10% of the state’s GDP, according to IDS Sabah CEO Datuk Dr Ramzah Dambul.",
    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPVUhrNjlOTVZNOHUzcUhQOUp4WmtDNE1jRnNuZnlLOFFkWFU1OUoteWMzazBDY01QY1Mtc1ZXeFJwdzZidVFlNjJuWjFfSWNZNEJob0RMamNadWh1N1RsUkFuZ0pnOEpJZWhiQ1dvZXdTN1dvRkt4SWotM0luVjhRbFZnMkhCU0c2bERMNksxV19sRGRsT1hSeVpHcHpiSTRPblZzc1hsc2U?oc=5",
@@ -700,6 +700,51 @@
    "impact": 1,
    "issues": [],
    "figures": []
+  },
+  {
+   "title": "Sabah Immigration arrests 169 illegal immigrants in statewide sweep",
+   "summary": "The Sabah Immigration Department arrested 169 undocumented migrants, including 46 children, during 25 enforcement operations across the state.",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNdGx3cmdGZEIxUjdNcFYwdTFxY2xJUlhnYnJkQzhHRDF6ajlPWVBxVVNQNG5rR053QUtqX1V5b1AzNXRzbFluRzdPa2xCekFPby1zR3B6NGd1enlBZnpQSk80LTdpT2xDdjRtUEtiTnY1UUloMlZvclZSaFEteUUzaVI0aklrS2pKN1ljNFJiUHM4OFhlQnZ2d3RpUS0tWnhjTEV3ZS1WdTY?oc=5",
+   "source": "The Sun Malaysia",
+   "date": "2026-12-06T09:34:18Z",
+   "lang": "en",
+   "origin": "news",
+   "query": "Sabah undocumented",
+   "id": "d6726ec06f98",
+   "tags": [
+    "入管・摘発"
+   ],
+   "title_ja": "サバ州移民局、州全体の一斉検挙で不法移民169人を逮捕",
+   "first_seen": "2026-10-19T22:34:14Z",
+   "url_real": "https://thesun.my/news/malaysia-news/sabah-immigration-arrests-169-illegal-immigrants-in-statewide-sweep/",
+   "image": "https://cms.thesun.my/wp-content/uploads/2026/07/imigresenlori-ber.webp",
+   "image_alt": "Sabah Immigration arrests 169 illegal immigrants in statewide sweep",
+   "site_name": "The Sun Malaysia",
+   "enriched": "ok",
+   "enriched_v": 3,
+   "body": "KOTA KINABALU: The Sabah Immigration Department arrested 169 illegal immigrants in 25 enforcement operations statewide between Oct 13 and Oct 18.\n\nThe Sabah Immigration Department said in a statement today that the arrests followed checks of 530 individuals during operations in Kota Kinabalu, Tawau, Sandakan, Lahad Datu, Kudat, Tenom and Keningau.\n\nAccording to the department, those detained included 131 Philippine nationals, 36 Indonesian nationals and two Pakistani nationals.\n\n“Of the total detained, 46 were children from the Philippines and Indonesia.\n\n“The Sabah Immigration Department will continue to intensify enforcement operations at strategic locations across the state to ensure compliance with immigration laws and to eradicate the presence of illegal immigrants,” the statement read today.\n\nThe department reminded the public not to harbour, employ or assist foreign nationals who violate the country’s laws.\n\nThe public was urged to report any violations through official channels, including the Sabah Immigration Department’s Public Complaint Management System portal or the department’s Online Enquiry System platform.",
+   "body_ja": "コタキナバル：サバ州入国管理局は、10月13日から10月18日までの間、州全体で25回の取締り活動を行い、169人の不法移民を逮捕した。\n\nサバ州入国管理局は本日の声明で、今回の逮捕はコタキナバル、タワウ、サンダカン、ラハダトゥ、クダット、テノム、ケニンガウでの業務中に530人を検査した後に行われたと述べた。\n\n同省によると、拘束されたのはフィリピン人１３１人、インドネシア人３６人、パキスタン人２人だった。\n\n「拘束された合計46人はフィリピンとインドネシアから来た子供たちでした。\n\n「サバ州移民局は、移民法の順守を確保し、不法移民の存在を根絶するために、引き続き州内の戦略的な拠点で取り締まりを強化していく」と本日の声明で述べた。\n\n同省は国民に対し、国の法律に違反する外国人を収容したり、雇用したり、援助したりしないよう注意を喚起した。\n\n一般の人々は、サバ州入国管理局の公的苦情管理システムポータルや同局のオンライン照会システムプラットフォームなどの公式ルートを通じて違反を報告することが求められました。",
+   "summary_ja2": "コタキナバル：サバ州入国管理局は、10月13日から10月18日までの間、州全体で25回の取締り活動を行い、169人の不法移民を逮捕した。サバ州入国管理局は本日の声明で、今回の逮捕はコタキナバル、タワウ、サンダカン、ラハダトゥ、クダット、テノム、ケニンガウでの業務中に530人を検査した後に行われたと述べた。",
+   "summary_ja": "サバ州入国管理局は、州全土で25回実施した取締りで、子ども46人を含む不法移民169人を逮捕した。",
+   "impact": 0,
+   "issues": [],
+   "figures": [
+    {
+     "n": 169,
+     "kind": "拘束",
+     "raw": "169 illegal immigrant"
+    },
+    {
+     "n": 46,
+     "kind": "拘束",
+     "raw": "46 children"
+    },
+    {
+     "n": 530,
+     "kind": "拘束",
+     "raw": "530 individu"
+    }
+   ]
   },
   {
    "title": "Born in Malaysia without valid identity, MHO appeals for MyKAS issuance",
@@ -2248,38 +2293,6 @@
    ]
   },
   {
-   "title": "Over 1,000 Filipinos, including 122 children, deported from Sabah as crackdown intensifies",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQTUczUDFzTHdkNlFVVGEwMkJZTkpMWWlSWWgxRmVFY3RIc0pGdlVQOFUzVGhfZHFMUG1FU05vTFJJNkxsaU9YV3M3a3FLR1NVOUZfV194Nm03d08zZzRlTWpCNV9TN3gtQnYtdXV6Z25YZEFkaWlpd2VaVjFESldDYkViMjBfS01yM2ZOR3J3eHBjWmhOUXhBeFVOWktQQzd6OTVBc0Rwa2ROd3pjQkljOUxRSEZ5aHBOdGVWQzJDZ09rTFpWVEZ5Tw?oc=5",
-   "source": "BusinessMirror",
-   "date": "2026-11-02T08:00:00Z",
-   "lang": "en",
-   "origin": "news",
-   "query": "Sabah immigration detention OR deportation",
-   "id": "2b5f244bb12e",
-   "tags": [
-    "入管・摘発",
-    "子ども"
-   ],
-   "title_ja": "弾圧激化で122人の子供を含む1,000人以上のフィリピン人がサバ州から強制送還",
-   "summary_ja": "",
-   "first_seen": "2026-12-19T05:37:24Z",
-   "impact": 0,
-   "issues": [
-    "摘発・収容・送還"
-   ],
-   "figures": [
-    {
-     "n": 122,
-     "kind": "送還",
-     "raw": "122 children"
-    }
-   ],
-   "url_real": "https://businessmirror.com.ph/2026/11/02/over-1000-filipinos-including-122-children-deported-from-sabah-as-crackdown-intensifies/?ki-cf-botcl=1",
-   "enriched": "blocked",
-   "enriched_v": 3
-  },
-  {
    "title": "800 deportees arrive in Zamboanga from Sabah",
    "summary": "",
    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPTlRqLUJwYUVQN0FJR1BRUU9VLVlHOHBPam05NEFQSHgzSzNfeG1YelQ5RVpBSkdaZHI5OVN6eEd6NXJvSElEUXB4dVpuWV9QOW5sSUxxZWpZNy1zRjNjNE5ueUM1ampwNHpuTXUxNG42emNxaEtwZ0ppV0RDeHA3TmYtWE9TYktiM3fSAY8BQVVfeXFMTVg4d1ZXRjBxaXJBM1ZjSUR2dmowUndudXBsai0tbEZ3bkgyMFJ4WXdRR2s0LXYyTnJTTUx5Z0NBNC0yMmNVMVdQTkFfd2ROemxINjhqUWFSZVk0UWoyTkhRcU5NblVmY2RqSDlPZlVuUmdId2VZWE0yMm1wU3RjNlR6cmpRM29XZE0wT3BTZ0k?oc=5",
@@ -2836,51 +2849,6 @@
      "n": 169,
      "kind": "拘束",
      "raw": "169 undocumented"
-    }
-   ]
-  },
-  {
-   "title": "Sabah Immigration arrests 169 illegal immigrants in statewide sweep",
-   "summary": "The Sabah Immigration Department arrested 169 undocumented migrants, including 46 children, during 25 enforcement operations across the state.",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNdGx3cmdGZEIxUjdNcFYwdTFxY2xJUlhnYnJkQzhHRDF6ajlPWVBxVVNQNG5rR053QUtqX1V5b1AzNXRzbFluRzdPa2xCekFPby1zR3B6NGd1enlBZnpQSk80LTdpT2xDdjRtUEtiTnY1UUloMlZvclZSaFEteUUzaVI0aklrS2pKN1ljNFJiUHM4OFhlQnZ2d3RpUS0tWnhjTEV3ZS1WdTY?oc=5",
-   "source": "The Sun Malaysia",
-   "date": "2026-10-19T13:43:10Z",
-   "lang": "en",
-   "origin": "news",
-   "query": "Sabah undocumented",
-   "id": "d6726ec06f98",
-   "tags": [
-    "入管・摘発"
-   ],
-   "title_ja": "サバ州移民局、州全体の一斉検挙で不法移民169人を逮捕",
-   "first_seen": "2026-10-19T22:34:14Z",
-   "url_real": "https://thesun.my/news/malaysia-news/sabah-immigration-arrests-169-illegal-immigrants-in-statewide-sweep/",
-   "image": "https://cms.thesun.my/wp-content/uploads/2026/07/imigresenlori-ber.webp",
-   "image_alt": "Sabah Immigration arrests 169 illegal immigrants in statewide sweep",
-   "site_name": "The Sun Malaysia",
-   "enriched": "ok",
-   "enriched_v": 3,
-   "body": "KOTA KINABALU: The Sabah Immigration Department arrested 169 illegal immigrants in 25 enforcement operations statewide between Oct 13 and Oct 18.\n\nThe Sabah Immigration Department said in a statement today that the arrests followed checks of 530 individuals during operations in Kota Kinabalu, Tawau, Sandakan, Lahad Datu, Kudat, Tenom and Keningau.\n\nAccording to the department, those detained included 131 Philippine nationals, 36 Indonesian nationals and two Pakistani nationals.\n\n“Of the total detained, 46 were children from the Philippines and Indonesia.\n\n“The Sabah Immigration Department will continue to intensify enforcement operations at strategic locations across the state to ensure compliance with immigration laws and to eradicate the presence of illegal immigrants,” the statement read today.\n\nThe department reminded the public not to harbour, employ or assist foreign nationals who violate the country’s laws.\n\nThe public was urged to report any violations through official channels, including the Sabah Immigration Department’s Public Complaint Management System portal or the department’s Online Enquiry System platform.",
-   "body_ja": "コタキナバル：サバ州入国管理局は、10月13日から10月18日までの間、州全体で25回の取締り活動を行い、169人の不法移民を逮捕した。\n\nサバ州入国管理局は本日の声明で、今回の逮捕はコタキナバル、タワウ、サンダカン、ラハダトゥ、クダット、テノム、ケニンガウでの業務中に530人を検査した後に行われたと述べた。\n\n同省によると、拘束されたのはフィリピン人１３１人、インドネシア人３６人、パキスタン人２人だった。\n\n「拘束された合計46人はフィリピンとインドネシアから来た子供たちでした。\n\n「サバ州移民局は、移民法の順守を確保し、不法移民の存在を根絶するために、引き続き州内の戦略的な拠点で取り締まりを強化していく」と本日の声明で述べた。\n\n同省は国民に対し、国の法律に違反する外国人を収容したり、雇用したり、援助したりしないよう注意を喚起した。\n\n一般の人々は、サバ州入国管理局の公的苦情管理システムポータルや同局のオンライン照会システムプラットフォームなどの公式ルートを通じて違反を報告することが求められました。",
-   "summary_ja2": "コタキナバル：サバ州入国管理局は、10月13日から10月18日までの間、州全体で25回の取締り活動を行い、169人の不法移民を逮捕した。サバ州入国管理局は本日の声明で、今回の逮捕はコタキナバル、タワウ、サンダカン、ラハダトゥ、クダット、テノム、ケニンガウでの業務中に530人を検査した後に行われたと述べた。",
-   "summary_ja": "サバ州入国管理局は、州全土で25回実施した取締りで、子ども46人を含む不法移民169人を逮捕した。",
-   "impact": 0,
-   "issues": [],
-   "figures": [
-    {
-     "n": 169,
-     "kind": "拘束",
-     "raw": "169 illegal immigrant"
-    },
-    {
-     "n": 46,
-     "kind": "拘束",
-     "raw": "46 children"
-    },
-    {
-     "n": 530,
-     "kind": "拘束",
-     "raw": "530 individu"
     }
    ]
   },
@@ -6138,7 +6106,7 @@
    "title_ja": "サバ州入国管理局（JIM）は、過密な収容施設とサバ州のフィリピン国民の死亡に関するソーシャルメディアでのウイルスの主張に関して、正式に否定を発表した。報道は、出回っている画像がジム・サバからのものではないことを明らかにしている",
    "first_seen": "2026-08-30T21:24:05Z",
    "url_real": "https://www.facebook.com/MalaysiaGazette/videos/jim-sabah-nafi-depot-tahanan-sesak-warga-filipina-mati-mgflash-katanya-semua-tah/1569617291421160/",
-   "image": "https://scontent-iad3-2.xx.fbcdn.net/v/t15.5256-10/755867915_2236356793576228_7363731188607789367_n.jpg?_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=596eb7&_nc_ohc=ndpAr_5HEPQQ7kNvwEgHFDW&_nc_oc=AdrkrPgBm9bYBc-N7hGGzUpEo284HtXKIb2_mnpaie4pjRJYC2vw5L1oXZYXbeiqqh4&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&_nc_gid=jCopA5wdvB091o47hxLVOA&_nc_ss=79389&oh=00_AQWt2F4JoqdjcKGYfpbdm6jwtqPFAheFsKmSJvIhVGA6ew&oe=6B2BD4ED",
+   "image": "https://scontent-ord5-2.xx.fbcdn.net/v/t15.5256-10/755867915_2236356793576228_7363731188607789367_n.jpg?_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=596eb7&_nc_ohc=ndpAr_5HEPQQ7kNvwHPct5t&_nc_oc=AdoOrfujd05t4hEMeNQL5Xd9Gr_K2Lu0OhNv2vTaWQFLCK9268_-VOJkrHbKvrsJ2d0&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&_nc_gid=9DKIhwy72UclYwWqZCCPFA&_nc_ss=79389&oh=00_AQUDqKKmpbKEcYNtZzP-y6HTBDW7x_Y8SQgRXCNeTDX_6A&oe=6B2C456D",
    "image_alt": "405K views · 4.2K reactions | JIM Sabah Nafi Depot Tahanan Sesak, Warga Filipina Mati  #MGFlash \n\nKatanya, semua tahanan warganegara Filipina yang ditempatkan di Depot Tahanan Imigresen Sabah berada dalam keadaan baik sementara menunggu proses penghantaran pulang ke negara asal. \n\n#malaysiagazette #depottahananimigeresen | Malaysia Gazette",
    "enriched": "nobody",
    "enriched_v": 3,
@@ -7655,7 +7623,7 @@
    "title_ja": "マレーシア国際人道支援機関（MHO）は政府に対し、サバ州の無国籍者専用の身分証明書を直ちに作成し、無国籍者が社会から疎外され続けることを防ぐよう要請した。",
    "first_seen": "2026-10-09T18:28:03Z",
    "url_real": "https://www.facebook.com/MalaysiaGazette/posts/pertubuhan-kemanusiaan-masyarakat-antarabangsa-malaysia-mho-menggesa-kerajaan-se/1512165217621511/",
-   "image": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.99422-6/728819957_27245781978365036_6367236425848268632_n.png?stp=dst-jpg_tt6&cstp=mx1200x1500&ctp=p600x600&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=cae128&_nc_ohc=pBtdDoMNxX8Q7kNvwHLgdCe&_nc_oc=AdqL6dyEastdh9YrAKEw1nn0c5cBXfyOY-6LiW1gdr24KZ4rV7lCQYTYml1MlJkZvFY&_nc_zt=14&_nc_ht=scontent-iad6-1.xx&_nc_gid=u3MQC5E_ZvVrE47gWuElug&_nc_ss=79389&oh=00_AQUqvD6pjYnp5inRBRn0BqF6xzb51gKWJ2vVCv8qu43fTA&oe=6B2BDDEF",
+   "image": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.99422-6/728819957_27245781978365036_6367236425848268632_n.png?stp=dst-jpg_tt6&cstp=mx1200x1500&ctp=p600x600&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=cae128&_nc_ohc=pBtdDoMNxX8Q7kNvwEWHjel&_nc_oc=Adq_T8_Y8wszMQTYVUCOwLhwl0SGzFYzk3hxM8l8CyW-_j57vLGigimYj5r7o4OJ5Ys&_nc_zt=14&_nc_ht=scontent-ord5-1.xx&_nc_gid=LcBztMvRpXoa0r52dKqXDw&_nc_ss=79389&oh=00_AQUVE2AFpzpfRVN1Jrktai36nJgU8_mR1qQWXWObmnuDcg&oe=6B2C4E6F",
    "image_alt": "Malaysia Gazette",
    "enriched": "nobody",
    "enriched_v": 3,
@@ -9044,7 +9012,7 @@
    "title_ja": "MHO、プトラジャヤにサバ州のMyKas政策を見直すよう要請",
    "first_seen": "2026-09-20T16:23:55Z",
    "url_real": "https://www.dailyexpress.com.my/watch/bRTEfVf-5y0/mho-urges-putrajaya-to-review-mykas-policy-in-sabah/",
-   "enriched": "blocked",
+   "enriched": "failed",
    "enriched_v": 3,
    "summary_ja": "",
    "impact": 3,
@@ -12951,35 +12919,7 @@
    "impact": 1,
    "issues": [],
    "figures": []
-  },
-  {
-   "title": "New party Parti Perpaduan Rakyat Sabah to help stateless get documents",
-   "summary": "TAWAU: Another Sabah-based party &ndash; Parti Perpaduan Rakyat Sabah (PPRS) &ndash; announced Thursday it will contest all 73 seats in the 17th State Election.",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOb1FoRld5VWs4Tm9Fc1ZDRDF6WnN2MmlNenV6dGxNNy0tS2ZMUlR1WmFxTDZxOXE5WUU4cDUzQ0o0b2VlY0pMVVVnM1BQbGlPQ3g1czhKdGZWOVB6SFA5em1VVzY1ak9qaWltaTFXejNiRmhVSkI1UWNrTUo4TzhPM3VOMjVTX3Q1SURLbHZiYTA3bEljY2gwZHFwc2FHRDBjeDR1bUtBYWt4TWVIVk1tQzg5dlp1dw?oc=5",
-   "source": "Daily Express Malaysia",
-   "date": "2025-11-14T08:00:00Z",
-   "lang": "en",
-   "origin": "news",
-   "query": "Sabah stateless",
-   "id": "37af1fa5f321",
-   "tags": [
-    "無国籍"
-   ],
-   "title_ja": "新党ペルパドゥアン・ラクヤット・サバ党、無国籍者の書類入手を支援",
-   "first_seen": "2026-08-30T21:24:05Z",
-   "url_real": "https://www.dailyexpress.com.my/news/270420/new-party-parti-perpaduan-rakyat-sabah-to-help-stateless-get-documents/",
-   "image": "https://www.dailyexpress.com.my/uploads/news2/2025/11/Mohd_Arshad_Abdul_Mualap.jpg",
-   "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSxqlTF3OaZZhgfqmgABmqEfLvRBXZ13r4rrH2aV3l2sqKO8POYorVt3cCxUcVJQ5ncfsr9nUNwwoagag",
-   "enriched": "ok",
-   "enriched_v": 3,
-   "body": "This website uses a security service to protect against malicious bots. This page is displayed while the website verifies you are not a bot.\n\nThis verification can take longer due to an older computer or a slow internet connection.",
-   "body_ja": "この Web サイトは、悪意のあるボットから保護するためにセキュリティ サービスを使用しています。このページは、Web サイトがボットではないことを確認しているときに表示されます。\n\n古いコンピュータやインターネット接続が遅い場合、この検証にはさらに時間がかかることがあります。",
-   "summary_ja2": "この Web サイトは、悪意のあるボットから保護するためにセキュリティ サービスを使用しています。このページは、Web サイトがボットではないことを確認しているときに表示されます。古いコンピュータやインターネット接続が遅い場合、この検証にはさらに時間がかかることがあります。",
-   "summary_ja": "タワウ：サバ州に本拠を置くもう一つの政党、ペルパドゥアン・ラクヤット・サバ党（PPRS）は木曜日、第17回州選挙で73議席すべてを争うと発表した。",
-   "impact": 3,
-   "issues": [],
-   "figures": []
   }
  ],
- "enriched_at": "2026-12-19T05:40:31Z"
+ "enriched_at": "2026-12-19T12:42:20Z"
 }

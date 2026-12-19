@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-19T05:42:52Z",
- "count": 137,
+ "updated": "2026-12-19T12:44:41Z",
+ "count": 132,
  "items": [
   {
    "vid": "XaCjRGNlauY",
@@ -9,7 +9,7 @@
    "desc": "絶海を無国籍で漂流生活してる人々を訪れてみた 今回やって来たのは、マレーシアのセンポルナ。ここマレーシアと ...",
    "dur": "35:07",
    "published": "3y ago",
-   "views": "2,132,646 views",
+   "views": "2,132,725 views",
    "region": "日本",
    "language": "zh",
    "pri": 1,
@@ -22,7 +22,7 @@
    "desc": "犬を救助するブラウンドッグ・レスキューチームが、マレーシア・サバ州のフィリピン系無国籍の子どもたちを再び訪ねた話です。\n生まれてから一度も、国という囲いを ...",
    "dur": "44:30",
    "published": "1mo ago",
-   "views": "20,504 views",
+   "views": "20,507 views",
    "region": "日本",
    "language": "zh",
    "pri": 1,
@@ -36,6 +36,19 @@
    "dur": "5:30",
    "published": "6y ago",
    "views": "13,588 views",
+   "region": "日本",
+   "language": "zh",
+   "pri": 1,
+   "q": "サバ州 無国籍"
+  },
+  {
+   "vid": "Ny2ZmP5EvCo",
+   "title": "サバ州の現実：無国籍の人々とその目に見えない苦境 | シェルザリ・ヘルザ・アスリ | TEDxUMSKK",
+   "channel": "TEDx Talks",
+   "desc": "TEDからのお知らせ：TEDxイベントはボランティアによって自主的に開催されています。TEDx主催者向けのガイドラインの詳細は、こちらをご覧ください：http ...",
+   "dur": "15:44",
+   "published": "4y ago",
+   "views": "3,581 views",
    "region": "日本",
    "language": "zh",
    "pri": 1,
@@ -94,26 +107,13 @@
    "q": "マレーシア 無国籍 子ども"
   },
   {
-   "vid": "ZjFH6erF-4Q",
-   "title": "マレーシアの無国籍のきょうだい、1足の通学靴を分け合って",
-   "channel": "大愛新聞DaaiNews",
-   "desc": "サバ州では、無国籍の兄妹が貧困と家族の責任を乗り越え、教育を受けるために努力している。",
-   "dur": "3:57",
-   "published": "3mo ago",
-   "views": "124 views",
-   "region": "日本",
-   "language": "zh",
-   "pri": 1,
-   "q": "サバ州 無国籍"
-  },
-  {
    "vid": "RG36HXZH9Rw",
    "title": "海上游牧巴瑤族解密! 深入船屋.黑區 一探沙巴百萬無國籍生存難題│李文儀主持│【消失的國界PART1】20250831│三立新聞台",
    "channel": "消失的國界│從台灣看見世界的故事",
    "desc": "三立新聞#消失的國界#馬來西亞#沙巴#巴瑤族#蘇祿族#遊牧民族#游牧民族#無國籍#養蝦#水產養殖#永續#紅樹林#芋圓#亞庇#美食# ...",
    "dur": "26:01",
    "published": "1y ago",
-   "views": "397,217 views",
+   "views": "397,289 views",
    "region": "台湾",
    "language": "zh",
    "pri": 3,
@@ -126,7 +126,7 @@
    "desc": "三立新聞#三立LIVE新聞#馬來西亞#沙巴#巴瑤族#蘇祿族#遊牧民族#游牧民族#無國籍#養蝦#水產養殖#永續#紅樹林#芋圓#亞庇# ...",
    "dur": "47:36",
    "published": "1y ago",
-   "views": "96,058 views",
+   "views": "96,063 views",
    "region": "台湾",
    "language": "zh",
    "pri": 3,
@@ -139,7 +139,7 @@
    "desc": "環球旅行第八站－仙本那（4） 在仙本那的最後一天，野哥獨自一人闖入海上吉普賽人的村子，來之前被告知有被搶劫的危險。",
    "dur": "22:55",
    "published": "2y ago",
-   "views": "32,878 views",
+   "views": "32,919 views",
    "region": "台湾",
    "language": "zh",
    "pri": 3,
@@ -152,7 +152,7 @@
    "desc": "无国籍学校信息: https://luminous-mapusaurus-1aa.notion.site/13ee71513ad980a6982cc6cbee97d673?pvs=4 加入沙巴诗和 ...",
    "dur": "24:07",
    "published": "2y ago",
-   "views": "6,897 views",
+   "views": "6,898 views",
    "region": "台湾",
    "language": "zh",
    "pri": 3,
@@ -172,39 +172,52 @@
    "q": "沙巴 无国籍"
   },
   {
-   "vid": "veTdJ-5ODvQ",
-   "title": "大馬無國籍的優異生：吳翔熤的教育困境",
-   "channel": "BFM 財今",
-   "desc": "這一集深入探討馬來西亞無國籍學生在追求高等教育中面臨的挑戰。特邀嘉賓吳翔熤，這位憑藉卓越成績卻無法申請國立大學 ...",
-   "dur": "28:30",
-   "published": "2y ago",
-   "views": "5,926 views",
+   "vid": "ZBaLoCRxqBw",
+   "title": "百萬巴瑤族無國籍　台灣教會走進東馬沙巴-GOOD TV NEWS",
+   "channel": "GOOD TV NEWS-好消息國度報導",
+   "desc": "華人教會新聞都在GOOD TV NEWS 【歡迎訂閱頻道】http://bit.ly/2ReQawL 【追蹤國度瞭望FB專頁】https://reurl.cc/akzAqQ 【好 ...",
+   "dur": "2:51",
+   "published": "1y ago",
+   "views": "5,964 views",
    "region": "台湾",
    "language": "zh",
    "pri": 3,
    "q": "馬來西亞 無國籍"
   },
   {
+   "vid": "5_IHgJhe4AA",
+   "title": "慈濟無國籍兒童教育系列報導 01： 亞庇｜山頂上的學校   Kota Kinabalu        ｜The School on the Hill",
+   "channel": "馬來西亞慈濟基金會 Tzu-Chi Malaysia",
+   "desc": "根據國際1954年無國籍人士公約的定義，無國籍人士是指在任何國家都不被法律承認為公民的人士。根據不完全統計，18歲以下的無 ...",
+   "dur": "5:53",
+   "published": "4y ago",
+   "views": "5,101 views",
+   "region": "台湾",
+   "language": "zh",
+   "pri": 3,
+   "q": "沙巴 無國籍 兒童"
+  },
+  {
    "vid": "UDQbW2wTlnA",
    "title": "【大愛搜尋者2.0】無國籍系列紀錄片《滄生若泥》第四集：學途若夢｜垃圾山上的孩子",
    "channel": "馬來西亞慈濟基金會 Tzu-Chi Malaysia",
-   "desc": "吃著從垃圾山上撿的木瓜，過期麵包，他們無比滿足。 孩子們在垃圾山上尋找著他們的“寶貝”，——那些被丟棄的書本。其他的東西 ...",
+   "desc": "請看無國籍系列紀錄片《滄生若泥》第四集：學途若夢｜垃圾山上的孩子#沙巴#無國籍#垃圾山#紀錄片#滄生若泥#無國籍兒童.",
    "dur": "15:48",
    "published": "2y ago",
    "views": "3,604 views",
    "region": "台湾",
    "language": "zh",
    "pri": 3,
-   "q": "馬來西亞 無國籍"
+   "q": "沙巴 無國籍 兒童"
   },
   {
-   "vid": "zGVMOG2dfB8",
-   "title": "大馬沙巴NGO辦另類學校 助無國籍孩童升學就業｜20231113 公視晚間新聞",
-   "channel": "公視新聞網",
-   "desc": "馬來西亞的沙巴，因為地理位置以及歷史因素，有將近三分之一的人為無國籍人士。這些無國籍人士沒有身分，無法正常工作，不能 ...",
-   "dur": "2:45",
-   "published": "3y ago",
-   "views": "3,459 views",
+   "vid": "O0yznBw4quc",
+   "title": "听我说谢谢你｜演唱：慈济沙巴三地无国籍学习中心的孩子",
+   "channel": "馬來西亞慈濟基金會 Tzu-Chi Malaysia",
+   "desc": "慈济沙巴三地无国籍学习中心的孩子们用中文倾情演唱《听我说谢谢你》，以此感恩所有帮助他们读书的爱心人士。教育是人类的 ...",
+   "dur": "3:31",
+   "published": "2y ago",
+   "views": "3,021 views",
    "region": "台湾",
    "language": "zh",
    "pri": 3,
@@ -256,7 +269,7 @@
    "desc": "風月同天#慈濟60 #馬來西亞如果出生在垃圾山，你會相信自己能改變嗎？ 在馬來西亞的沙巴，一些無國籍家庭被迫住在垃圾山旁， ...",
    "dur": "12:01",
    "published": "9mo ago",
-   "views": "2,047 views",
+   "views": "2,048 views",
    "region": "台湾",
    "language": "zh",
    "pri": 3,
@@ -276,13 +289,13 @@
    "q": "沙巴 無國籍 兒童"
   },
   {
-   "vid": "b7eTi4V6Vzw",
-   "title": "慈濟無國籍兒童教育系列報導04 :  斗湖｜開學第一天",
+   "vid": "CTv4KS0d8PI",
+   "title": "慈濟無國籍兒童教育系列報導03： 亞庇｜狄安娜和茱碧蓮",
    "channel": "馬來西亞慈濟基金會 Tzu-Chi Malaysia",
-   "desc": "空蕩蕩的教室還來不及裝飾， 有桌椅有黑板就開課了， 學生和家長們歡天喜地。 一所國小淘汰下來的辦公桌椅， 載回來， 老師們 ...",
-   "dur": "4:48",
+   "desc": "一場火災改變了一個女孩的人生軌跡， 16歲的狄安娜要嫁人了…… 如果沒有那場火災， 那個男生就不會來到她的家， 就不會看上她 ...",
+   "dur": "16:48",
    "published": "4y ago",
-   "views": "1,856 views",
+   "views": "1,930 views",
    "region": "台湾",
    "language": "zh",
    "pri": 3,
@@ -300,6 +313,19 @@
    "language": "zh",
    "pri": 3,
    "q": "マレーシア 無国籍 ドキュメンタリー"
+  },
+  {
+   "vid": "SYhRX3LxEos",
+   "title": "馬來西亞東馬沙巴 無國籍人士成國度幽靈｜中央社影音新聞",
+   "channel": "中央社",
+   "desc": "1970年代菲律賓南部動亂，大批無國籍人士逃到沙巴避難，淪為難民，這群人發展到現在已經是第3代或第4代，但多數人依舊沒有 ...",
+   "dur": "2:04",
+   "published": "3y ago",
+   "views": "1,492 views",
+   "region": "台湾",
+   "language": "zh",
+   "pri": 3,
+   "q": "馬來西亞 無國籍"
   },
   {
    "vid": "9FF2zJgOE1M",
@@ -328,17 +354,30 @@
    "q": "沙巴 无国籍"
   },
   {
-   "vid": "ZbsNnxBvE7s",
-   "title": "點亮沙巴黑區～長姊肩扛重任 妹妹力爭上游｜#大愛新聞 #慈濟山打根學習中心 #教育扶助",
-   "channel": "大愛新聞DaaiNews",
-   "desc": "在馬來西亞沙巴州，沒有身分的非馬來西亞公民，多達一百萬人，許多無國籍孩子的父母，從未受過教育，在他們傳統的觀念中， ...",
-   "dur": "4:42",
-   "published": "3mo ago",
-   "views": "1,074 views",
+   "vid": "uyUetWiANjA",
+   "title": "歌曲《有你就幸福》｜演唱：慈濟沙巴山打根學習中心學生們",
+   "channel": "馬來西亞慈濟基金會 Tzu-Chi Malaysia",
+   "desc": "這是一首用心唱出來的歌...... 在沙巴山打根的小小教室裡，一群無國籍孩子，用中文唱起了《有你就幸福》。 沒有華麗的舞台，沒有 ...",
+   "dur": "3:26",
+   "published": "1y ago",
+   "views": "1,280 views",
    "region": "台湾",
    "language": "zh",
    "pri": 3,
-   "q": "馬來西亞 無國籍"
+   "q": "沙巴 無國籍 兒童"
+  },
+  {
+   "vid": "ObfdbfXO0eQ",
+   "title": "慈濟無國籍兒童教育系列報導05 斗湖｜苞嘉的“新”書包",
+   "channel": "馬來西亞慈濟基金會 Tzu-Chi Malaysia",
+   "desc": "苞嘉入學第一天， 她的書包肩帶就斷了， 那原本就是一個很破的舊書包。 她自卑、怯懦地低著頭...... 第二天，她笑了， 笑起來的 ...",
+   "dur": "5:31",
+   "published": "4y ago",
+   "views": "1,265 views",
+   "region": "台湾",
+   "language": "zh",
+   "pri": 3,
+   "q": "沙巴 無國籍 兒童"
   },
   {
    "vid": "Oev-3O2IS8Q",
@@ -380,6 +419,19 @@
    "q": "沙巴 无国籍"
   },
   {
+   "vid": "VkGseLGhcYc",
+   "title": "【新闻】亚庇山打根两地义诊  为无国籍人士带来温暖",
+   "channel": "馬來西亞慈濟基金會 Tzu-Chi Malaysia",
+   "desc": "10月份，慈济亚庇支会和山打根联络处在同一天于两地举办了义诊活动，希望能为那些没有身份的无国籍人士提供基本的医疗服务， ...",
+   "dur": "2:54",
+   "published": "4y ago",
+   "views": "656 views",
+   "region": "台湾",
+   "language": "zh",
+   "pri": 3,
+   "q": "馬來西亞 無國籍"
+  },
+  {
    "vid": "3P29KH8xC6o",
    "title": "風月同天馬來西亞篇 在黑區發光築希望學堂｜#大愛新聞 #沙巴 #無國籍人口",
    "channel": "大愛新聞DaaiNews",
@@ -399,24 +451,11 @@
    "desc": "Have you ever stepped into the lives of the stateless, who are often marginalised? In Lahad Datu, Sabah, a place rich in cultural ...",
    "dur": "9:19",
    "published": "1y ago",
-   "views": "572 views",
+   "views": "573 views",
    "region": "台湾",
    "language": "zh",
    "pri": 3,
    "q": "Sabah stateless"
-  },
-  {
-   "vid": "gHocuvYTKH4",
-   "title": "【新聞】 沙巴拿篤聯合義診  用愛為無國籍止痛",
-   "channel": "馬來西亞慈濟基金會 Tzu-Chi Malaysia",
-   "desc": "馬來西亞擁有世界級的醫療水平，也提供國民只需要低廉的費用就能享有這樣的醫療服務。可是，無國籍者或是異國人士相對就得 ...",
-   "dur": "2:41",
-   "published": "1y ago",
-   "views": "552 views",
-   "region": "台湾",
-   "language": "zh",
-   "pri": 3,
-   "q": "馬來西亞 無國籍"
   },
   {
    "vid": "O8crJfAfdd8",
@@ -471,6 +510,19 @@
    "q": "沙巴 无国籍"
   },
   {
+   "vid": "54gVMoiVLcI",
+   "title": "無國籍學生上學去｜沙巴慈濟學習中心｜慈濟60｜慈濟充滿愛｜20260713",
+   "channel": "大愛電視 Tzu Chi DaAiVideo",
+   "desc": "無國籍不能無教育。 馬來西亞沙巴州約有1/4人口（上百萬）為無國籍人士，他們大多來自菲律賓南部。2017年開始，馬來西亞慈濟 ...",
+   "dur": "3:16",
+   "published": "5mo ago",
+   "views": "475 views",
+   "region": "台湾",
+   "language": "zh",
+   "pri": 3,
+   "q": "沙巴 無國籍 兒童"
+  },
+  {
    "vid": "RR7hrAjJcH0",
    "title": "馬來西亞沙巴無國籍小學實訪記錄",
    "channel": "張雪如 要你幸福",
@@ -513,14 +565,14 @@
    "vid": "Wvt30jqIpr8",
    "title": "0306歷史今天 慈濟馬來西亞無國籍學習中心成立｜#大愛新聞 #歷史今天 #馬來西亞 #無國籍學習中心",
    "channel": "大愛新聞DaaiNews",
-   "desc": "2017年3月6日，慈濟志工在馬來西亞沙巴州斗湖甘榜狄丁岸，試辦無國籍學習中心，為因貧窮與無身分而失學的孩童，提供半天基礎 ...",
+   "desc": "歷史的今天#20170306 #沙巴斗湖#甘榜狄丁岸#KampungTitingan #TitinganCommunityLearningCentre #無證移民孩童#無國籍兒童 ...",
    "dur": "9:23",
    "published": "9mo ago",
    "views": "341 views",
    "region": "台湾",
    "language": "zh",
    "pri": 3,
-   "q": "馬來西亞 無國籍"
+   "q": "沙巴 無國籍 兒童"
   },
   {
    "vid": "Gbm3cr3Xa5I",
@@ -562,19 +614,6 @@
    "q": "沙巴 无国籍"
   },
   {
-   "vid": "RTrEpxq07oU",
-   "title": "亞庇學習中心 無國籍孩童改變的起點",
-   "channel": "大愛新聞DaaiNews",
-   "desc": "馬來西亞有部分民眾沒有國籍，他們的孩子因為沒有身分，所以也沒有受教育權利。慈濟志工在東馬一座村成立慈濟學習中心，希望 ...",
-   "dur": "1:56",
-   "published": "2y ago",
-   "views": "216 views",
-   "region": "台湾",
-   "language": "zh",
-   "pri": 3,
-   "q": "沙巴 無國籍 兒童"
-  },
-  {
    "vid": "HUTQHgZJX3k",
    "title": "沙巴隐藏的危机：无国籍生活揭露",
    "channel": "ElShaddai Centre Berhad",
@@ -612,6 +651,19 @@
    "language": "zh",
    "pri": 3,
    "q": "kanak-kanak tanpa kewarganegaraan Sabah"
+  },
+  {
+   "vid": "5viqfQ9qcDU",
+   "title": "雪隆蔬食義賣會 捐助沙巴無國籍學童",
+   "channel": "DaAi News Storage",
+   "desc": "馬來西亞雪隆分會，參與「靜思法髓妙蓮華」經藏演繹的志工，舉辦素食義賣會，所得捐助沙巴無國籍兒童的教育，希望他們透過 ...",
+   "dur": "1:09",
+   "published": "4y ago",
+   "views": "158 views",
+   "region": "台湾",
+   "language": "zh",
+   "pri": 3,
+   "q": "沙巴 無國籍 兒童"
   },
   {
    "vid": "XSk0SCXbanw",
@@ -666,19 +718,6 @@
    "q": "Sabah stateless children"
   },
   {
-   "vid": "LA4Mx64oNXc",
-   "title": "慈済英語ニュース - マレーシアで家族を支えるため勉学を犠牲にする10代の少女（点亮沙巴黒区～長姉肩扛重任 妹妹力争上游）",
-   "channel": "Tzu Chi Culture and Communication Foundation",
-   "desc": "マレーシアに住む無国籍の少女が、妹が教育を続けられるように家族を支えるため、学校を辞める。\n\nマレーシアのサバ州には、法的地位を持たない非マレー ...",
-   "dur": "4:42",
-   "published": "3mo ago",
-   "views": "58 views",
-   "region": "台湾",
-   "language": "zh",
-   "pri": 3,
-   "q": "サバ州 無国籍"
-  },
-  {
    "vid": "Odj_009eMH4",
    "title": "專題分享-沙巴無國籍者的現況",
    "channel": "鄧書華",
@@ -724,7 +763,7 @@
    "desc": "They live among the locals. Yet they're not recognised as citizens of the country. And although they've been living in the country ...",
    "dur": "46:00",
    "published": "4y ago",
-   "views": "308,538 views",
+   "views": "308,546 views",
    "region": "マレーシア",
    "language": "en",
    "pri": 5,
@@ -737,7 +776,7 @@
    "desc": "Hundreds of Bajau Laut people in the Semporna district in Sabah have claimed that they lost their homes after authorities ...",
    "dur": "2:56",
    "published": "2y ago",
-   "views": "40,659 views",
+   "views": "40,660 views",
    "region": "マレーシア",
    "language": "en",
    "pri": 5,
@@ -763,7 +802,7 @@
    "desc": "Support ML Studios! Billplz https://www.billplz.com/mlstudiosmy Maybank QRPay https://goo.gl/Qs9tCS Paypal ...",
    "dur": "2:04",
    "published": "8y ago",
-   "views": "12,015 views",
+   "views": "12,016 views",
    "region": "マレーシア",
    "language": "en",
    "pri": 5,
@@ -783,6 +822,19 @@
    "q": "マレーシア 無国籍 子ども"
   },
   {
+   "vid": "s0xr0uloh2o",
+   "title": "Frenzy in getting IMM13 pass for Filipino refugee children in Sabah",
+   "channel": "The Star",
+   "desc": "Thousands of Filipino refugees in Sabah have been crowding the Immigration office in Kota Kinabalu to get their children ...",
+   "dur": "0:47",
+   "published": "8y ago",
+   "views": "7,219 views",
+   "region": "マレーシア",
+   "language": "en",
+   "pri": 5,
+   "q": "Sabah undocumented children"
+  },
+  {
    "vid": "Y0Kj-WRh2V8",
    "title": "Sabah's forgotten children, living in a sea of trash",
    "channel": "CNA",
@@ -796,13 +848,26 @@
    "q": "Sabah stateless children"
   },
   {
+   "vid": "SRnR6ygvPbI",
+   "title": "Sabah begins large-scale deportation of illegal immigrants as borders reopen",
+   "channel": "The Star",
+   "desc": "Deportation of undocumented immigrants from Sabah started on a large scale with the reopening of international borders.",
+   "dur": "1:06",
+   "published": "4y ago",
+   "views": "3,858 views",
+   "region": "マレーシア",
+   "language": "en",
+   "pri": 5,
+   "q": "Sabah undocumented children"
+  },
+  {
    "vid": "MjMmFcZn9_o",
    "title": "Derita kehidupan nomad Bajau Laut di Malaysia",
    "channel": "BenarNews Malaysia",
    "desc": "Masyarakat Bajau Laut telah hidup di laut sejak berkurun lamanya tetapi hilang tempat berteduh selepas rumah mereka ...",
    "dur": "4:14",
    "published": "2y ago",
-   "views": "3,078 views",
+   "views": "3,088 views",
    "region": "マレーシア",
    "language": "en",
    "pri": 5,
@@ -835,19 +900,6 @@
    "q": "Sabah stateless children"
   },
   {
-   "vid": "_xe7hdXw_1U",
-   "title": "Speed up citizenship applications for stateless kids, govt told",
-   "channel": "Free Malaysia Today",
-   "desc": "A Malaysian mother opens up about her concerns over the struggles her overseas-born children will face upon their return to ...",
-   "dur": "3:27",
-   "published": "2y ago",
-   "views": "1,859 views",
-   "region": "マレーシア",
-   "language": "en",
-   "pri": 5,
-   "q": "Malaysia stateless children documentary"
-  },
-  {
    "vid": "lPQyD4rUStY",
    "title": "サバ州のプランテーションにおける無国籍の子どもたちのための学校",
    "channel": "UNICEF Malaysia",
@@ -858,7 +910,7 @@
    "region": "マレーシア",
    "language": "zh",
    "pri": 5,
-   "q": "サバ州 無国籍"
+   "q": "マレーシア 無国籍 子ども"
   },
   {
    "vid": "Trpz_B-3Fm0",
@@ -872,19 +924,6 @@
    "language": "ms",
    "pri": 5,
    "q": "kanak-kanak tanpa kewarganegaraan Sabah"
-  },
-  {
-   "vid": "I87TstTJMDM",
-   "title": "Berita Nasional - 11 Mei 2011 (Kehadiran PATI tidak disenangi di Sabah)",
-   "channel": "PeminatBeritaRTM",
-   "desc": "Keratan video dari Berita Nasional bertarikh 11 Mei 2011 tentang kehadiran Pendatang Asing Tanpa Izin (PATI) yang tidak ...",
-   "dur": "1:58",
-   "published": "14y ago",
-   "views": "1,328 views",
-   "region": "マレーシア",
-   "language": "ms",
-   "pri": 5,
-   "q": "PATI Sabah dokumentari"
   },
   {
    "vid": "CEZUgSdJ9xo",
@@ -926,13 +965,52 @@
    "q": "kanak-kanak tanpa kewarganegaraan Sabah"
   },
   {
+   "vid": "MMywEaNqUFc",
+   "title": "Consider This: Bajau Laut — Stateless at Sea",
+   "channel": "Astro AWANI",
+   "desc": "More than 500 people from the Bajau Laut community in Semporna, Sabah, were evicted by the authorities last week, and their ...",
+   "dur": "29:09",
+   "published": "2y ago",
+   "views": "707 views",
+   "region": "マレーシア",
+   "language": "en",
+   "pri": 5,
+   "q": "Bajau Laut stateless"
+  },
+  {
+   "vid": "l5Ibv1Lfp3Y",
+   "title": "Filem 'Itui Suli-Suli Bajau!' angkat isu komuniti tanpa kewarganegaraan",
+   "channel": "Astro AWANI",
+   "desc": "Di sebalik lautan biru Pulau Omadal, Sabah, lahir kisah tiga belia yang merupakan pemastautin di Pulau Omadal dan berani ...",
+   "dur": "3:53",
+   "published": "10mo ago",
+   "views": "505 views",
+   "region": "マレーシア",
+   "language": "ms",
+   "pri": 5,
+   "q": "tanpa kewarganegaraan Sabah dokumentari"
+  },
+  {
+   "vid": "tmNtFZICiZI",
+   "title": "Undocumented Children: Home ministry urges Sabah parents to apply for citizenship under Article 15A",
+   "channel": "BERNAMA TV",
+   "desc": "BernamaNews: The Home Ministry has advised Sabah residents facing the problem of children without documentation due to ...",
+   "dur": "1:25",
+   "published": "1y ago",
+   "views": "78 views",
+   "region": "マレーシア",
+   "language": "en",
+   "pri": 5,
+   "q": "Sabah undocumented children"
+  },
+  {
    "vid": "nMal_FcrcYE",
    "title": "Hidup tanpa kewarganegaraan: 'Warga Indonesia bukan, Malaysia juga bukan' - BBC News Indonesia",
    "channel": "BBC News Indonesia",
    "desc": "Saat usianya baru 12 tahun, Iwan Nursyah kabur dari rumahnya di Bulukumba, Sulawesi Selatan. Nasib membawanya masuk ke ...",
    "dur": "11:26",
    "published": "6y ago",
-   "views": "1,452,433 views",
+   "views": "1,452,436 views",
    "region": "国際",
    "language": "ms",
    "pri": 6,
@@ -945,11 +1023,11 @@
    "desc": "マレーシア・サバ州の影に隠れるように、小さな影が潜んでいます。彼らは移民の子供たちで、無国籍のまま育っています。\n\nマレーシアで生まれながら国 ...",
    "dur": "26:01",
    "published": "11y ago",
-   "views": "149,822 views",
+   "views": "149,825 views",
    "region": "国際",
    "language": "zh",
    "pri": 6,
-   "q": "マレーシア 無国籍 子ども"
+   "q": "サバ州 無国籍"
   },
   {
    "vid": "8P7buevMxig",
@@ -978,19 +1056,6 @@
    "q": "サバ州 無国籍"
   },
   {
-   "vid": "vYFI95BYVpI",
-   "title": "101 East - Stateless in Sabah - 21 Aug 08 Part 2",
-   "channel": "Al Jazeera English",
-   "desc": "The Malaysian state of Sabah on Borneo Island has long been known as a land of promise. Its proximity to Indonesia and the ...",
-   "dur": "10:34",
-   "published": "18y ago",
-   "views": "13,913 views",
-   "region": "国際",
-   "language": "en",
-   "pri": 6,
-   "q": "Sabah stateless"
-  },
-  {
    "vid": "VgfDNYc9hno",
    "title": "Refugee stories: stateless children of Sabah",
    "channel": "Thomson Reuters Foundation",
@@ -1001,46 +1066,7 @@
    "region": "国際",
    "language": "en",
    "pri": 6,
-   "q": "Sabah stateless children"
-  },
-  {
-   "vid": "GH6SMocBwN0",
-   "title": "Bajau Laut girl",
-   "channel": "Amir Azmi",
-   "desc": "Pengalaman menyaksikan bagaimana seorang anak perempuan bajau laut menyelamatkan botnya dari karam di Mabul, Sabah.",
-   "dur": "1:57",
-   "published": "12y ago",
-   "views": "5,268,879 views",
-   "region": "その他",
-   "language": "en",
-   "pri": 9,
-   "q": "Bajau Laut stateless"
-  },
-  {
-   "vid": "N6_CvfKaGr4",
-   "title": "走进马来西亚垃圾场贫民窟：没水没电、家徒四壁，被遗忘30年的无国籍绝望…【实地纪录】",
-   "channel": "Chris Lau",
-   "desc": "如果不是亲眼所见，真的不敢相信在今天的马来西亚，还有这样一个被时代遗忘的角落…… 这次我来到了一个直接建立在垃圾场之上 ...",
-   "dur": "23:35",
-   "published": "1mo ago",
-   "views": "429,408 views",
-   "region": "その他",
-   "language": "zh",
-   "pri": 9,
-   "q": "馬來西亞 無國籍"
-  },
-  {
-   "vid": "ezgvYcITm18",
-   "title": "SABAH MALAYSIA - Libo-Libong Pinoy ang Nabubuhay Bilang “Stateless”",
-   "channel": "Tito Jonz TV",
-   "desc": "Sa Sabah, Malaysia, libo-libong Pinoy ang nabubuhay bilang “stateless”—walang ID, walang karapatan, at walang kinabukasan.",
-   "dur": "11:18",
-   "published": "8mo ago",
-   "views": "394,633 views",
-   "region": "その他",
-   "language": "ms",
-   "pri": 9,
-   "q": "tanpa kewarganegaraan Sabah dokumentari"
+   "q": "Sabah stateless"
   },
   {
    "vid": "bN19Dk_Jfes",
@@ -1062,11 +1088,24 @@
    "desc": "Ayon sa tala ng Department of Foreign Affairs at Department of Education, tinatayang nasa 30000 ang bilang ng mga stateless ...",
    "dur": "11:50",
    "published": "8y ago",
-   "views": "91,386 views",
+   "views": "91,388 views",
    "region": "その他",
    "language": "other",
    "pri": 9,
    "q": "Sabah stateless"
+  },
+  {
+   "vid": "yGbIkfdIBAw",
+   "title": "Mga stateless children sa Sabah, hindi malayang nakakapag-aral (Full Episode) | Reporter's Notebook",
+   "channel": "GMA Public Affairs",
+   "desc": "Ayon sa tala ng Department of Foreign Affairs at Department of Education, tinatayang nasa 30000 ang bilang ng mga stateless ...",
+   "dur": "20:58",
+   "published": "2y ago",
+   "views": "35,752 views",
+   "region": "その他",
+   "language": "other",
+   "pri": 9,
+   "q": "Sabah stateless children"
   },
   {
    "vid": "03l5aLMiIRY",
@@ -1092,7 +1131,7 @@
    "region": "その他",
    "language": "en",
    "pri": 9,
-   "q": "Malaysia stateless children documentary"
+   "q": "Sabah invisible children"
   },
   {
    "vid": "U1TsUC2L9zo",
@@ -1101,7 +1140,7 @@
    "desc": "For centuries, there has been a group of people who live almost entirely on the ocean. They are known as the Bajau Sea Nomads.",
    "dur": "14:22",
    "published": "9mo ago",
-   "views": "15,534 views",
+   "views": "15,562 views",
    "region": "その他",
    "language": "en",
    "pri": 9,
@@ -1134,17 +1173,17 @@
    "q": "Sabah stateless"
   },
   {
-   "vid": "6_5nNhPj1D4",
-   "title": "Is Malaysia about to make statelessness worse? | R.AGE Documentary",
-   "channel": "R.AGE",
-   "desc": "While civil society applauds the government's efforts to amend the Federal Constitution to grant citizenship to children born ...",
-   "dur": "9:00",
-   "published": "3y ago",
-   "views": "6,863 views",
+   "vid": "ME6r9WYgn8s",
+   "title": "该给身份证或继续无视？无国籍问题何时了？ | Lapang Dada EP1",
+   "channel": "KiniTV",
+   "desc": "在马来西亚，有数千名因为没身份而犹如“社会隐形人”的无国籍人士。这一集的《Lapang Dada》将探讨导致无国籍问题的原因， ...",
+   "dur": "1:02:54",
+   "published": "2y ago",
+   "views": "7,003 views",
    "region": "その他",
-   "language": "en",
+   "language": "zh",
    "pri": 9,
-   "q": "Malaysia stateless children documentary"
+   "q": "馬來西亞 無國籍"
   },
   {
    "vid": "RckvVRAxJOg",
@@ -1173,17 +1212,17 @@
    "q": "馬來西亞 無國籍"
   },
   {
-   "vid": "RRT_uy4glhg",
-   "title": "Stateless Children: Burmese Refugee Orphans in Malaysia",
-   "channel": "Sheetal Thaker",
-   "desc": "This documentary takes a peak into the lives of Burmese refugee children in Malaysia. Madrasah Hashimiah is a ...",
-   "dur": "17:32",
-   "published": "12y ago",
-   "views": "5,856 views",
+   "vid": "pLM5UVo2cCk",
+   "title": "Stateless in Malaysia",
+   "channel": "The Real News Network",
+   "desc": "The stateless people in Sabah, Malaysia are denied access to schools, jobs, and healthcare, and their village is facing demolition.",
+   "dur": "8:28",
+   "published": "7y ago",
+   "views": "5,711 views",
    "region": "その他",
    "language": "en",
    "pri": 9,
-   "q": "Malaysia stateless children documentary"
+   "q": "Sabah stateless"
   },
   {
    "vid": "7aGtj6EADzE",
@@ -1199,45 +1238,6 @@
    "q": "kanak-kanak tanpa kewarganegaraan Sabah"
   },
   {
-   "vid": "Ny2ZmP5EvCo",
-   "title": "Sabahan Realities: Stateless People and Their Invisible Plight | Sherzali Herza Asli | TEDxUMSKK",
-   "channel": "TEDx Talks",
-   "desc": "NOTE FROM TED: TEDx events are independently organized by volunteers. The guidelines we give TEDx organizers are ...",
-   "dur": "15:44",
-   "published": "4y ago",
-   "views": "3,581 views",
-   "region": "その他",
-   "language": "en",
-   "pri": 9,
-   "q": "Sabah stateless"
-  },
-  {
-   "vid": "AAzFf4ldRH0",
-   "title": "‘Stateless’ children sa Sabah, pahirapan sa pagpasok sa eskwela (Full episode) | Reporter's Notebook",
-   "channel": "GMA Public Affairs",
-   "desc": "(Aired: January 4, 2018): Sa Sabah, libu-libong batang \"stateless\" ang hindi nakakapag-aral dahil walang kinikilalang ...",
-   "dur": "20:48",
-   "published": "1y ago",
-   "views": "3,458 views",
-   "region": "その他",
-   "language": "other",
-   "pri": 9,
-   "q": "Sabah stateless children"
-  },
-  {
-   "vid": "tU0q79uKbkU",
-   "title": "Stateless children, what's next?",
-   "channel": "UbahTV",
-   "desc": "There are nearly 300000 stateless children in Malaysia. Everyday, there are 8 children born without citizenship, even though their ...",
-   "dur": "7:03",
-   "published": "9y ago",
-   "views": "3,201 views",
-   "region": "その他",
-   "language": "en",
-   "pri": 9,
-   "q": "Sabah undocumented children"
-  },
-  {
    "vid": "VoRxfqxx8Q8",
    "title": "The Stateless Filipinos Of Gaya Island Sabah-Malaysia",
    "channel": "The Travel Buddy",
@@ -1246,9 +1246,9 @@
    "published": "6y ago",
    "views": "2,739 views",
    "region": "その他",
-   "language": "en",
+   "language": "ms",
    "pri": 9,
-   "q": "Malaysia stateless children documentary"
+   "q": "tanpa kewarganegaraan Sabah dokumentari"
   },
   {
    "vid": "FibK_hyIaeU",
@@ -1257,24 +1257,11 @@
    "desc": "Dahil stateless ang ilang mga kabataan sa Sabah, nanganganib silang mahuli ng otoridad dahil wala silang sapat na dokumento ...",
    "dur": "5:12",
    "published": "8y ago",
-   "views": "2,439 views",
+   "views": "2,440 views",
    "region": "その他",
    "language": "other",
    "pri": 9,
    "q": "Sabah stateless"
-  },
-  {
-   "vid": "Jgd7nQQ-Ox0",
-   "title": "KERAJAAN PERLU TELUS BURU DAN USIR PTI DI SABAH - YAKUB KHAN",
-   "channel": "BAH News",
-   "desc": "BeritaTerkini #BahNews #PATI ✌ Ikuti kami di Facebook : https://www.facebook.com/BahNewsOfficial Jom sertai 1000+ ahli ...",
-   "dur": "1:42",
-   "published": "6y ago",
-   "views": "2,319 views",
-   "region": "その他",
-   "language": "ms",
-   "pri": 9,
-   "q": "PATI Sabah dokumentari"
   },
   {
    "vid": "BaLv7mGNN7M",
@@ -1314,19 +1301,6 @@
    "language": "en",
    "pri": 9,
    "q": "Sabah stateless children"
-  },
-  {
-   "vid": "zL-vTcGyuc4",
-   "title": "Borneo's Bajau Laut and The Disappearing Sea Gypsies in Fascinating Images",
-   "channel": "Best Travel Destination",
-   "desc": "Canadian photographer Mark Lehn captured these striking images of the Bajau Laut off the coast of Sabah, Borneo. Originally ...",
-   "dur": "2:56",
-   "published": "10y ago",
-   "views": "1,583 views",
-   "region": "その他",
-   "language": "en",
-   "pri": 9,
-   "q": "Bajau Laut stateless"
   },
   {
    "vid": "4hKTdBOOsYw",
@@ -1381,19 +1355,6 @@
    "q": "Sabah stateless children"
   },
   {
-   "vid": "kAIyN-nWJEA",
-   "title": "Di Ambang: Stateless in Sabah Trailer 2",
-   "channel": "Di Ambang",
-   "desc": "",
-   "dur": "2:47",
-   "published": "12y ago",
-   "views": "824 views",
-   "region": "その他",
-   "language": "en",
-   "pri": 9,
-   "q": "Sabah undocumented children"
-  },
-  {
    "vid": "qgPZGWMxnV8",
    "title": "【法律分享 16】马来西亚法律好消息！无国籍小孩",
    "channel": "Alvin's Chang Chamber",
@@ -1404,7 +1365,7 @@
    "region": "その他",
    "language": "zh",
    "pri": 9,
-   "q": "沙巴 無國籍 兒童"
+   "q": "馬來西亞 無國籍"
   },
   {
    "vid": "f8KUBjoWP5g",
@@ -1413,7 +1374,7 @@
    "desc": "Fast Forward #Eposide 5 #Pantas Ke Hapadan # Undocumented Children of Sabah #Anaksabah.",
    "dur": "5:10",
    "published": "6y ago",
-   "views": "783 views",
+   "views": "784 views",
    "region": "その他",
    "language": "en",
    "pri": 9,
@@ -1446,19 +1407,6 @@
    "q": "Bajau Laut stateless"
   },
   {
-   "vid": "xeniavKYtho",
-   "title": "Is Merdeka Merely A Dream for Malaysia's Stateless Children? | FEATURE",
-   "channel": "The Vibes TV",
-   "desc": "While Merdeka inspires various sentiments on the value of freedom among Malaysians, there are many stateless children in the ...",
-   "dur": "6:11",
-   "published": "4y ago",
-   "views": "650 views",
-   "region": "その他",
-   "language": "en",
-   "pri": 9,
-   "q": "Malaysia stateless children documentary"
-  },
-  {
    "vid": "hv1QsCvhnyI",
    "title": "[Eksklusif] KPM akan lancar pusat kanak-kanak tanpa kerakyatan di Sabah - Menteri",
    "channel": "KiniTV",
@@ -1470,19 +1418,6 @@
    "language": "ms",
    "pri": 9,
    "q": "kanak-kanak tanpa kewarganegaraan Sabah"
-  },
-  {
-   "vid": "VK8NW0W1LoQ",
-   "title": "24 Hours with the Bajau Sea Nomads | How the Ocean People Survive",
-   "channel": "Timeline Resilience",
-   "desc": "Deep in Southeast Asia, the Bajau Sea Nomads live almost entirely on the water — diving for food, sleeping on boats, and ...",
-   "dur": "12:08",
-   "published": "1y ago",
-   "views": "559 views",
-   "region": "その他",
-   "language": "en",
-   "pri": 9,
-   "q": "Bajau Laut stateless"
   },
   {
    "vid": "CH4TMIJ2WjA",
@@ -1537,32 +1472,6 @@
    "q": "Sabah stateless"
   },
   {
-   "vid": "zV0GN9aRlBQ",
-   "title": "Stateless Children   Malay Family",
-   "channel": "Kok Hau Tey",
-   "desc": "In Malaysia, there are approximately 300000 children without citizenship, they're known as 'stateless children'. All over the ...",
-   "dur": "5:36",
-   "published": "9y ago",
-   "views": "285 views",
-   "region": "その他",
-   "language": "en",
-   "pri": 9,
-   "q": "Sabah undocumented children"
-  },
-  {
-   "vid": "lpcTe1Q_zc8",
-   "title": "马来西亚无国籍小孩公民权法庭案件近況",
-   "channel": "Edward Ng & Partners 爱德华·黄律师事务所",
-   "desc": "Messrs Edward Ng & Partners | 爱德华黄律师事务所(BY Lawyer Edward Ng Kee Way 创办人爱德华·黄志威律师) Kuala Lumpur ...",
-   "dur": "3:52",
-   "published": "5mo ago",
-   "views": "274 views",
-   "region": "その他",
-   "language": "zh",
-   "pri": 9,
-   "q": "馬來西亞 無國籍"
-  },
-  {
    "vid": "5A4l6qF0ISM",
    "title": "Living With the Bajau Laut | How People Survive 13 Minutes Underwater | Travel Documentary",
    "channel": "Vanishing Places",
@@ -1576,6 +1485,19 @@
    "q": "Bajau Laut stateless"
   },
   {
+   "vid": "ecUAaEpetZc",
+   "title": "Stateless in Sabah: the migrants trapped between worlds",
+   "channel": "International News",
+   "desc": "",
+   "dur": "2:26",
+   "published": "12y ago",
+   "views": "201 views",
+   "region": "その他",
+   "language": "en",
+   "pri": 9,
+   "q": "Sabah stateless"
+  },
+  {
    "vid": "fRAV7-BFTQA",
    "title": "KDN digesa selesaikan isu kewarganegaraan di Sabah",
    "channel": "HAB FC",
@@ -1587,19 +1509,6 @@
    "language": "ms",
    "pri": 9,
    "q": "kanak-kanak tanpa kewarganegaraan Sabah"
-  },
-  {
-   "vid": "48QmCuY4bsQ",
-   "title": "Born Nowhere: Inside Malaysia's Education Vacuum for The Undocumented",
-   "channel": "thesolotactician",
-   "desc": "In Malaysia, an estimated 290000 children are born stateless—rendering them legally invisible and excluded from the national ...",
-   "dur": "12:36",
-   "published": "7mo ago",
-   "views": "169 views",
-   "region": "その他",
-   "language": "en",
-   "pri": 9,
-   "q": "Malaysia stateless children documentary"
   },
   {
    "vid": "LkbbS8zMYMo",
@@ -1638,20 +1547,7 @@
    "region": "その他",
    "language": "en",
    "pri": 9,
-   "q": "Sabah invisible children"
-  },
-  {
-   "vid": "MT9fZnlsRPI",
-   "title": "Education Gives Stateless Child Hope in Malaysia｜#daainews #tzuchi",
-   "channel": "大愛新聞DaaiNews",
-   "desc": "In Malaysia, 12-year-old Nurudum helps support his family while holding on to his education and dreams of a better future ...",
-   "dur": "4:27",
-   "published": "3mo ago",
-   "views": "144 views",
-   "region": "その他",
-   "language": "en",
-   "pri": 9,
-   "q": "Malaysia stateless children documentary"
+   "q": "Sabah undocumented children"
   },
   {
    "vid": "zqyuwlxE9KQ",
@@ -1680,6 +1576,19 @@
    "q": "kanak-kanak tanpa kewarganegaraan Sabah"
   },
   {
+   "vid": "ow3Wx5XPlUo",
+   "title": "马来西亚公民权&无国籍小孩特辑：马来西亚 第15A条 公民权申请详解！",
+   "channel": "Edward Ng & Partners 爱德华·黄律师事务所",
+   "desc": "Messrs Edward Ng & Partners | 爱德华黄律师事务所(BY Lawyer Edward Ng Kee Way 创办人爱德华·黄志威律师) Kuala Lumpur ...",
+   "dur": "2:34",
+   "published": "7mo ago",
+   "views": "96 views",
+   "region": "その他",
+   "language": "zh",
+   "pri": 9,
+   "q": "馬來西亞 無國籍"
+  },
+  {
    "vid": "LJnPPtNWe40",
    "title": "Stateless Bajau Laut struggle to navigate new life on land",
    "channel": "Scoop",
@@ -1693,17 +1602,17 @@
    "q": "Bajau Laut stateless"
   },
   {
-   "vid": "nKWiCs4Izao",
-   "title": "Sabah & Sarawak: Stateless Families In Need",
-   "channel": "Global Ehsan Relief",
-   "desc": "Our team visited villages in Sandakan, Sabah—the poorest state in Malaysia—and Kampung Fordecco in Sarawak to witness the ...",
-   "dur": "4:44",
-   "published": "1y ago",
-   "views": "52 views",
+   "vid": "mpXuY7LovZ0",
+   "title": "马来西亚公民权&无国籍小孩特辑：15A公民权申请的年龄门槛调整",
+   "channel": "Edward Ng & Partners 爱德华·黄律师事务所",
+   "desc": "15A公民权申请的年龄门槛调整Messrs Edward Ng & Partners | 爱德华黄律师事务所(BY Lawyer Edward Ng Kee Way 创办人爱德华· ...",
+   "dur": "3:12",
+   "published": "6mo ago",
+   "views": "59 views",
    "region": "その他",
-   "language": "en",
+   "language": "zh",
    "pri": 9,
-   "q": "Sabah stateless"
+   "q": "馬來西亞 無國籍"
   },
   {
    "vid": "wNqaGMjDsQM",
@@ -1745,6 +1654,19 @@
    "q": "Bajau Laut stateless"
   },
   {
+   "vid": "JteUA6GbYlM",
+   "title": "马来西亚公民权&无国籍小孩特辑：如何申请公民权",
+   "channel": "Edward Ng & Partners 爱德华·黄律师事务所",
+   "desc": "马来西亚公民权特辑：如何申请公民权Messrs Edward Ng & Partners | 爱德华黄律师事务所(BY Lawyer Edward Ng Kee Way 创办人 ...",
+   "dur": "2:12",
+   "published": "7mo ago",
+   "views": "41 views",
+   "region": "その他",
+   "language": "zh",
+   "pri": 9,
+   "q": "馬來西亞 無國籍"
+  },
+  {
    "vid": "1I_HWVVOPGc",
    "title": "Projek Komuniti Pendidikan Alternatif untuk masyarakat Bajau Laut Stateless People",
    "channel": "Mendora Channel",
@@ -1782,6 +1704,19 @@
    "language": "other",
    "pri": 9,
    "q": "Sabah undocumented children"
+  },
+  {
+   "vid": "sgwpMHYTvj0",
+   "title": "Bajau Laut english",
+   "channel": "Badayel House: Factual",
+   "desc": "Their stilt houses are burnt down, their boats destroyed: indigenous people like the sea nomads in Malaysia are denied ...",
+   "dur": "3:23",
+   "published": "2w ago",
+   "views": "2 views",
+   "region": "その他",
+   "language": "en",
+   "pri": 9,
+   "q": "Bajau Laut stateless"
   }
  ]
 }
