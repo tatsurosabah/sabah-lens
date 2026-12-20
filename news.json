@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-20T12:51:53Z",
- "count": 351,
+ "updated": "2026-12-20T21:52:17Z",
+ "count": 353,
  "tags": {
-  "入管・摘発": 232,
+  "入管・摘発": 234,
   "市民権": 45,
   "無国籍": 39,
-  "子ども": 25,
+  "子ども": 26,
   "難民": 24,
   "政策・政治": 21,
   "人権・NGO": 11,
@@ -15,7 +15,7 @@
   "教育": 3
  },
  "sources": {
-  "TV Sabah News": 57,
+  "TV Sabah News": 58,
   "Sabah Media": 47,
   "Daily Express Malaysia": 29,
   "The Star": 21,
@@ -46,6 +46,7 @@
   "Newswav": 2,
   "Sinar Harian": 2,
   "Warta Oriental": 2,
+  "BusinessMirror": 2,
   "Utusan Malaysia": 2,
   "Utusan Borneo": 2,
   "PressReader": 2,
@@ -54,7 +55,6 @@
   "The Edge Malaysia": 1,
   "DayakDaily": 1,
   "Head Topics": 1,
-  "BusinessMirror": 1,
   "Inquirer.net": 1,
   "UNHCR - The UN Refugee Agency": 1,
   "Times Kuwait": 1,
@@ -77,6 +77,44 @@
   "Gempak": 1
  },
  "items": [
+  {
+   "title": "Lima PATI ditahan dalam operasi imigresen di Tenom",
+   "summary": "Oleh: Nurul.N",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNeWNsNURlMkcwb0lCM1ZNVGpTOTE0M2QwQlFqVjg1R2JEeGtUNnZFYXgyR01jNTI3MzREd3JYWkwySDZlMWN2RDlXZWNnVi1FaEdtQlFoUS1WeHgyMHhsVUx4Ymo5R3JydUhjYkl5OXJMVDF6LXVMd1Nwal9xS0tmSA?oc=5",
+   "source": "TV Sabah News",
+   "date": "2026-12-20T15:41:47Z",
+   "lang": "ms",
+   "origin": "news",
+   "query": "Sabah PATI",
+   "id": "c7acc9e605e1",
+   "tags": [
+    "入管・摘発"
+   ],
+   "title_ja": "テノムでの入国審査で外国人5人が逮捕",
+   "summary_ja": "投稿者: Nurul.N",
+   "first_seen": "2026-12-20T21:52:14Z",
+   "impact": 0,
+   "issues": [
+    "摘発・収容・送還",
+    "労働・雇用"
+   ],
+   "figures": [
+    {
+     "n": 26,
+     "kind": "推計",
+     "raw": "26 individu"
+    }
+   ],
+   "url_real": "https://tvsabahnews.com/lima-pati-ditahan-dalam-operasi-imigresen-di-tenom/",
+   "image": "https://tvsabahnews.com/wp-content/uploads/2026/12/IMG_5968-1024x768.jpeg",
+   "image_alt": "Lima PATI ditahan dalam operasi imigresen di Tenom",
+   "site_name": "TV Sabah | News Portals",
+   "enriched": "ok",
+   "enriched_v": 3,
+   "body": "TENOM: Lima pendatang asing tanpa izin (PATI) warga Filipina, termasuk tiga kanak-kanak lelaki, ditahan dalam Ops Sapu dan Ops Kutip Jabatan Imigresen Malaysia (JIM) Negeri Sabah di sekitar Pekan Tenom.\n\nOperasi 12.30 tengah malam hingga 1.40 pagi itu melibatkan sembilan pegawai imigresen, dengan pemeriksaan dijalankan di Jalan Maatob dan sekitar Pekan Tenom.\n\nSeramai 26 individu diperiksa, terdiri daripada 16 warga Malaysia dan 10 warga Filipina.\n\nHasil pemeriksaan membawa kepada penahanan lima individu — seorang lelaki dewasa, seorang wanita dewasa dan tiga kanak-kanak lelaki — kerana disyaki tidak memiliki dokumen perjalanan atau pas yang sah.\n\nKesemua individu ditahan akan menjalani siasatan dan tindakan lanjut mengikut peruntukan undang-undang imigresen.\n\nTiada majikan ditahan dan tiada Borang Imm.29 (Saman Kepada Saksi) dikeluarkan sepanjang operasi itu.\n\nJIM Sabah memaklumkan operasi penguatkuasaan akan terus dipergiat secara berterusan dan bersasar untuk memastikan pematuhan undang-undang imigresen dan memelihara keselamatan serta ketenteraman awam.",
+   "body_ja": "テノム：サバ州テノム町周辺のマレーシア入国管理局（JIM）のオプサプとオプス・クティプで少年3人を含むフィリピン人不法移民5人（PATI）が逮捕された。\n\n深夜12時半から午前1時40分までの作戦には9人の入国管理官が関与し、ジャラン・マアトブとペカン・テノム周辺で検査が行われた。\n\nマレーシア人16人とフィリピン人10人の合計26人が検査された。\n\n捜査の結果、有効な渡航書類やパスポートを所持していなかった疑いで、成人男性、成人女性、少年３人の計５人が逮捕された。\n\n拘束されたすべての個人は、入国管理法の規定に従って捜査およびさらなる措置を受けることになります。\n\n作戦中に雇用主は逮捕されず、フォームImm.29（証人への召喚状）も発行されなかった。\n\nジム・サバ氏は、入国管理法の順守を確保し、公共の安全と秩序を維持することを目的として、執行活動が継続的に強化され続けると発表した。",
+   "summary_ja2": "テノム：サバ州テノム町周辺のマレーシア入国管理局（JIM）のオプサプとオプス・クティプで少年3人を含むフィリピン人不法移民5人（PATI）が逮捕された。深夜12時半から午前1時40分までの作戦には9人の入国管理官が関与し、ジャラン・マアトブとペカン・テノム周辺で検査が行われた。捜査の結果、有効な渡航書類やパスポートを所持していなかった疑いで、成人男性、成人女性、少年３人の計５人が逮捕された。"
+  },
   {
    "title": "111 PATI Ditahan di Empat Daerah, Majoriti Warga Filipina",
    "summary": "TAWAU: Seramai 111 pendatang asing tanpa izin (PATI), majoritinya warga Filipina, ditahan Jabatan Imigresen Malaysia (JIM) Sabah menerusi 15 operasi penguatkuasaan di empat daerah pada 9 hingga 11 Disember lalu. Pengarah Imigresen Sabah, Datuk SH Sitti Saleha Habib Yussof berkata, daripada jumlah itu, 75 merupakan warga Filipina, 34 warga Indonesia serta masing-masing seorang warga China […]",
@@ -440,40 +478,6 @@
    "figures": []
   },
   {
-   "title": "SUHAKAM sokong JPK tangani isu tanpa kewarganegaraan di Sabah",
-   "summary": "Oleh: Mukhriz Mat Husin KUALA LUMPUR: Suruhanjaya Hak Asasi Manusia Malaysia (SUHAKAM) menyokong penubuhan Jawatankuasa Pilihan Khas (JPK) dwipartisan di bawah Dewan Undangan Negeri (DUN) Sabah bagi menangani isu orang tanpa kewarganegaraan dan do...",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPTnVkQUxkeFVnMlZuSDRIUXF2aU5UazR2ZU1ad3BLZXJZQ1c3S1ZRMDgyVmhUUmNIS2J0MW5BMGVKWVllZ3NxZ0RJaUVoVDhDWjNya28wRk9Ld1pVbFQ0OWRKUG9wc25aQnFQTV9GWkZXN2toZDZ6YXkwZTBhWmZBWG9iTlRHS1RjUGpXb3VPLVZMOWF2WTRzbnJWeThWUQ?oc=5",
-   "source": "Buletin TV3",
-   "date": "2026-12-11T10:17:28Z",
-   "lang": "ms",
-   "origin": "news",
-   "query": "Sabah tanpa kewarganegaraan",
-   "id": "89c8ef51ca86",
-   "tags": [
-    "人権・NGO",
-    "市民権",
-    "無国籍"
-   ],
-   "title_ja": "スハカムはサバ州の無国籍問題に対処するJPKを支援",
-   "first_seen": "2026-12-11T15:36:06Z",
-   "url_real": "https://www.buletintv3.my/nasional/suhakam-sokong-jpk-tangani-isu-tanpa-kewarganegaraan-di-sabah/",
-   "image": "https://media.buletintv3.my/2026/05/LOGO-SUHAKAM.jpg",
-   "site_name": "Buletin TV3",
-   "enriched": "ok",
-   "enriched_v": 3,
-   "body": "KUALA LUMPUR: Suruhanjaya Hak Asasi Manusia Malaysia (SUHAKAM) menyokong penubuhan Jawatankuasa Pilihan Khas (JPK) dwipartisan di bawah Dewan Undangan Negeri (DUN) Sabah bagi menangani isu orang tanpa kewarganegaraan dan dokumentasi pengenalan diri di negeri itu.\n\nSUHAKAM menyifatkan inisiatif berkenaan sebagai langkah konstruktif ke arah menangani isu berlarutan itu, namun menegaskan penyelesaian perlu mengambil kira keadaan setiap individu terkesan serta berpandukan data dan penyelidikan yang boleh dipercayai.\n\nMenurutnya, pendekatan menyeluruh penting bagi memastikan penyelesaian dilaksanakan secara adil, tanpa diskriminasi dan mengambil kira keperluan berbeza setiap individu, khususnya membabitkan hak kanak-kanak.\n\n“Kepentingan mengani hak kanak-kanak juga perlu diberikan perhatian khusus.\n\n“SUHAKAM turut berharap supaya jawatankuasa itu menyediakan ruang yang bermakna kepada komuniti terkesan, organisasi masyarakat dan pihak berkepentingan yang berkaitan untuk menyuarakan pandangan dan maklum balas,” katanya dalam kenyataan hari ini.\n\nSUHAKAM berkata, jawatankuasa itu juga perlu mengadakan libat urus dengan komuniti terkesan bagi memastikan penyelesaian dicadangkan praktikal, mampan dan mengambil kira realiti di lapangan.\n\n“SUHAKAM bersedia menyumbang pandangan bebas, berkongsi dapatan penyelidikan dan syor, serta pengalaman dalam melaksanakan libat urus dengan komuniti terkesan dan pihak berkepentingan bagi menyokong jawatankuasa itu,” katanya.\n\nSuruhanjaya itu turut menyambut baik penubuhan JPK kerana ia membuka ruang meneliti semula syor Suruhanjaya Siasatan Diraja (RCI) mengenai Pendatang Asing di Sabah yang diumumkan pada 2014, selain mempertimbangkan langkah praktikal untuk pelaksanaannya.\n\nKatanya, SUHAKAM sebelum ini turut mengadakan Kolokium Mengenai Isu Identiti di Sabah pada November 2024 yang menghimpunkan penggubal dasar, wakil masyarakat, organisasi sivil dan pihak berkepentingan lain bagi membincangkan cabaran berkaitan isu berkenaan.\n\nPerbincangan itu merangkumi aspek dasar dan kepimpinan, pengalaman individu terkesan, inisiatif diterajui komuniti serta langkah praktikal, manakala laporan kolokium mengesyorkan pendekatan menyeluruh tanpa berpihak kepada mana-mana parti, penambahbaikan data dan penyelidikan serta peningkatan kesedaran awam mengenai proses mendapatkan dokumentasi.\n\n“SUHAKAM berharap dapatan dan syor daripada kolokium ini dapat dijadikan rujukan oleh jawatankuasa yang dicadangkan itu.\n\n“Isu dokumentasi yang tidak dapat diselesaikan boleh menjejaskan akses individu kepada pendidikan, penjagaan kesihatan, pekerjaan dan perkhidmatan asas yang lain.\n\n“Kanak-kanak adalah antara golongan yang paling terkesan, memandangkan isu ini boleh menjejaskan pendidikan, kesejahteraan dan masa depan mereka,” katanya.",
-   "body_ja": "クアラルンプール：マレーシア人権委員会（SUHAKAM）は、サバ州立法議会（DUN）の下に、州内の無国籍者と身分証明書の問題に対処するための超党派の特別特別委員会（JPK）の設立を支持する。\n\nスハカム氏は、この取り組みは長引く問題に対処するための建設的な一歩であると説明したが、解決策は影響を受ける各個人の状態を考慮し、信頼できるデータと研究に基づいたものである必要があると強調した。\n\n同氏によると、特に子どもの権利に関して、差別なく、各個人のさまざまなニーズを考慮して、解決策が公平に実施されるようにするためには、包括的なアプローチが重要であるという。\n\n「子どもの権利を守ることの重要性にも特別な注意を払う必要があります。\n\n「SUHAKAM氏はまた、委員会が影響を受けた地域社会、地域組織、関連利害関係者に意見やフィードバックを表明するための有意義な場を提供することを望んでいる」と同氏は本日の声明で述べた。\n\nSUHAKAM氏は、提案された解決策が現実的で持続可能であり、現場の現実を考慮したものであることを保証するために、委員会は影響を受けるコミュニティと連携する必要もあると述べた。\n\n「SUHAKAMは、独立した見解を提供し、調査結果や推奨事項を共有するだけでなく、影響を受けたコミュニティや利害関係者と協力して委員会を支援した経験も共有する用意がある」と同氏は述べた。\n\n同委員会はまた、JPKの設立により、2014年に発表されたサバ州の外国移民に関する王立調査委員会（RCI）の勧告を再検討する余地が開かれるとともに、その実施に向けた実際的な措置を検討する余地が開かれることを歓迎している。\n\n同氏によると、スハカム氏は以前、2024年11月にサバ州でアイデンティティ問題に関するコロキウムを開催し、政策立案者、地域社会の代表者、市民団体、その他の利害関係者が集まり、この問題に関連する課題について話し合ったと述べた。\n\n議論では、政策とリーダーシップの側面、影響を受ける個人の経験、コミュニティ主導の取り組みと実際的な対策が取り上げられ、一方コロキウムの報告書では、包括的な超党派のアプローチ、データと調査の改善、文書入手プロセスに対する国民の意識の向上が推奨されました。\n\n「SUHAKAMは、このコロキウムからの発見と勧告が提案された委員会の参考として使用できることを望んでいます。\n\n「未解決の文書化問題は、教育、医療、雇用、その他の基本的なサービスへの個人のアクセスに影響を与える可能性があります。\n\n「この問題は子どもたちの教育、福祉、将来に影響を与える可能性があるため、子どもたちは最も影響を受けるグループの一つです」と同氏は述べた。",
-   "summary_ja2": "クアラルンプール：マレーシア人権委員会（SUHAKAM）は、サバ州立法議会（DUN）の下に、州内の無国籍者と身分証明書の問題に対処するための超党派の特別特別委員会（JPK）の設立を支持する。「SUHAKAMは、独立した見解を提供し、調査結果や推奨事項を共有するだけでなく、影響を受けたコミュニティや利害関係者と協力して委員会を支援した経験も共有する用意がある」と同氏は述べた。",
-   "summary_ja": "投稿者: Mukhriz Mat Husin クアラルンプール: マレーシア人権委員会 (SUHAKAM) は、無国籍者問題に対処し、以下のことを行うためサバ州立法議会 (DUN) の下に超党派の特別特別委員会 (JPK) を設立することを支持しています。",
-   "impact": 4,
-   "issues": [
-    "市民権の申請",
-    "教育アクセス",
-    "医療アクセス"
-   ],
-   "figures": []
-  },
-  {
    "title": "274 PATI warga Filipina pulang ke negara asal",
    "summary": "SANDAKAN - Seramai 274 Pendatang Asing Tanpa Izin (PATI) warga Filipina dipindahkan ke negara asal menerusi laluan laut dari Pelabuhan Sandakan ke Pelabuhan",
    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOZjZwXzVEenJEQjNCdEd4V0xrckNnUFBpWGd4STBBNUhTV1doNUlHdFhmT2FxSGhmMHBTcUc5VVY3cVU3dHdaVXpVT2NyeUpyQXBLT2VJQ2FvbThNNy16cl9TVmlqazRUcWJwX00xRnZHN1hiMERZVHd3S2YtZjV5cA?oc=5",
@@ -538,6 +542,40 @@
    "summary_ja2": "シャー・アラム - 無国籍と文書問題に対処するため、サバ州立法議会（DUN）の超党派特別委員会を設置するという提案は、マレーシア人権委員会（SUHAKAM）によって、州内に残る問題の解決策を見出すための建設的な一歩として歓迎された。同氏によると、問題が教育、福祉、将来の機会に影響を与える場合、子どもたちは最も影響を受けるグループの一つだという。「この問題によって教育、福祉、将来の機会が影響を受けると、特に子供たちが影響を受けます。",
    "summary_ja": "シャー・アラム - 無国籍と問題に対処するサバ州立法議会（DUN）の超党派特別特別委員会の設立案。",
    "impact": 3,
+   "issues": [
+    "市民権の申請",
+    "教育アクセス",
+    "医療アクセス"
+   ],
+   "figures": []
+  },
+  {
+   "title": "SUHAKAM sokong JPK tangani isu tanpa kewarganegaraan di Sabah",
+   "summary": "Oleh: Mukhriz Mat Husin KUALA LUMPUR: Suruhanjaya Hak Asasi Manusia Malaysia (SUHAKAM) menyokong penubuhan Jawatankuasa Pilihan Khas (JPK) dwipartisan di bawah Dewan Undangan Negeri (DUN) Sabah bagi menangani isu orang tanpa kewarganegaraan dan do...",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPTnVkQUxkeFVnMlZuSDRIUXF2aU5UazR2ZU1ad3BLZXJZQ1c3S1ZRMDgyVmhUUmNIS2J0MW5BMGVKWVllZ3NxZ0RJaUVoVDhDWjNya28wRk9Ld1pVbFQ0OWRKUG9wc25aQnFQTV9GWkZXN2toZDZ6YXkwZTBhWmZBWG9iTlRHS1RjUGpXb3VPLVZMOWF2WTRzbnJWeThWUQ?oc=5",
+   "source": "Buletin TV3",
+   "date": "2026-12-11T08:00:00Z",
+   "lang": "ms",
+   "origin": "news",
+   "query": "Sabah tanpa kewarganegaraan",
+   "id": "89c8ef51ca86",
+   "tags": [
+    "人権・NGO",
+    "市民権",
+    "無国籍"
+   ],
+   "title_ja": "スハカムはサバ州の無国籍問題に対処するJPKを支援",
+   "first_seen": "2026-12-11T15:36:06Z",
+   "url_real": "https://www.buletintv3.my/nasional/suhakam-sokong-jpk-tangani-isu-tanpa-kewarganegaraan-di-sabah/",
+   "image": "https://media.buletintv3.my/2026/05/LOGO-SUHAKAM.jpg",
+   "site_name": "Buletin TV3",
+   "enriched": "ok",
+   "enriched_v": 3,
+   "body": "KUALA LUMPUR: Suruhanjaya Hak Asasi Manusia Malaysia (SUHAKAM) menyokong penubuhan Jawatankuasa Pilihan Khas (JPK) dwipartisan di bawah Dewan Undangan Negeri (DUN) Sabah bagi menangani isu orang tanpa kewarganegaraan dan dokumentasi pengenalan diri di negeri itu.\n\nSUHAKAM menyifatkan inisiatif berkenaan sebagai langkah konstruktif ke arah menangani isu berlarutan itu, namun menegaskan penyelesaian perlu mengambil kira keadaan setiap individu terkesan serta berpandukan data dan penyelidikan yang boleh dipercayai.\n\nMenurutnya, pendekatan menyeluruh penting bagi memastikan penyelesaian dilaksanakan secara adil, tanpa diskriminasi dan mengambil kira keperluan berbeza setiap individu, khususnya membabitkan hak kanak-kanak.\n\n“Kepentingan mengani hak kanak-kanak juga perlu diberikan perhatian khusus.\n\n“SUHAKAM turut berharap supaya jawatankuasa itu menyediakan ruang yang bermakna kepada komuniti terkesan, organisasi masyarakat dan pihak berkepentingan yang berkaitan untuk menyuarakan pandangan dan maklum balas,” katanya dalam kenyataan hari ini.\n\nSUHAKAM berkata, jawatankuasa itu juga perlu mengadakan libat urus dengan komuniti terkesan bagi memastikan penyelesaian dicadangkan praktikal, mampan dan mengambil kira realiti di lapangan.\n\n“SUHAKAM bersedia menyumbang pandangan bebas, berkongsi dapatan penyelidikan dan syor, serta pengalaman dalam melaksanakan libat urus dengan komuniti terkesan dan pihak berkepentingan bagi menyokong jawatankuasa itu,” katanya.\n\nSuruhanjaya itu turut menyambut baik penubuhan JPK kerana ia membuka ruang meneliti semula syor Suruhanjaya Siasatan Diraja (RCI) mengenai Pendatang Asing di Sabah yang diumumkan pada 2014, selain mempertimbangkan langkah praktikal untuk pelaksanaannya.\n\nKatanya, SUHAKAM sebelum ini turut mengadakan Kolokium Mengenai Isu Identiti di Sabah pada November 2024 yang menghimpunkan penggubal dasar, wakil masyarakat, organisasi sivil dan pihak berkepentingan lain bagi membincangkan cabaran berkaitan isu berkenaan.\n\nPerbincangan itu merangkumi aspek dasar dan kepimpinan, pengalaman individu terkesan, inisiatif diterajui komuniti serta langkah praktikal, manakala laporan kolokium mengesyorkan pendekatan menyeluruh tanpa berpihak kepada mana-mana parti, penambahbaikan data dan penyelidikan serta peningkatan kesedaran awam mengenai proses mendapatkan dokumentasi.\n\n“SUHAKAM berharap dapatan dan syor daripada kolokium ini dapat dijadikan rujukan oleh jawatankuasa yang dicadangkan itu.\n\n“Isu dokumentasi yang tidak dapat diselesaikan boleh menjejaskan akses individu kepada pendidikan, penjagaan kesihatan, pekerjaan dan perkhidmatan asas yang lain.\n\n“Kanak-kanak adalah antara golongan yang paling terkesan, memandangkan isu ini boleh menjejaskan pendidikan, kesejahteraan dan masa depan mereka,” katanya.",
+   "body_ja": "クアラルンプール：マレーシア人権委員会（SUHAKAM）は、サバ州立法議会（DUN）の下に、州内の無国籍者と身分証明書の問題に対処するための超党派の特別特別委員会（JPK）の設立を支持する。\n\nスハカム氏は、この取り組みは長引く問題に対処するための建設的な一歩であると説明したが、解決策は影響を受ける各個人の状態を考慮し、信頼できるデータと研究に基づいたものである必要があると強調した。\n\n同氏によると、特に子どもの権利に関して、差別なく、各個人のさまざまなニーズを考慮して、解決策が公平に実施されるようにするためには、包括的なアプローチが重要であるという。\n\n「子どもの権利を守ることの重要性にも特別な注意を払う必要があります。\n\n「SUHAKAM氏はまた、委員会が影響を受けた地域社会、地域組織、関連利害関係者に意見やフィードバックを表明するための有意義な場を提供することを望んでいる」と同氏は本日の声明で述べた。\n\nSUHAKAM氏は、提案された解決策が現実的で持続可能であり、現場の現実を考慮したものであることを保証するために、委員会は影響を受けるコミュニティと連携する必要もあると述べた。\n\n「SUHAKAMは、独立した見解を提供し、調査結果や推奨事項を共有するだけでなく、影響を受けたコミュニティや利害関係者と協力して委員会を支援した経験も共有する用意がある」と同氏は述べた。\n\n同委員会はまた、JPKの設立により、2014年に発表されたサバ州の外国移民に関する王立調査委員会（RCI）の勧告を再検討する余地が開かれるとともに、その実施に向けた実際的な措置を検討する余地が開かれることを歓迎している。\n\n同氏によると、スハカム氏は以前、2024年11月にサバ州でアイデンティティ問題に関するコロキウムを開催し、政策立案者、地域社会の代表者、市民団体、その他の利害関係者が集まり、この問題に関連する課題について話し合ったと述べた。\n\n議論では、政策とリーダーシップの側面、影響を受ける個人の経験、コミュニティ主導の取り組みと実際的な対策が取り上げられ、一方コロキウムの報告書では、包括的な超党派のアプローチ、データと調査の改善、文書入手プロセスに対する国民の意識の向上が推奨されました。\n\n「SUHAKAMは、このコロキウムからの発見と勧告が提案された委員会の参考として使用できることを望んでいます。\n\n「未解決の文書化問題は、教育、医療、雇用、その他の基本的なサービスへの個人のアクセスに影響を与える可能性があります。\n\n「この問題は子どもたちの教育、福祉、将来に影響を与える可能性があるため、子どもたちは最も影響を受けるグループの一つです」と同氏は述べた。",
+   "summary_ja2": "クアラルンプール：マレーシア人権委員会（SUHAKAM）は、サバ州立法議会（DUN）の下に、州内の無国籍者と身分証明書の問題に対処するための超党派の特別特別委員会（JPK）の設立を支持する。「SUHAKAMは、独立した見解を提供し、調査結果や推奨事項を共有するだけでなく、影響を受けたコミュニティや利害関係者と協力して委員会を支援した経験も共有する用意がある」と同氏は述べた。",
+   "summary_ja": "投稿者: Mukhriz Mat Husin クアラルンプール: マレーシア人権委員会 (SUHAKAM) は、無国籍者問題に対処し、以下のことを行うためサバ州立法議会 (DUN) の下に超党派の特別特別委員会 (JPK) を設立することを支持しています。",
+   "impact": 4,
    "issues": [
     "市民権の申請",
     "教育アクセス",
@@ -1179,7 +1217,7 @@
    "date": "2026-11-20T07:42:07Z",
    "lang": "en",
    "origin": "news",
-   "query": "Sabah UNHCR OR asylum",
+   "query": "Sabah immigration detention OR deportation",
    "id": "a2c0c9dc2a91",
    "tags": [
     "難民"
@@ -2358,6 +2396,38 @@
      "raw": "122 children"
     }
    ]
+  },
+  {
+   "title": "Over 1,000 Filipinos, including 122 children, deported from Sabah as crackdown intensifies",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQTUczUDFzTHdkNlFVVGEwMkJZTkpMWWlSWWgxRmVFY3RIc0pGdlVQOFUzVGhfZHFMUG1FU05vTFJJNkxsaU9YV3M3a3FLR1NVOUZfV194Nm03d08zZzRlTWpCNV9TN3gtQnYtdXV6Z25YZEFkaWlpd2VaVjFESldDYkViMjBfS01yM2ZOR3J3eHBjWmhOUXhBeFVOWktQQzd6OTVBc0Rwa2ROd3pjQkljOUxRSEZ5aHBOdGVWQzJDZ09rTFpWVEZ5Tw?oc=5",
+   "source": "BusinessMirror",
+   "date": "2026-11-02T08:00:00Z",
+   "lang": "en",
+   "origin": "news",
+   "query": "Sabah immigration detention OR deportation",
+   "id": "2b5f244bb12e",
+   "tags": [
+    "入管・摘発",
+    "子ども"
+   ],
+   "title_ja": "弾圧激化で122人の子供を含む1,000人以上のフィリピン人がサバ州から強制送還",
+   "summary_ja": "",
+   "first_seen": "2026-12-20T21:52:14Z",
+   "impact": 0,
+   "issues": [
+    "摘発・収容・送還"
+   ],
+   "figures": [
+    {
+     "n": 122,
+     "kind": "送還",
+     "raw": "122 children"
+    }
+   ],
+   "url_real": "https://businessmirror.com.ph/2026/11/02/over-1000-filipinos-including-122-children-deported-from-sabah-as-crackdown-intensifies/?ki-cf-botcl=1",
+   "enriched": "blocked",
+   "enriched_v": 3
   },
   {
    "title": "800 deportees arrive in Zamboanga from Sabah",
@@ -4267,7 +4337,7 @@
   {
    "title": "Lima negeri kegemaran geng seludup PATI",
    "summary": "Putrajaya: Pantai yang panjang, pulau kecil, muara sungai, kawasan bakau serta kedudukan berhampiran laluan maritim antarabangsa yang sering dieksploitasi sindiket penyeludupan menjadikan beberapa kawasan di Perak, Selangor, Melaka, Johor dan Sabah sebagai lokasi tumpuan pendaratan pendatang asing tanpa izin (PATI).",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOSnBpQnRDNFVkM0N1UVVOUXUwVFNtSzJQZTFwVWp1bi0yT1FFMUhLQnpMQ3JiaHVfMXYtX1NnZk56UzlTTXVOd3FYX0ZpRVFSOHpYZ3pmNnN4bXF1RGFheWN2SVBrbFJDMkVleDc2YUUzTTRDWkwwSm8td2VzRVEwU05IOWtmWWlQTlE5YV9PUGdObWx3SW92MWRSMTRvZDBGNGx30gGWAUFVX3lxTE1ZdTEyWmJNZmhKZUE4NUlEOFZOZG9HQmdhQ1VaaDhjZGdYNVFOTUlFb2JrV0RxVjlhMGw5YmhZTWoxVGlSWWNYNXY5NG9YN0EtY0VzZGhZMm1UT3dvZUlnYmFocFJOa254RkZhTll4eXRIbHlDdmF0UnQ2LTdnUXFEU1ZIUlFnY2llRi1OWEUzVUpvVTNEQQ?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNUk1HcE9XUGJYN3R5RW51a2ZNVGFnTjNlVmdDVS1WdVhmX0FZZ2lxREYzQUZpdTVVYnhUVVRoYk5zVUtlVmR2UjY5cEwyUWNockNmVmw0RGY4UmZGNTVoQzVlVG5fR2N0NkFMdXZsOWJXbk1yNW14dlBncGExV1IxVm5qbVlFMDV2VW5DSG85YnPSAZYBQVVfeXFMTVl1MTJaYk1maEplQTg1SUQ4Vk5kb0dCZ2FDVVpoOGNkZ1g1UU5NSUVvYmtXRHFWOWEwbDliaFlNajFUaVJZY1g1djk0b1g3QS1jRXNkaFkybVRPd29lSWdiYWhwUk5rbnhGRmFOWXh5dEhseUN2YXRSdDYtN2dRcURTVkhSUWdjaWVGLU5YRTNVSm9VM0RB?oc=5",
    "source": "Harian Metro",
    "date": "2026-09-17T07:00:00Z",
    "lang": "ms",
@@ -6173,9 +6243,9 @@
    "title_ja": "サバ州入国管理局（JIM）は、過密な収容施設とサバ州のフィリピン国民の死亡に関するソーシャルメディアでのウイルスの主張に関して、正式に否定を発表した。報道は、出回っている画像がジム・サバからのものではないことを明らかにしている",
    "first_seen": "2026-08-30T21:24:05Z",
    "url_real": "https://www.facebook.com/MalaysiaGazette/videos/jim-sabah-nafi-depot-tahanan-sesak-warga-filipina-mati-mgflash-katanya-semua-tah/1569617291421160/",
-   "image": "https://scontent-sjc6-1.xx.fbcdn.net/v/t15.5256-10/755867915_2236356793576228_7363731188607789367_n.jpg?_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=596eb7&_nc_ohc=ndpAr_5HEPQQ7kNvwGnUua_&_nc_oc=AdrrZK6P7apIVKbW_c84TVRhOlyvaEsD5wgRg_q65JgWUXtDAIh5b0_y2dI8RKlxbSw&_nc_zt=23&_nc_ht=scontent-sjc6-1.xx&_nc_gid=vEyIjBH_huOdiVs8T7aKxA&_nc_ss=79389&oh=00_AQU2Xd4owiGBLUg9dAOK2aT-islKDKrm83L8vby645g01A&oe=6B2D266D",
+   "image": "https://scontent-lga3-1.xx.fbcdn.net/v/t15.5256-10/755867915_2236356793576228_7363731188607789367_n.jpg?_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=596eb7&_nc_ohc=ndpAr_5HEPQQ7kNvwHXzIgy&_nc_oc=AdokoOFtoGHz0Pv1s7Xcp_oCd8YViFwfjpe10fi2dui1qjbhETx6vZQXw2IAHK-N6AE&_nc_zt=23&_nc_ht=scontent-lga3-1.xx&_nc_gid=dUUbwarmzHo9uC5UJnN88Q&_nc_ss=79389&oh=00_AQW6U9VUg7wvRrpGWstcigvM8fym-hWyaruRqoecLG4pVw&oe=6B2E076D",
    "image_alt": "405K views · 4.2K reactions | JIM Sabah Nafi Depot Tahanan Sesak, Warga Filipina Mati  #MGFlash \n\nKatanya, semua tahanan warganegara Filipina yang ditempatkan di Depot Tahanan Imigresen Sabah berada dalam keadaan baik sementara menunggu proses penghantaran pulang ke negara asal. \n\n#malaysiagazette #depottahananimigeresen | Malaysia Gazette",
-   "enriched": "failed",
+   "enriched": "nobody",
    "enriched_v": 3,
    "summary_ja2": "ジム・サバ州、超満員の拘置所を否定、フィリピン人死亡 #MGFlash   同氏は、サバ州入国管理所に収容されているフィリピン人全員の健康状態は良好だと述べた。",
    "summary_ja": "ジム・サバ州、超満員の拘置所を否定、フィリピン人死亡 #MGFlash \n\n同氏は、サバ州入国管理所に収容されているフィリピン人全員の健康状態は良好だと述べた。",
@@ -6989,7 +7059,7 @@
    "first_seen": "2026-08-15T18:57:16Z",
    "url_real": "https://www.sayangsabah.com.my/2026/07/208-pati-ditahan-dalam-operasi.html",
    "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRFEWTHPCoZ0sguUSUF36nYWLuX3TFHQYIIsMvEJZMstB5y1rKqk2MPmgT5Xg52g57ivcpKY8J12k00Vg",
-   "enriched": "failed",
+   "enriched": "thin",
    "enriched_v": 3,
    "summary_ja": "",
    "impact": 0,
@@ -7690,9 +7760,9 @@
    "title_ja": "マレーシア国際人道支援機関（MHO）は政府に対し、サバ州の無国籍者専用の身分証明書を直ちに作成し、無国籍者が社会から疎外され続けることを防ぐよう要請した。",
    "first_seen": "2026-10-09T18:28:03Z",
    "url_real": "https://www.facebook.com/MalaysiaGazette/posts/pertubuhan-kemanusiaan-masyarakat-antarabangsa-malaysia-mho-menggesa-kerajaan-se/1512165217621511/",
-   "image": "https://scontent-sjc3-1.xx.fbcdn.net/v/t39.99422-6/728819957_27245781978365036_6367236425848268632_n.png?stp=dst-jpg_tt6&cstp=mx1200x1500&ctp=p600x600&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=cae128&_nc_ohc=pBtdDoMNxX8Q7kNvwEodndl&_nc_oc=Adqc36AjA8pu1itpM0_g05nFSZw0qxqSz2LeLnN6AuubJDdUVeU4Kd_llnk1rpnMCm4&_nc_zt=14&_nc_ht=scontent-sjc3-1.xx&_nc_gid=KNg3SnxzQfojc8JbvJPECw&_nc_ss=79389&oh=00_AQW-NwkW7qZFsYeb5XAU2byy_xN0-bGx1wHZWq1JOoI7rg&oe=6B2D2F6F",
+   "image": "https://scontent-lga3-1.xx.fbcdn.net/v/t39.99422-6/728819957_27245781978365036_6367236425848268632_n.png?stp=dst-jpg_tt6&cstp=mx1200x1500&ctp=p600x600&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=cae128&_nc_ohc=pBtdDoMNxX8Q7kNvwGV55ku&_nc_oc=AdruK6W9rz63FIY78Zt4X46MiwLKEQRacAPulLo485Xy-X13kdLTMX991AhEjXDenak&_nc_zt=14&_nc_ht=scontent-lga3-1.xx&_nc_gid=BTwmDFAy_9ytzBZATfjhcQ&_nc_ss=79389&oh=00_AQXtn5Fni8moFuIVzEpixz12Hj_JE803Jfer-E4MTZS0UA&oe=6B2E106F",
    "image_alt": "Malaysia Gazette",
-   "enriched": "failed",
+   "enriched": "nobody",
    "enriched_v": 3,
    "summary_ja2": "マレーシア国際人道機関（MHO）は、政府に対し、サバ州の無国籍者専用の身分証明書を直ちに作成し、危険を回避するよう要請している。",
    "summary_ja": "マレーシア国際人道機関（MHO）は、政府に対し、サバ州の無国籍者専用の身分証明書を直ちに作成し、危険を回避するよう要請している。",
@@ -8080,7 +8150,7 @@
    "title_ja": "IMM13: サバ州と未だ解決されていない50年前のスキャンダル",
    "first_seen": "2026-09-18T05:02:32Z",
    "url_real": "https://www.youtube.com/watch?v=pbftxPKPDSk",
-   "enriched": "failed",
+   "enriched": "thin",
    "enriched_v": 3,
    "summary_ja2": "YouTube でお気に入りの動画や音楽を楽しみ、オリジナルのコンテンツをアップロードして友だちや家族、世界中の人たちと共有しましょう。",
    "summary_ja": "YouTube でお気に入りの動画や音楽を楽しみ、オリジナルのコンテンツをアップロードして友だちや家族、世界中の人たちと共有しましょう。",
@@ -8379,7 +8449,7 @@
    "url_real": "https://www.dailyexpress.com.my/news/282841/minister-calls-for-careful-review-of-imm13-deportation-petition/",
    "image": "https://www.dailyexpress.com.my/uploads/news2/2026/06/IMM_13_22.jpg",
    "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTE54Lj0GcOF9dWfI4XNNd3iU6eE2vG9aJYIYO6HWPujAzmiSj8iecYmIY1hvqW3u4YsA",
-   "enriched": "failed",
+   "enriched": "blocked",
    "enriched_v": 3,
    "summary_ja2": "タワウ：首相府大臣（サバ州・サラワク問題担当）のダトゥク・ムスタファ・サクムド氏は、サバ州のIMM13文書保有者の国外追放を求める請願は強制されなければならないと述べた。",
    "summary_ja": "タワウ：首相府大臣（サバ州・サラワク問題担当）のダトゥク・ムスタファ・サクムド氏は、サバ州のIMM13文書保有者の国外追放を求める請願は強制されなければならないと述べた。",
@@ -8862,7 +8932,7 @@
    "url_real": "https://www.dailyexpress.com.my/news/282174/perlu-tindakan-segera-isu-tanpa-kewarganegaraan-cadangan-mykas/",
    "image": "https://www.dailyexpress.com.my/uploads/news2/2026/05/Jafery_Jomion_2.jpg",
    "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS2rAwDeJTJUuVPbIjgVI38xc4N0bMFk2jJRp4tPT6D1BavH5Y0o3isgygv4Gssr3dWzj_Yx8Oyf2ow0w",
-   "enriched": "failed",
+   "enriched": "blocked",
    "enriched_v": 3,
    "summary_ja2": "コタキナバル：外国人労働者雇用主協会（ペマバ）サバ州支部は、サバ州の無国籍者問題に対処するために直ちに行動を起こすよう政府に要請し、この提案を支持する。",
    "summary_ja": "コタキナバル：外国人労働者雇用主協会（ペマバ）サバ州支部は、サバ州の無国籍者問題に対処するために直ちに行動を起こすよう政府に要請し、この提案を支持する。",
@@ -8893,7 +8963,7 @@
    "url_real": "https://www.dailyexpress.com.my/news/282132/action-urged-on-stateless-issue-mykas-proposal/",
    "image": "https://www.dailyexpress.com.my/uploads/news2/2026/05/Jafery_Jomion_2.jpg",
    "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS2rAwDeJTJUuVPbIjgVI38xc4N0bMFk2jJRp4tPT6D1BavH5Y0o3isgygv4Gssr3dWzj_Yx8Oyf2ow0w",
-   "enriched": "failed",
+   "enriched": "blocked",
    "enriched_v": 3,
    "summary_ja2": "コタキナバル：外国人労働者雇用者協会（ペマバ）サバ州支部は、MyKAS発行提案を支持し、サバ州の無国籍者に対処するための政府の緊急措置を要請した。",
    "summary_ja": "コタキナバル：外国人労働者雇用者協会（ペマバ）サバ州支部は、MyKAS発行提案を支持し、サバ州の無国籍者に対処するための政府の緊急措置を要請した。",
@@ -9052,7 +9122,7 @@
    "url_real": "https://www.dailyexpress.com.my/news/281911/improve-rather-than-replace-mykas-malaysia-international-humanitarian-organisation/",
    "image": "https://www.dailyexpress.com.my/uploads/news2/2026/05/MHO_220526.jpg",
    "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSazZjp8cq7-fgd9-DFkJSq8JWHUS9Afu4Gn6FUYSftnqcMnXDhZcMCXpanigVSuj_Uhdg&fopt=w736-h375-rw-dcBTGSo5ypkS0C",
-   "enriched": "failed",
+   "enriched": "blocked",
    "enriched_v": 3,
    "summary_ja2": "コタキナバル：マレーシア国際人道機関（MHO）は連邦政府に対し、グリーン一時滞在（MyKAS）政策を改訂するよう要請し、厳格な要件は以下のとおりであると警告した。",
    "summary_ja": "コタキナバル：マレーシア国際人道機関（MHO）は連邦政府に対し、グリーン一時滞在（MyKAS）政策を改訂するよう要請し、厳格な要件は以下のとおりであると警告した。",
@@ -9079,7 +9149,7 @@
    "title_ja": "MHO、プトラジャヤにサバ州のMyKas政策を見直すよう要請",
    "first_seen": "2026-09-20T16:23:55Z",
    "url_real": "https://www.dailyexpress.com.my/watch/bRTEfVf-5y0/mho-urges-putrajaya-to-review-mykas-policy-in-sabah/",
-   "enriched": "failed",
+   "enriched": "blocked",
    "enriched_v": 3,
    "summary_ja": "",
    "impact": 3,
@@ -9693,7 +9763,7 @@
   {
    "title": "MHO gesa syarat MyKas untuk kumpulan 'stateless' di Sabah dilonggarkan, diurus KDN dan JPN",
    "summary": "KUALA LUMPUR: Kerajaan digesa melonggarkan syarat permohonan Kad Pengenalan Pemastautin Sementara atau MyKas bagi membolehkan golongan ‘stateless’ (tanpa negara) terutama di Sabah mendapat dokumen pengenalan diri atas dasar kemanusiaan.",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOODFscjNUeU5lVjJUZGg5U2VTZFJyRGhTRmJ0elVJTk42WG1TemczdS1Obm5JV2I1ZF82cTBBU1BpX0s5NEFwZjBramw3V3Bqc01JbXk2T2lseERjSmt4a2RpaEtnWjB1dFdmWm1xcWZLb0MwdEJWaVFHWExjTG9NR3htaEhLVmxtNFlReENwTFNfX0c2MFAzbE05QWV6MDVWVzFBRGd3TEFjRkJtQWExUlRtLUNnWUFTbldvN2xuNTMtOTFtT3fSAcsBQVVfeXFMTlhNdDZ1UzRYc3JZLUZUTVBwTW9XX2J1Y1c4RDBTZ0pKTm93TEJncVNaMUxQdG9yR2tCVEtULVV6TVg4ZFZnQUpfbm5xVHp5bTNITGFZVWE4Rk1KNm5WYl8yVnBlRHRzMTM5cW5OZGJDQVdqMTlYQmE4ZzBHc1ZYNGpJU1ZEYXBWeE9ZdlM5XzMyOGM5cWNSZExkNGlUcm9CZEJueHBkWkQ3ZVVfY3dtSUpJWHlYUGlRWkxJdDh5eDVwUmpsamxOT3Y3aVk?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPc3RXc3lBZnZjY2M5MVEzWmxhbE1iUkZNRDNNUFV5Z2JPOFVnaHNjd3laTng4QWZqZlFxVloxel9DM0RkMVlpMWtLbzNvcVlGS1F2QTdnenZfbDlscGNnbnp5LTVaaE5CeGxteGtNRGVhYTFCd2lyTUZMdmVtTkItb0RiVUg4RnN5cGNCbWdWOTJYSGZ4N3dWVkFObUFNaTZnZXhzT3NZeURSaEFnQmlEUUxUbjhSMDAyLUZ6TUxqeXhzR0I1dE82cGYwZXdmY0J4QzNlcmRmUW_SAcsBQVVfeXFMTlhNdDZ1UzRYc3JZLUZUTVBwTW9XX2J1Y1c4RDBTZ0pKTm93TEJncVNaMUxQdG9yR2tCVEtULVV6TVg4ZFZnQUpfbm5xVHp5bTNITGFZVWE4Rk1KNm5WYl8yVnBlRHRzMTM5cW5OZGJDQVdqMTlYQmE4ZzBHc1ZYNGpJU1ZEYXBWeE9ZdlM5XzMyOGM5cWNSZExkNGlUcm9CZEJueHBkWkQ3ZVVfY3dtSUpJWHlYUGlRWkxJdDh5eDVwUmpsamxOT3Y3aVk?oc=5",
    "source": "Berita Harian",
    "date": "2026-05-05T07:00:00Z",
    "lang": "ms",
@@ -12489,7 +12559,7 @@
    "title_ja": "不法滞在者たちは拘束を避けるためにタワウの家の天井に隠れる",
    "first_seen": "2026-12-06T07:59:58Z",
    "url_real": "https://www.dailyexpress.com.my/news/272312/illegals-hide-in-tawau-house-ceiling-to-avoid-detention/",
-   "enriched": "failed",
+   "enriched": "blocked",
    "enriched_v": 3,
    "summary_ja": "",
    "impact": 1,
@@ -12988,5 +13058,5 @@
    "figures": []
   }
  ],
- "enriched_at": "2026-12-20T12:55:04Z"
+ "enriched_at": "2026-12-20T21:55:28Z"
 }
