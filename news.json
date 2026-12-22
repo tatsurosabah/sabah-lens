@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-21T16:03:02Z",
- "count": 354,
+ "updated": "2026-12-22T01:02:14Z",
+ "count": 353,
  "tags": {
-  "入管・摘発": 234,
+  "入管・摘発": 233,
   "市民権": 45,
   "無国籍": 40,
-  "子ども": 26,
+  "子ども": 25,
   "難民": 24,
   "政策・政治": 21,
   "人権・NGO": 11,
@@ -43,19 +43,20 @@
   "The Sun Malaysia": 3,
   "Sabah Kini2": 3,
   "Nabalu News": 3,
-  "Newswav": 2,
   "Sinar Harian": 2,
   "Warta Oriental": 2,
-  "BusinessMirror": 2,
   "Utusan Malaysia": 2,
   "Utusan Borneo": 2,
   "PressReader": 2,
   "The Vibes": 2,
   "Aliran": 1,
+  "Newswav": 1,
   "CILISOS": 1,
+  "Yahoo": 1,
   "The Edge Malaysia": 1,
   "DayakDaily": 1,
   "Head Topics": 1,
+  "BusinessMirror": 1,
   "Inquirer.net": 1,
   "UNHCR - The UN Refugee Agency": 1,
   "Times Kuwait": 1,
@@ -684,37 +685,6 @@
    "figures": []
   },
   {
-   "title": "Hajiji proposes special assembly panel to tackle Sabah’s statelessness challenge",
-   "summary": "KOTA KINABALU, Dec 10 — Sabah is proposing a bipartisan State Legislative Assembly (DUN) Select Committee to examine the long-standing issues of statelessness a",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNbjB1UW9RdGZubWh4OVNpYkNROVpDcDlIZDJKMXRPM0R2LWxvX29KNklscF8yUVZkRUw1cG95Tm9PckpsSlRqbVZINElxU3k3eXJHNHYzS2dKUjgxYkZWUlU2RkJmb25tZHgxc3J3Vnd2QjhFMmJJd2ZzTnlZSTR5c3lkY0RIOGtHc3BZNm00d1pzdERyS2NvUTJzMTdMOFZKeFVxTFBGQm5tazBmQ0lMbnNScW9DSlE?oc=5",
-   "source": "Newswav",
-   "date": "2026-12-10T10:20:00Z",
-   "lang": "en",
-   "origin": "news",
-   "query": "Sabah citizenship children",
-   "id": "f060fe83663c",
-   "tags": [
-    "無国籍",
-    "政策・政治"
-   ],
-   "title_ja": "ハジジ氏、サバ州の無国籍問題に取り組む特別議会委員会を提案",
-   "first_seen": "2026-12-10T23:20:22Z",
-   "url_real": "https://newswav.com/article/hajiji-proposes-special-assembly-panel-to-tackle-sabah-s-statelessness-chal-A2612_kHyPXT",
-   "image": "https://www.malaymail.com/malaymail/uploads/images/2026/12/10/379060.webp",
-   "site_name": "Newswav",
-   "enriched": "ok",
-   "enriched_v": 3,
-   "body": "Hajiji stressed that the exercise would not automatically confer citizenship, permanent resident status or permission to remain in the country.\n\nOn children with at least one Malaysian citizen parent, including cases where a parent could not be traced or whose parents’ marriage was unregistered, he said the state recognised the need for special attention, but citizenship matters fell under federal jurisdiction.\n\nChin had highlighted cases involving children born in Sabah to Malaysian fathers whose mothers could no longer be traced, urging the federal government to use Article 15A of the Federal Constitution to resolve their citizenship status.\n\nHe also called for a joint state-federal programme within six months, with clear responsibilities, funding and timelines to resolve existing cases and prevent new ones.\n\nHajiji said the government took note of the proposal but would prioritise strengthening existing initiatives, clarifying agency responsibilities and assessing outcomes through measurable targets.",
-   "body_ja": "ハジジ氏は、この演習によって自動的に市民権、永住権、あるいは国内残留許可が付与されるものではないと強調した。\n\n親が追跡できない場合や両親の結婚が未登録である場合など、少なくとも1人のマレーシア国民の親を持つ子供たちについては、州は特別な配慮の必要性を認識しているが、市民権の問題は連邦管轄下にあると同氏は述べた。\n\nチン氏は、サバ州でマレーシア人の父親のもとに生まれ、母親がもはや追跡できなくなった子供に関する事件を強調し、連邦憲法第15A条を利用して彼らの市民権ステータスを解決するよう連邦政府に訴えた。\n\n同氏はまた、既存の事件を解決し、新たな事件を防ぐための明確な責任、資金、スケジュールを定めた州と連邦の共同プログラムを６カ月以内に策定するよう求めた。\n\nハジジ氏は、政府はこの提案には留意しているが、既存の取り組みを強化し、政府機関の責任を明確にし、測定可能な目標を通じて成果を評価することを優先すると述べた。",
-   "summary_ja2": "ハジジ氏は、この演習によって自動的に市民権、永住権、あるいは国内残留許可が付与されるものではないと強調した。チン氏は、サバ州でマレーシア人の父親のもとに生まれ、母親がもはや追跡できなくなった子供に関する事件を強調し、連邦憲法第15A条を利用して彼らの市民権ステータスを解決するよう連邦政府に訴えた。",
-   "summary_ja": "コタキナバル、12月10日 — サバ州は長年の無国籍問題を検討するため超党派の州立法議会（DUN）特別委員会の設置を提案している。",
-   "impact": 3,
-   "issues": [
-    "市民権の申請"
-   ],
-   "figures": []
-  },
-  {
    "title": "State assembly backs bipartisan study on statelessness in Sabah",
    "summary": "KOTA KINABALU: The Sabah State Assembly has approved setting up a bipartisan Select Committee to study longstanding citizenship, statelessness and documentation issues affecting thousands of people in the state.",
    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPc3BEeW1MSjIxM0pYeVFNdzdtYlduMlFYS3VrWWhVYUJOV2NhbjZGT19EaGl1b3c1a2ZEM3FhZlE4ZjJfcGRwN2ZSZ3RIcDJOSzVUdmN5MlRzREJEZF9HWGwxT292YVhmSVNXLVRGb1hHelN2MV9xVlZUZ0k0akg4VU4tMThWTFZ2WEc3VHVhVmdnbVgtSlZHWFFoRUwtcExRcmhiT2VFZFR2MnNnX0lNRmU5aw?oc=5",
@@ -777,6 +747,37 @@
     "市民権の申請",
     "教育アクセス",
     "医療アクセス"
+   ],
+   "figures": []
+  },
+  {
+   "title": "Hajiji proposes special assembly panel to tackle Sabah’s statelessness challenge",
+   "summary": "KOTA KINABALU, Dec 10 — Sabah is proposing a bipartisan State Legislative Assembly (DUN) Select Committee to examine the long-standing issues of statelessness a",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQdkRJYzEtTzVtUDh0UnRnV3FadVBIb0R2T0JnR0xEOElVa3REa0pQeWEtMjlOZlZyVkh6SjVxWUh5VTh6NVBuVTVPWGMtZnVoci1GMU1IdU9yb0lWV1EtRFBzWG5vLWpuSUFVRE1uN1FVakhab05DcThfMExXMEJ2d1RWbDJCTXl0YVZSWXRB?oc=5",
+   "source": "Yahoo",
+   "date": "2026-12-10T08:00:00Z",
+   "lang": "en",
+   "origin": "news",
+   "query": "Sabah stateless",
+   "id": "f060fe83663c",
+   "tags": [
+    "無国籍",
+    "政策・政治"
+   ],
+   "title_ja": "ハジジ氏、サバ州の無国籍問題に取り組む特別議会委員会を提案",
+   "first_seen": "2026-12-10T23:20:22Z",
+   "url_real": "https://newswav.com/article/hajiji-proposes-special-assembly-panel-to-tackle-sabah-s-statelessness-chal-A2612_kHyPXT",
+   "image": "https://www.malaymail.com/malaymail/uploads/images/2026/12/10/379060.webp",
+   "site_name": "Newswav",
+   "enriched": "ok",
+   "enriched_v": 3,
+   "body": "Hajiji stressed that the exercise would not automatically confer citizenship, permanent resident status or permission to remain in the country.\n\nOn children with at least one Malaysian citizen parent, including cases where a parent could not be traced or whose parents’ marriage was unregistered, he said the state recognised the need for special attention, but citizenship matters fell under federal jurisdiction.\n\nChin had highlighted cases involving children born in Sabah to Malaysian fathers whose mothers could no longer be traced, urging the federal government to use Article 15A of the Federal Constitution to resolve their citizenship status.\n\nHe also called for a joint state-federal programme within six months, with clear responsibilities, funding and timelines to resolve existing cases and prevent new ones.\n\nHajiji said the government took note of the proposal but would prioritise strengthening existing initiatives, clarifying agency responsibilities and assessing outcomes through measurable targets.",
+   "body_ja": "ハジジ氏は、この演習によって自動的に市民権、永住権、あるいは国内残留許可が付与されるものではないと強調した。\n\n親が追跡できない場合や両親の結婚が未登録である場合など、少なくとも1人のマレーシア国民の親を持つ子供たちについては、州は特別な配慮の必要性を認識しているが、市民権の問題は連邦管轄下にあると同氏は述べた。\n\nチン氏は、サバ州でマレーシア人の父親のもとに生まれ、母親がもはや追跡できなくなった子供に関する事件を強調し、連邦憲法第15A条を利用して彼らの市民権ステータスを解決するよう連邦政府に訴えた。\n\n同氏はまた、既存の事件を解決し、新たな事件を防ぐための明確な責任、資金、スケジュールを定めた州と連邦の共同プログラムを６カ月以内に策定するよう求めた。\n\nハジジ氏は、政府はこの提案には留意しているが、既存の取り組みを強化し、政府機関の責任を明確にし、測定可能な目標を通じて成果を評価することを優先すると述べた。",
+   "summary_ja2": "ハジジ氏は、この演習によって自動的に市民権、永住権、あるいは国内残留許可が付与されるものではないと強調した。チン氏は、サバ州でマレーシア人の父親のもとに生まれ、母親がもはや追跡できなくなった子供に関する事件を強調し、連邦憲法第15A条を利用して彼らの市民権ステータスを解決するよう連邦政府に訴えた。",
+   "summary_ja": "コタキナバル、12月10日 — サバ州は長年の無国籍問題を検討するため超党派の州立法議会（DUN）特別委員会の設置を提案している。",
+   "impact": 3,
+   "issues": [
+    "市民権の申請"
    ],
    "figures": []
   },
@@ -2413,38 +2414,6 @@
      "raw": "122 children"
     }
    ]
-  },
-  {
-   "title": "Over 1,000 Filipinos, including 122 children, deported from Sabah as crackdown intensifies",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQTUczUDFzTHdkNlFVVGEwMkJZTkpMWWlSWWgxRmVFY3RIc0pGdlVQOFUzVGhfZHFMUG1FU05vTFJJNkxsaU9YV3M3a3FLR1NVOUZfV194Nm03d08zZzRlTWpCNV9TN3gtQnYtdXV6Z25YZEFkaWlpd2VaVjFESldDYkViMjBfS01yM2ZOR3J3eHBjWmhOUXhBeFVOWktQQzd6OTVBc0Rwa2ROd3pjQkljOUxRSEZ5aHBOdGVWQzJDZ09rTFpWVEZ5Tw?oc=5",
-   "source": "BusinessMirror",
-   "date": "2026-11-02T08:00:00Z",
-   "lang": "en",
-   "origin": "news",
-   "query": "Sabah immigration detention OR deportation",
-   "id": "2b5f244bb12e",
-   "tags": [
-    "入管・摘発",
-    "子ども"
-   ],
-   "title_ja": "",
-   "summary_ja": "",
-   "first_seen": "2026-12-21T15:58:10Z",
-   "impact": 0,
-   "issues": [
-    "摘発・収容・送還"
-   ],
-   "figures": [
-    {
-     "n": 122,
-     "kind": "送還",
-     "raw": "122 children"
-    }
-   ],
-   "url_real": "https://businessmirror.com.ph/2026/11/02/over-1000-filipinos-including-122-children-deported-from-sabah-as-crackdown-intensifies/?ki-cf-botcl=1",
-   "enriched": "blocked",
-   "enriched_v": 3
   },
   {
    "title": "800 deportees arrive in Zamboanga from Sabah",
@@ -6276,7 +6245,7 @@
    "url_real": "https://www.facebook.com/MalaysiaGazette/videos/jim-sabah-nafi-depot-tahanan-sesak-warga-filipina-mati-mgflash-katanya-semua-tah/1569617291421160/",
    "image": "https://scontent-iad3-2.xx.fbcdn.net/v/t15.5256-10/755867915_2236356793576228_7363731188607789367_n.jpg?_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=596eb7&_nc_ohc=sVqRLorSLGwQ7kNvwHfdnxv&_nc_oc=AdopzFot9bFsTzItTHn3FtF1ssaC9DbM2uYt0ViNIeiyYKBHF5Ew9AFyGWwbC3I1gOE&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&_nc_gid=MdrSe3_oAgl1xRXWnQPFeA&_nc_ss=79389&oh=00_AQVHSUz-rDF1aPw5UkbPYalHOKVwibc1hb8YoUImpDnxLQ&oe=6B2F20AD",
    "image_alt": "405K views · 4.2K reactions | JIM Sabah Nafi Depot Tahanan Sesak, Warga Filipina Mati  #MGFlash \n\nKatanya, semua tahanan warganegara Filipina yang ditempatkan di Depot Tahanan Imigresen Sabah berada dalam keadaan baik sementara menunggu proses penghantaran pulang ke negara asal. \n\n#malaysiagazette #depottahananimigeresen | Malaysia Gazette",
-   "enriched": "nobody",
+   "enriched": "failed",
    "enriched_v": 3,
    "summary_ja2": "ジム・サバ州、超満員の拘置所を否定、フィリピン人死亡 #MGFlash   同氏は、サバ州入国管理所に収容されているフィリピン人全員の健康状態は良好だと述べた。",
    "summary_ja": "ジム・サバ州、超満員の拘置所を否定、フィリピン人死亡 #MGFlash \n\n同氏は、サバ州入国管理所に収容されているフィリピン人全員の健康状態は良好だと述べた。",
@@ -7090,7 +7059,7 @@
    "first_seen": "2026-08-15T18:57:16Z",
    "url_real": "https://www.sayangsabah.com.my/2026/07/208-pati-ditahan-dalam-operasi.html",
    "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRFEWTHPCoZ0sguUSUF36nYWLuX3TFHQYIIsMvEJZMstB5y1rKqk2MPmgT5Xg52g57ivcpKY8J12k00Vg",
-   "enriched": "thin",
+   "enriched": "failed",
    "enriched_v": 3,
    "summary_ja": "",
    "impact": 0,
@@ -7793,7 +7762,7 @@
    "url_real": "https://www.facebook.com/MalaysiaGazette/posts/pertubuhan-kemanusiaan-masyarakat-antarabangsa-malaysia-mho-menggesa-kerajaan-se/1512165217621511/",
    "image": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.99422-6/728819957_27245781978365036_6367236425848268632_n.png?stp=dst-jpg_tt6&cstp=mx1200x1500&ctp=p600x600&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=cae128&_nc_ohc=pBtdDoMNxX8Q7kNvwGzgOoM&_nc_oc=AdqHit1GquEHnWL0cSzpVSo5kVszZ4dyIjMk5sO8hwEBVlle7B_xkkXdHtHsp4myTGA&_nc_zt=14&_nc_ht=scontent-iad6-1.xx&_nc_gid=WHddi_4D24IOmcmB3WzfPQ&_nc_ss=79389&oh=00_AQXv3iFbzl2krdtQbpfzGWqsc6mH-Fg1lhF2nQqsXIlkgQ&oe=6B2F29AF",
    "image_alt": "Malaysia Gazette",
-   "enriched": "nobody",
+   "enriched": "failed",
    "enriched_v": 3,
    "summary_ja2": "マレーシア国際人道機関（MHO）は、政府に対し、サバ州の無国籍者専用の身分証明書を直ちに作成し、危険を回避するよう要請している。",
    "summary_ja": "マレーシア国際人道機関（MHO）は、政府に対し、サバ州の無国籍者専用の身分証明書を直ちに作成し、危険を回避するよう要請している。",
@@ -8181,7 +8150,7 @@
    "title_ja": "IMM13: サバ州と未だ解決されていない50年前のスキャンダル",
    "first_seen": "2026-09-18T05:02:32Z",
    "url_real": "https://www.youtube.com/watch?v=pbftxPKPDSk",
-   "enriched": "thin",
+   "enriched": "failed",
    "enriched_v": 3,
    "summary_ja2": "YouTube でお気に入りの動画や音楽を楽しみ、オリジナルのコンテンツをアップロードして友だちや家族、世界中の人たちと共有しましょう。",
    "summary_ja": "YouTube でお気に入りの動画や音楽を楽しみ、オリジナルのコンテンツをアップロードして友だちや家族、世界中の人たちと共有しましょう。",
@@ -8480,7 +8449,7 @@
    "url_real": "https://www.dailyexpress.com.my/news/282841/minister-calls-for-careful-review-of-imm13-deportation-petition/",
    "image": "https://www.dailyexpress.com.my/uploads/news2/2026/06/IMM_13_22.jpg",
    "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTE54Lj0GcOF9dWfI4XNNd3iU6eE2vG9aJYIYO6HWPujAzmiSj8iecYmIY1hvqW3u4YsA",
-   "enriched": "blocked",
+   "enriched": "failed",
    "enriched_v": 3,
    "summary_ja2": "タワウ：首相府大臣（サバ州・サラワク問題担当）のダトゥク・ムスタファ・サクムド氏は、サバ州のIMM13文書保有者の国外追放を求める請願は強制されなければならないと述べた。",
    "summary_ja": "タワウ：首相府大臣（サバ州・サラワク問題担当）のダトゥク・ムスタファ・サクムド氏は、サバ州のIMM13文書保有者の国外追放を求める請願は強制されなければならないと述べた。",
@@ -8963,7 +8932,7 @@
    "url_real": "https://www.dailyexpress.com.my/news/282174/perlu-tindakan-segera-isu-tanpa-kewarganegaraan-cadangan-mykas/",
    "image": "https://www.dailyexpress.com.my/uploads/news2/2026/05/Jafery_Jomion_2.jpg",
    "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS2rAwDeJTJUuVPbIjgVI38xc4N0bMFk2jJRp4tPT6D1BavH5Y0o3isgygv4Gssr3dWzj_Yx8Oyf2ow0w",
-   "enriched": "blocked",
+   "enriched": "failed",
    "enriched_v": 3,
    "summary_ja2": "コタキナバル：外国人労働者雇用主協会（ペマバ）サバ州支部は、サバ州の無国籍者問題に対処するために直ちに行動を起こすよう政府に要請し、この提案を支持する。",
    "summary_ja": "コタキナバル：外国人労働者雇用主協会（ペマバ）サバ州支部は、サバ州の無国籍者問題に対処するために直ちに行動を起こすよう政府に要請し、この提案を支持する。",
@@ -8994,7 +8963,7 @@
    "url_real": "https://www.dailyexpress.com.my/news/282132/action-urged-on-stateless-issue-mykas-proposal/",
    "image": "https://www.dailyexpress.com.my/uploads/news2/2026/05/Jafery_Jomion_2.jpg",
    "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS2rAwDeJTJUuVPbIjgVI38xc4N0bMFk2jJRp4tPT6D1BavH5Y0o3isgygv4Gssr3dWzj_Yx8Oyf2ow0w",
-   "enriched": "blocked",
+   "enriched": "failed",
    "enriched_v": 3,
    "summary_ja2": "コタキナバル：外国人労働者雇用者協会（ペマバ）サバ州支部は、MyKAS発行提案を支持し、サバ州の無国籍者に対処するための政府の緊急措置を要請した。",
    "summary_ja": "コタキナバル：外国人労働者雇用者協会（ペマバ）サバ州支部は、MyKAS発行提案を支持し、サバ州の無国籍者に対処するための政府の緊急措置を要請した。",
@@ -9153,7 +9122,7 @@
    "url_real": "https://www.dailyexpress.com.my/news/281911/improve-rather-than-replace-mykas-malaysia-international-humanitarian-organisation/",
    "image": "https://www.dailyexpress.com.my/uploads/news2/2026/05/MHO_220526.jpg",
    "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSazZjp8cq7-fgd9-DFkJSq8JWHUS9Afu4Gn6FUYSftnqcMnXDhZcMCXpanigVSuj_Uhdg&fopt=w736-h375-rw-dcBTGSo5ypkS0C",
-   "enriched": "blocked",
+   "enriched": "failed",
    "enriched_v": 3,
    "summary_ja2": "コタキナバル：マレーシア国際人道機関（MHO）は連邦政府に対し、グリーン一時滞在（MyKAS）政策を改訂するよう要請し、厳格な要件は以下のとおりであると警告した。",
    "summary_ja": "コタキナバル：マレーシア国際人道機関（MHO）は連邦政府に対し、グリーン一時滞在（MyKAS）政策を改訂するよう要請し、厳格な要件は以下のとおりであると警告した。",
@@ -9180,7 +9149,7 @@
    "title_ja": "MHO、プトラジャヤにサバ州のMyKas政策を見直すよう要請",
    "first_seen": "2026-09-20T16:23:55Z",
    "url_real": "https://www.dailyexpress.com.my/watch/bRTEfVf-5y0/mho-urges-putrajaya-to-review-mykas-policy-in-sabah/",
-   "enriched": "blocked",
+   "enriched": "failed",
    "enriched_v": 3,
    "summary_ja": "",
    "impact": 3,
@@ -9794,7 +9763,7 @@
   {
    "title": "MHO gesa syarat MyKas untuk kumpulan 'stateless' di Sabah dilonggarkan, diurus KDN dan JPN",
    "summary": "KUALA LUMPUR: Kerajaan digesa melonggarkan syarat permohonan Kad Pengenalan Pemastautin Sementara atau MyKas bagi membolehkan golongan ‘stateless’ (tanpa negara) terutama di Sabah mendapat dokumen pengenalan diri atas dasar kemanusiaan.",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOODFscjNUeU5lVjJUZGg5U2VTZFJyRGhTRmJ0elVJTk42WG1TemczdS1Obm5JV2I1ZF82cTBBU1BpX0s5NEFwZjBramw3V3Bqc01JbXk2T2lseERjSmt4a2RpaEtnWjB1dFdmWm1xcWZLb0MwdEJWaVFHWExjTG9NR3htaEhLVmxtNFlReENwTFNfX0c2MFAzbE05QWV6MDVWVzFBRGd3TEFjRkJtQWExUlRtLUNnWUFTbldvN2xuNTMtOTFtT3fSAcsBQVVfeXFMTlhNdDZ1UzRYc3JZLUZUTVBwTW9XX2J1Y1c4RDBTZ0pKTm93TEJncVNaMUxQdG9yR2tCVEtULVV6TVg4ZFZnQUpfbm5xVHp5bTNITGFZVWE4Rk1KNm5WYl8yVnBlRHRzMTM5cW5OZGJDQVdqMTlYQmE4ZzBHc1ZYNGpJU1ZEYXBWeE9ZdlM5XzMyOGM5cWNSZExkNGlUcm9CZEJueHBkWkQ3ZVVfY3dtSUpJWHlYUGlRWkxJdDh5eDVwUmpsamxOT3Y3aVk?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPc3RXc3lBZnZjY2M5MVEzWmxhbE1iUkZNRDNNUFV5Z2JPOFVnaHNjd3laTng4QWZqZlFxVloxel9DM0RkMVlpMWtLbzNvcVlGS1F2QTdnenZfbDlscGNnbnp5LTVaaE5CeGxteGtNRGVhYTFCd2lyTUZMdmVtTkItb0RiVUg4RnN5cGNCbWdWOTJYSGZ4N3dWVkFObUFNaTZnZXhzT3NZeURSaEFnQmlEUUxUbjhSMDAyLUZ6TUxqeXhzR0I1dE82cGYwZXdmY0J4QzNlcmRmUW_SAcsBQVVfeXFMTlhNdDZ1UzRYc3JZLUZUTVBwTW9XX2J1Y1c4RDBTZ0pKTm93TEJncVNaMUxQdG9yR2tCVEtULVV6TVg4ZFZnQUpfbm5xVHp5bTNITGFZVWE4Rk1KNm5WYl8yVnBlRHRzMTM5cW5OZGJDQVdqMTlYQmE4ZzBHc1ZYNGpJU1ZEYXBWeE9ZdlM5XzMyOGM5cWNSZExkNGlUcm9CZEJueHBkWkQ3ZVVfY3dtSUpJWHlYUGlRWkxJdDh5eDVwUmpsamxOT3Y3aVk?oc=5",
    "source": "Berita Harian",
    "date": "2026-05-05T07:00:00Z",
    "lang": "ms",
@@ -12590,7 +12559,7 @@
    "title_ja": "不法滞在者たちは拘束を避けるためにタワウの家の天井に隠れる",
    "first_seen": "2026-12-06T07:59:58Z",
    "url_real": "https://www.dailyexpress.com.my/news/272312/illegals-hide-in-tawau-house-ceiling-to-avoid-detention/",
-   "enriched": "blocked",
+   "enriched": "failed",
    "enriched_v": 3,
    "summary_ja": "",
    "impact": 1,
@@ -13089,5 +13058,5 @@
    "figures": []
   }
  ],
- "enriched_at": "2026-12-21T16:06:16Z"
+ "enriched_at": "2026-12-22T01:04:48Z"
 }
