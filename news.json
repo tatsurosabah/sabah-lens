@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-23T06:28:37Z",
- "count": 355,
+ "updated": "2026-12-23T14:17:42Z",
+ "count": 354,
  "tags": {
-  "入管・摘発": 234,
+  "入管・摘発": 233,
   "市民権": 45,
   "無国籍": 41,
-  "子ども": 26,
+  "子ども": 25,
   "難民": 24,
   "政策・政治": 21,
   "人権・NGO": 11,
@@ -45,7 +45,6 @@
   "Nabalu News": 3,
   "Sinar Harian": 2,
   "Warta Oriental": 2,
-  "BusinessMirror": 2,
   "Utusan Malaysia": 2,
   "Utusan Borneo": 2,
   "PressReader": 2,
@@ -57,6 +56,7 @@
   "The Edge Malaysia": 1,
   "DayakDaily": 1,
   "Head Topics": 1,
+  "BusinessMirror": 1,
   "Inquirer.net": 1,
   "UNHCR - The UN Refugee Agency": 1,
   "Times Kuwait": 1,
@@ -454,7 +454,7 @@
    "summary": "",
    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOc2JpRHViczhmOGd2eUJpODA4bkhZc2dIcGFKZUtvQ3JLWUtFSDdwN3BIUmRSeG4xaUE1Qm00NlZjT25RdGtpdG1fUFpsQUEyeVlnV1o0dlIxOVIyOEVxd2ZfWi1HT0NmUERxTXhzajZQY1Bld0d1MG9vS2xLM1pBeUtWcllrX1FKQUZiX2xfWXp2N0tWUGtmcU44TF9sQQ?oc=5",
    "source": "MalaysiaGazette",
-   "date": "2026-12-14T07:14:56Z",
+   "date": "2026-12-14T08:00:00Z",
    "lang": "ms",
    "origin": "news",
    "query": "Sabah PATI",
@@ -2416,38 +2416,6 @@
      "raw": "122 children"
     }
    ]
-  },
-  {
-   "title": "Over 1,000 Filipinos, including 122 children, deported from Sabah as crackdown intensifies",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQTUczUDFzTHdkNlFVVGEwMkJZTkpMWWlSWWgxRmVFY3RIc0pGdlVQOFUzVGhfZHFMUG1FU05vTFJJNkxsaU9YV3M3a3FLR1NVOUZfV194Nm03d08zZzRlTWpCNV9TN3gtQnYtdXV6Z25YZEFkaWlpd2VaVjFESldDYkViMjBfS01yM2ZOR3J3eHBjWmhOUXhBeFVOWktQQzd6OTVBc0Rwa2ROd3pjQkljOUxRSEZ5aHBOdGVWQzJDZ09rTFpWVEZ5Tw?oc=5",
-   "source": "BusinessMirror",
-   "date": "2026-11-02T08:00:00Z",
-   "lang": "en",
-   "origin": "news",
-   "query": "Sabah immigration detention OR deportation",
-   "id": "2b5f244bb12e",
-   "tags": [
-    "入管・摘発",
-    "子ども"
-   ],
-   "title_ja": "",
-   "summary_ja": "",
-   "first_seen": "2026-12-23T06:24:56Z",
-   "impact": 0,
-   "issues": [
-    "摘発・収容・送還"
-   ],
-   "figures": [
-    {
-     "n": 122,
-     "kind": "送還",
-     "raw": "122 children"
-    }
-   ],
-   "url_real": "https://businessmirror.com.ph/2026/11/02/over-1000-filipinos-including-122-children-deported-from-sabah-as-crackdown-intensifies/?ki-cf-botcl=1",
-   "enriched": "blocked",
-   "enriched_v": 3
   },
   {
    "title": "800 deportees arrive in Zamboanga from Sabah",
@@ -6277,7 +6245,7 @@
    "title_ja": "サバ州入国管理局（JIM）は、過密な収容施設とサバ州のフィリピン国民の死亡に関するソーシャルメディアでのウイルスの主張に関して、正式に否定を発表した。報道は、出回っている画像がジム・サバからのものではないことを明らかにしている",
    "first_seen": "2026-08-30T21:24:05Z",
    "url_real": "https://www.facebook.com/MalaysiaGazette/videos/jim-sabah-nafi-depot-tahanan-sesak-warga-filipina-mati-mgflash-katanya-semua-tah/1569617291421160/",
-   "image": "https://scontent-ord5-2.xx.fbcdn.net/v/t15.5256-10/755867915_2236356793576228_7363731188607789367_n.jpg?_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=596eb7&_nc_ohc=sVqRLorSLGwQ7kNvwG44sNH&_nc_oc=AdqgzXUriOEqklakYqZbe6QJPS9w45LOoQGvVi-kwl8BZnYGHxL3g41P9DZn9YJ3tUQ&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&_nc_gid=h0t733pv0x2L19NYSUD6kg&_nc_ss=79389&oh=00_AQU9ljuhNOKjRxy_eH3obBeTmrk5uFv7TkKaL2nw3x-JIw&oe=6B31532D",
+   "image": "https://scontent-sjc6-1.xx.fbcdn.net/v/t15.5256-10/755867915_2236356793576228_7363731188607789367_n.jpg?_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=596eb7&_nc_ohc=sVqRLorSLGwQ7kNvwH9CMhf&_nc_oc=Ado3lNAwivGK3TzVB1t-FnnlIcPLjk_TI-_lAsGGxNsL70vZgLwE1FZFfGipVLtEjPM&_nc_zt=23&_nc_ht=scontent-sjc6-1.xx&_nc_gid=gX5AFOnp4SiQf1M-aRokVw&_nc_ss=79389&oh=00_AQVWDNPXiboWHaoAWvedL1PqdNIjZl-Vs72ZQfQJgHWmtA&oe=6B31C3AD",
    "image_alt": "405K views · 4.2K reactions | JIM Sabah Nafi Depot Tahanan Sesak, Warga Filipina Mati  #MGFlash \n\nKatanya, semua tahanan warganegara Filipina yang ditempatkan di Depot Tahanan Imigresen Sabah berada dalam keadaan baik sementara menunggu proses penghantaran pulang ke negara asal. \n\n#malaysiagazette #depottahananimigeresen | Malaysia Gazette",
    "enriched": "nobody",
    "enriched_v": 3,
@@ -7794,7 +7762,7 @@
    "title_ja": "マレーシア国際人道支援機関（MHO）は政府に対し、サバ州の無国籍者専用の身分証明書を直ちに作成し、無国籍者が社会から疎外され続けることを防ぐよう要請した。",
    "first_seen": "2026-10-09T18:28:03Z",
    "url_real": "https://www.facebook.com/MalaysiaGazette/posts/pertubuhan-kemanusiaan-masyarakat-antarabangsa-malaysia-mho-menggesa-kerajaan-se/1512165217621511/",
-   "image": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.99422-6/728819957_27245781978365036_6367236425848268632_n.png?stp=dst-jpg_tt6&cstp=mx1200x1500&ctp=p600x600&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=cae128&_nc_ohc=m1OZfWw9zCYQ7kNvwGGDZ8v&_nc_oc=Adqx9fHz3lxGAPlwl5knzgZI3JkeAsw8zvtCK809jMDXbFg-QVfGEY1fXGPk7eYqo_w&_nc_zt=14&_nc_ht=scontent-ord5-1.xx&_nc_gid=h54vWvzAZYHSf2ahjPR2hQ&_nc_ss=79389&oh=00_AQU2sLaEr7rIQ9clZ5gV58Fio2bdJE2Wgt4U20pzjnEaPQ&oe=6B3123EF",
+   "image": "https://scontent-sjc3-1.xx.fbcdn.net/v/t39.99422-6/728819957_27245781978365036_6367236425848268632_n.png?stp=dst-jpg_tt6&cstp=mx1200x1500&ctp=p600x600&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=cae128&_nc_ohc=m1OZfWw9zCYQ7kNvwFGS5-U&_nc_oc=AdrOcv73UOiDM5x8CUuYE5jJ1JaryZ7Wp6rcTkMo8K34ub9OY0YHLlJ08Yqkr1liiWg&_nc_zt=14&_nc_ht=scontent-sjc3-1.xx&_nc_gid=3EhWHi6UZLKarNhDAwLXsQ&_nc_ss=79389&oh=00_AQWje-TIi7Rsxwb-g-IDUJj98dP1jKu9cOwLGh7i_SOMJA&oe=6B31946F",
    "image_alt": "Malaysia Gazette",
    "enriched": "nobody",
    "enriched_v": 3,
@@ -8471,11 +8439,11 @@
    "date": "2026-06-11T07:00:00Z",
    "lang": "en",
    "origin": "news",
-   "query": "Sabah immigration detention OR deportation",
+   "query": "Sabah IMM13 OR MyKAS",
    "id": "d9cf307b9450",
    "tags": [
-    "入管・摘発",
     "市民権",
+    "入管・摘発",
     "政策・政治"
    ],
    "title_ja": "大臣、IMM13国外追放請願の慎重な検討を求める",
@@ -9875,21 +9843,20 @@
     "無国籍"
    ],
    "title_ja": "",
-   "summary_ja": "",
    "first_seen": "2026-12-23T06:24:56Z",
-   "impact": 3,
-   "issues": [
-    "市民権の申請"
-   ],
-   "figures": [],
    "url_real": "https://jesseltontimes.com/2026/05/03/statelessness-is-the-excuse-sabah-is-the-cost/",
    "image": "https://jesseltontimes.com/wp-content/uploads/2026/05/images-3-1.jpeg",
    "image_alt": "images-3 (1)",
    "site_name": "Jesselton Times",
-   "body": "KOTA KINABALU: Borneo’s Plight in Malaysia Foundation (BoPiMaFo) takes serious note of the statement reported by Saifuddin Nasution Ismail that citizenship cannot be revoked if it would render a person stateless.\n\n1. DO NOT MISLEAD SABAHANS — THE LAW DOES NOT PROTECT FRAUD\n\nUnder the Federal Constitution of Malaysia:\n\ncitizenship obtained by fraud can be revoked\n\nThis is not about what the law allows.\n\nThis is about what the Government failed to do.\n\n2. THE REALITY: FAILURE FIRST, EXCUSE LATER\n\nThe current situation did not happen overnight.\n\nfailure to act on documented irregularities\n\nrefusal to implement findings of the Royal Commission of Inquiry on Illegal Immigrants in Sabah\n\n“We cannot act — because of statelessness.”\n\nThis is a consequence of negligence.\n\n3. MOMOGUN COMMUNITIES ARE BEING ASKED TO ABSORB THE CONSEQUENCES\n\nLet us speak plainly to the Momogun communities:\n\nquestionable citizenships cannot be revisited\n\ndemographic changes cannot be corrected\n\nelectoral implications cannot be undone\n\nAnd now, you are expected to live with the outcome.\n\n4. THIS IS NOT A LEGAL ISSUE — THIS IS A POLITICAL CHOICE\n\n5. MOMOGUN POLITICAL LEADERS MUST TAKE A POSITION\n\nThis is the moment of truth for all Momogun leaders:\n\nWill you remain silent while your communities bear the long-term consequences?\n\nOr will you demand full implementation of the RCI and transparent accountability?\n\nAnd now excuses are being institutionalised.\n\nfull disclosure of RCI implementation status\n\nindependent audit of citizenship irregularities\n\na clear, time-bound administrative action plan\n\nSabah is not a dumping ground for administrative failure.\n\nSabah is a constitutional partner in Malaysia.\n\nAnd Sabahans will not be told that failure is final.",
-   "body_ja": "",
    "enriched": "ok",
-   "enriched_v": 3
+   "enriched_v": 3,
+   "body": "KOTA KINABALU: Borneo’s Plight in Malaysia Foundation (BoPiMaFo) takes serious note of the statement reported by Saifuddin Nasution Ismail that citizenship cannot be revoked if it would render a person stateless.\n\n1. DO NOT MISLEAD SABAHANS — THE LAW DOES NOT PROTECT FRAUD\n\nUnder the Federal Constitution of Malaysia:\n\ncitizenship obtained by fraud can be revoked\n\nThis is not about what the law allows.\n\nThis is about what the Government failed to do.\n\n2. THE REALITY: FAILURE FIRST, EXCUSE LATER\n\nThe current situation did not happen overnight.\n\nfailure to act on documented irregularities\n\nrefusal to implement findings of the Royal Commission of Inquiry on Illegal Immigrants in Sabah\n\n“We cannot act — because of statelessness.”\n\nThis is a consequence of negligence.\n\n3. MOMOGUN COMMUNITIES ARE BEING ASKED TO ABSORB THE CONSEQUENCES\n\nLet us speak plainly to the Momogun communities:\n\nquestionable citizenships cannot be revisited\n\ndemographic changes cannot be corrected\n\nelectoral implications cannot be undone\n\nAnd now, you are expected to live with the outcome.\n\n4. THIS IS NOT A LEGAL ISSUE — THIS IS A POLITICAL CHOICE\n\n5. MOMOGUN POLITICAL LEADERS MUST TAKE A POSITION\n\nThis is the moment of truth for all Momogun leaders:\n\nWill you remain silent while your communities bear the long-term consequences?\n\nOr will you demand full implementation of the RCI and transparent accountability?\n\nAnd now excuses are being institutionalised.\n\nfull disclosure of RCI implementation status\n\nindependent audit of citizenship irregularities\n\na clear, time-bound administrative action plan\n\nSabah is not a dumping ground for administrative failure.\n\nSabah is a constitutional partner in Malaysia.\n\nAnd Sabahans will not be told that failure is final.",
+   "summary_ja": "",
+   "impact": 3,
+   "issues": [
+    "市民権の申請"
+   ],
+   "figures": []
   },
   {
    "title": "Prioritize the future of Sabah's youth and TVET graduates rather than MyKas holders, says Warisan",
@@ -12623,7 +12590,7 @@
    "title_ja": "不法滞在者たちは拘束を避けるためにタワウの家の天井に隠れる",
    "first_seen": "2026-12-06T07:59:58Z",
    "url_real": "https://www.dailyexpress.com.my/news/272312/illegals-hide-in-tawau-house-ceiling-to-avoid-detention/",
-   "enriched": "failed",
+   "enriched": "blocked",
    "enriched_v": 3,
    "summary_ja": "",
    "impact": 1,
@@ -13122,5 +13089,5 @@
    "figures": []
   }
  ],
- "enriched_at": "2026-12-23T06:31:30Z"
+ "enriched_at": "2026-12-23T14:20:15Z"
 }
