@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-24T06:35:41Z",
- "count": 354,
+ "updated": "2026-12-24T19:09:50Z",
+ "count": 352,
  "tags": {
-  "入管・摘発": 233,
-  "市民権": 45,
+  "入管・摘発": 232,
+  "市民権": 44,
   "無国籍": 41,
-  "子ども": 25,
+  "子ども": 26,
   "難民": 24,
   "政策・政治": 21,
   "人権・NGO": 11,
@@ -32,10 +32,10 @@
   "sabahnewstoday.net": 6,
   "MalaysiaGazette": 5,
   "Malaysiakini": 5,
-  "Saluran 122": 5,
   "Portal Berita RTM": 5,
   "Sabah News": 4,
   "Buletin TV3": 4,
+  "Saluran 122": 4,
   "Bernama": 4,
   "tvsabahnews.com": 4,
   "Harian Metro": 4,
@@ -45,7 +45,7 @@
   "Nabalu News": 3,
   "Sinar Harian": 2,
   "Warta Oriental": 2,
-  "Utusan Malaysia": 2,
+  "BusinessMirror": 2,
   "Utusan Borneo": 2,
   "PressReader": 2,
   "The Vibes": 2,
@@ -56,8 +56,8 @@
   "The Edge Malaysia": 1,
   "DayakDaily": 1,
   "Head Topics": 1,
-  "BusinessMirror": 1,
   "Inquirer.net": 1,
+  "Utusan Malaysia": 1,
   "UNHCR - The UN Refugee Agency": 1,
   "Times Kuwait": 1,
   "Borneo Bulletin": 1,
@@ -75,8 +75,7 @@
   "negrosnowdaily.com": 1,
   "MindaNews": 1,
   "Majlis Keselamatan Negara (MKN)": 1,
-  "Philstar.com": 1,
-  "Gempak": 1
+  "Philstar.com": 1
  },
  "items": [
   {
@@ -84,7 +83,7 @@
    "summary": "Economic leakages linked to Sabah’s undocumented immigrant issue are estimated at almost 10% of the state’s GDP, according to IDS Sabah CEO Datuk Dr Ramzah Dambul.",
    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPVUhrNjlOTVZNOHUzcUhQOUp4WmtDNE1jRnNuZnlLOFFkWFU1OUoteWMzazBDY01QY1Mtc1ZXeFJwdzZidVFlNjJuWjFfSWNZNEJob0RMamNadWh1N1RsUkFuZ0pnOEpJZWhiQ1dvZXdTN1dvRkt4SWotM0luVjhRbFZnMkhCU0c2bERMNksxV19sRGRsT1hSeVpHcHpiSTRPblZzc1hsc2U?oc=5",
    "source": "The Sun Malaysia",
-   "date": "2026-12-22T08:52:01Z",
+   "date": "2026-12-24T04:00:57Z",
    "lang": "en",
    "origin": "news",
    "query": "Sabah undocumented",
@@ -2418,6 +2417,38 @@
    ]
   },
   {
+   "title": "Over 1,000 Filipinos, including 122 children, deported from Sabah as crackdown intensifies",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQTUczUDFzTHdkNlFVVGEwMkJZTkpMWWlSWWgxRmVFY3RIc0pGdlVQOFUzVGhfZHFMUG1FU05vTFJJNkxsaU9YV3M3a3FLR1NVOUZfV194Nm03d08zZzRlTWpCNV9TN3gtQnYtdXV6Z25YZEFkaWlpd2VaVjFESldDYkViMjBfS01yM2ZOR3J3eHBjWmhOUXhBeFVOWktQQzd6OTVBc0Rwa2ROd3pjQkljOUxRSEZ5aHBOdGVWQzJDZ09rTFpWVEZ5Tw?oc=5",
+   "source": "BusinessMirror",
+   "date": "2026-11-02T08:00:00Z",
+   "lang": "en",
+   "origin": "news",
+   "query": "Sabah immigration detention OR deportation",
+   "id": "2b5f244bb12e",
+   "tags": [
+    "入管・摘発",
+    "子ども"
+   ],
+   "title_ja": "",
+   "summary_ja": "",
+   "first_seen": "2026-12-24T19:07:25Z",
+   "impact": 0,
+   "issues": [
+    "摘発・収容・送還"
+   ],
+   "figures": [
+    {
+     "n": 122,
+     "kind": "送還",
+     "raw": "122 children"
+    }
+   ],
+   "url_real": "https://businessmirror.com.ph/2026/11/02/over-1000-filipinos-including-122-children-deported-from-sabah-as-crackdown-intensifies/?ki-cf-botcl=1",
+   "enriched": "blocked",
+   "enriched_v": 3
+  },
+  {
    "title": "800 deportees arrive in Zamboanga from Sabah",
    "summary": "",
    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPTlRqLUJwYUVQN0FJR1BRUU9VLVlHOHBPam05NEFQSHgzSzNfeG1YelQ5RVpBSkdaZHI5OVN6eEd6NXJvSElEUXB4dVpuWV9QOW5sSUxxZWpZNy1zRjNjNE5ueUM1ampwNHpuTXUxNG42emNxaEtwZ0ppV0RDeHA3TmYtWE9TYktiM3fSAY8BQVVfeXFMTVg4d1ZXRjBxaXJBM1ZjSUR2dmowUndudXBsai0tbEZ3bkgyMFJ4WXdRR2s0LXYyTnJTTUx5Z0NBNC0yMmNVMVdQTkFfd2ROemxINjhqUWFSZVk0UWoyTkhRcU5NblVmY2RqSDlPZlVuUmdId2VZWE0yMm1wU3RjNlR6cmpRM29XZE0wT3BTZ0k?oc=5",
@@ -3905,7 +3936,7 @@
   {
    "title": "Undocumented Bajau Laut youths face exploitation in Sabah",
    "summary": "SEMPORNA: Undocumented Bajau Laut youths in Sabah face exploitation and limited employment opportunities as changes to their traditional sea-based livelihoods add to their challenges.",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOT2duOWJuLW91VUtXRklaWlY3VVctWXpXc3psdEZLZXo5eWM2cVRLcU43MG42QmRlaGY2VHdPdmtsbG9iVUVNQ3RNSjJ6TEhERDNXWTJzcHY4bnlBRFBBdk1OYjhhWVBkTjZ3VERKQXpSeGZRdE1zSnYtM2lGdVo5N0FPeU1aWmgtanJTdU00NHJMQmdnb3AwZ3IzdnA2dGhsTzZyM3gwOXRvSHdZM3lpaF91bUR6WTNNcDh3dklR0gGwAUFVX3lxTE04Ynlvb2RtZXZBWDg1TXRJY05hcEY3UFVwSEFvS0lnRGtDNHYyRHEyUy1ENE9EQ0JxeDNWQzB1Zk1DVTBsczUyRTlOSXFSRHd4WGg3TzdjdkpKNEswVGtWY3VaWkp1WkN5ZHF2MVpZRzM1UjFvakNjeWdZdjMwMEJhOGdlajdvR24zRVkyRHBVcTl3NTFGVEY0MzBfV3l6RU9oWjhybXRpQTV4Wmc3V1BW?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNbFV0U3NpMnpfR1FxSXRQZnozSGI4M3UxaGxoRlJqT09vQnZRd3hxNTU4RmNYN3R5Mk4wQzM3VExFYmd3UFluQkRTMWExcjhhdDNWYS1hdEQ0NldkREg4TEpERWRxYm9QQUR1T1dUSE9aVHJoNHQycmItUTBOY3hlLWptNjJOakkxSDNHUEYzMm1kUFhwaHZsZUUtUElyNXY4T1N6NFU0UTJKRWPSAbABQVVfeXFMTThieW9vZG1ldkFYODVNdEljTmFwRjdQVXBIQW9LSWdEa0M0djJEcTJTLUQ0T0RDQnF4M1ZDMHVmTUNVMGxzNTJFOU5JcVJEd3hYaDdPN2N2Sko0SzBUa1ZjdVpaSnVaQ3lkcXYxWllHMzVSMW9qQ2N5Z1l2MzAwQmE4Z2VqN29HbjNFWTJEcFVxOXc1MUZURjQzMF9XeXpFT2haOHJtdGlBNXhaZzdXUFY?oc=5",
    "source": "NST Online",
    "date": "2026-09-29T07:00:00Z",
    "lang": "en",
@@ -6245,7 +6276,7 @@
    "title_ja": "サバ州入国管理局（JIM）は、過密な収容施設とサバ州のフィリピン国民の死亡に関するソーシャルメディアでのウイルスの主張に関して、正式に否定を発表した。報道は、出回っている画像がジム・サバからのものではないことを明らかにしている",
    "first_seen": "2026-08-30T21:24:05Z",
    "url_real": "https://www.facebook.com/MalaysiaGazette/videos/jim-sabah-nafi-depot-tahanan-sesak-warga-filipina-mati-mgflash-katanya-semua-tah/1569617291421160/",
-   "image": "https://scontent-ord5-2.xx.fbcdn.net/v/t15.5256-10/755867915_2236356793576228_7363731188607789367_n.jpg?_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=596eb7&_nc_ohc=WrpRCcV21OcQ7kNvwGoyphD&_nc_oc=AdoycHvyZSAYsVQTCJbzVkc5LEnlSls2JVXxAVcM3zPMR7JdNC8IhjuMmxrFEGyEBgs&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&_nc_gid=5V4DJRTdNaklb-syB8H0hA&_nc_ss=79389&oh=00_AQXdauPJTTSL8qS2ImuUEMjohTesk1RwsiFL6sThKwXkPA&oe=6B32A4AD",
+   "image": "https://scontent-sea5-1.xx.fbcdn.net/v/t15.5256-10/755867915_2236356793576228_7363731188607789367_n.jpg?_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=596eb7&_nc_ohc=WrpRCcV21OcQ7kNvwESSVkU&_nc_oc=AdqDlw5ynrTNH5MhYFRw7H3CbnGStQ2xGz-YIZIKnlUwvdfDpvfv4qTPIm2ls1I9Uzo&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&_nc_gid=2yBFKykIifPn8Xf-dMN-Tg&_nc_ss=79389&oh=00_AQWdSb8vUHhCCPMKiqdWinrfZ5FHbPq-P_AzNtZAs8f8-Q&oe=6B334D6D",
    "image_alt": "405K views · 4.2K reactions | JIM Sabah Nafi Depot Tahanan Sesak, Warga Filipina Mati  #MGFlash \n\nKatanya, semua tahanan warganegara Filipina yang ditempatkan di Depot Tahanan Imigresen Sabah berada dalam keadaan baik sementara menunggu proses penghantaran pulang ke negara asal. \n\n#malaysiagazette #depottahananimigeresen | Malaysia Gazette",
    "enriched": "nobody",
    "enriched_v": 3,
@@ -7061,7 +7092,7 @@
    "first_seen": "2026-08-15T18:57:16Z",
    "url_real": "https://www.sayangsabah.com.my/2026/07/208-pati-ditahan-dalam-operasi.html",
    "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRFEWTHPCoZ0sguUSUF36nYWLuX3TFHQYIIsMvEJZMstB5y1rKqk2MPmgT5Xg52g57ivcpKY8J12k00Vg",
-   "enriched": "failed",
+   "enriched": "thin",
    "enriched_v": 3,
    "summary_ja": "",
    "impact": 0,
@@ -7762,7 +7793,7 @@
    "title_ja": "マレーシア国際人道支援機関（MHO）は政府に対し、サバ州の無国籍者専用の身分証明書を直ちに作成し、無国籍者が社会から疎外され続けることを防ぐよう要請した。",
    "first_seen": "2026-10-09T18:28:03Z",
    "url_real": "https://www.facebook.com/MalaysiaGazette/posts/pertubuhan-kemanusiaan-masyarakat-antarabangsa-malaysia-mho-menggesa-kerajaan-se/1512165217621511/",
-   "image": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.99422-6/728819957_27245781978365036_6367236425848268632_n.png?stp=dst-jpg_tt6&cstp=mx1200x1500&ctp=p600x600&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=cae128&_nc_ohc=m1OZfWw9zCYQ7kNvwGrxxAV&_nc_oc=Adrl2BK7xcxxOjdz9xu_qek51im4aEfzq2fSD7n04s2bOcM3XnisoVrGC5RoWwN1RBc&_nc_zt=14&_nc_ht=scontent-ord5-1.xx&_nc_gid=6msyEwDFQ6KU7tX6Y3FHWQ&_nc_ss=79389&oh=00_AQUamv34VK99J7vSM92PYt1P-4-AAmyWDZCoFTt4npMWLA&oe=6B32756F",
+   "image": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.99422-6/728819957_27245781978365036_6367236425848268632_n.png?stp=dst-jpg_tt6&cstp=mx1200x1500&ctp=p600x600&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=cae128&_nc_ohc=m1OZfWw9zCYQ7kNvwHO0wJJ&_nc_oc=AdohAP6ZVwflUw5sQA4zuR0FPCUeRdzrPyUpYeXqVCD2SNcUZeJobm9jv6Ddz_a4G_0&_nc_zt=14&_nc_ht=scontent-sea5-1.xx&_nc_gid=W8AVbOUsfZ4-xTlGNZw4EA&_nc_ss=79389&oh=00_AQWOjbg2Q76ZVQf8to52Ibm3rN0x6h7VOG5y-rTiIi6u8w&oe=6B33566F",
    "image_alt": "Malaysia Gazette",
    "enriched": "nobody",
    "enriched_v": 3,
@@ -8152,7 +8183,7 @@
    "title_ja": "IMM13: サバ州と未だ解決されていない50年前のスキャンダル",
    "first_seen": "2026-09-18T05:02:32Z",
    "url_real": "https://www.youtube.com/watch?si=UfEjwn6yWvQdZ5t7&v=pbftxPKPDSk&feature=youtu.be",
-   "enriched": "thin",
+   "enriched": "failed",
    "enriched_v": 3,
    "summary_ja2": "YouTube でお気に入りの動画や音楽を楽しみ、オリジナルのコンテンツをアップロードして友だちや家族、世界中の人たちと共有しましょう。",
    "summary_ja": "YouTube でお気に入りの動画や音楽を楽しみ、オリジナルのコンテンツをアップロードして友だちや家族、世界中の人たちと共有しましょう。",
@@ -9732,7 +9763,7 @@
   {
    "title": "MHO backs MyKAS card for stateless people to address documentation crisis",
    "summary": "KUALA LUMPUR: A humanitarian organisation has called on the Home Ministry to extend the MyKAS temporary resident identity card to stateless to address a long-running documentation crisis that poses risks to both the affected individuals and national security.",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQS1E1bGZlZmlwRmd0dmdXVHdVSnUyaVRRanljYXJJRkJ4dE1lcUQyREZEZkJSNTN6eXFnUHlxSE1FdTNQLWdybk9ROEFKOFBIYnF0dFZUc1Z6Z3Radlh5ODRtVkNobXFNWkM5Y1BhVkdrX3VsaGVvbFJPZlFyaEFFbDhiZVpXSzk1OWlzb2Q4aW1GUmF4S2RIelJZT3BldDNRZksxWFRrVV9BTXhrMHJWZ0J3dVVaRnJNZGRBaGJKeWd5WEdXR2xUUmlmd9IBvgFBVV95cUxQT2pXTm5PZlI1Z0FTaUZiRmVCaVUyLUNHUHFaS0tIclRaLWk4WXlMNkJWQkRjS01NZVEyblZETmFzUmE4RFozNnFaeUFtY05TeGZES0dZTDFLR2lJLVZEWHdtWFFjTlB4eGpYdkRsV0ZrS2xGNFdHQ25LOTJZMEJhRDhGdTZ1X1U1Rmdxa1BubmNwd1dLcHB0M0c3aXNUVUpJZzU4cGh6Vk43eW8tOXZEU2NDcmNoZHFabUFXMktn?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPV1ZZZnRRZzBzbGFyOWliLUxoZUZUb0JFOGhrcW45TFhHS094MENGUmd1aGFGRHA5UENMbjcwQlp2NUN4czdidzc0RFpFRzQ1SmhsSENHdUdYTVZ0TDdWNnl0NllfZjNTUUNOcVFyNkJfdnhoaG16aE1rNkhqQ3h5YUFEVkpxYVpGYWJRTjFwY2YxdDBlWVhCR290WXIyZTZpSmtCTGliMElRcVFyT2h5ZEhMeXJRU09N0gG-AUFVX3lxTFBPaldObk9mUjVnQVNpRmJGZUJpVTItQ0dQcVpLS0hyVFotaThZeUw2QlZCRGNLTU1lUTJuVkROYXNSYThEWjM2cVp5QW1jTlN4ZkRLR1lMMUtHaUktVkRYd21YUWNOUHh4alh2RGxXRmtLbEY0V0dDbks5MlkwQmFEOEZ1NnVfVTVGZ3FrUG5uY3B3V0twcHQzRzdpc1RVSklnNThwaHpWTjd5by05dkRTY0NyY2hkcVptQVcyS2c?oc=5",
    "source": "NST Online",
    "date": "2026-05-06T07:00:00Z",
    "lang": "en",
@@ -9765,7 +9796,7 @@
   {
    "title": "MHO gesa syarat MyKas untuk kumpulan 'stateless' di Sabah dilonggarkan, diurus KDN dan JPN",
    "summary": "KUALA LUMPUR: Kerajaan digesa melonggarkan syarat permohonan Kad Pengenalan Pemastautin Sementara atau MyKas bagi membolehkan golongan ‘stateless’ (tanpa negara) terutama di Sabah mendapat dokumen pengenalan diri atas dasar kemanusiaan.",
-   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPc3RXc3lBZnZjY2M5MVEzWmxhbE1iUkZNRDNNUFV5Z2JPOFVnaHNjd3laTng4QWZqZlFxVloxel9DM0RkMVlpMWtLbzNvcVlGS1F2QTdnenZfbDlscGNnbnp5LTVaaE5CeGxteGtNRGVhYTFCd2lyTUZMdmVtTkItb0RiVUg4RnN5cGNCbWdWOTJYSGZ4N3dWVkFObUFNaTZnZXhzT3NZeURSaEFnQmlEUUxUbjhSMDAyLUZ6TUxqeXhzR0I1dE82cGYwZXdmY0J4QzNlcmRmUW_SAcsBQVVfeXFMTlhNdDZ1UzRYc3JZLUZUTVBwTW9XX2J1Y1c4RDBTZ0pKTm93TEJncVNaMUxQdG9yR2tCVEtULVV6TVg4ZFZnQUpfbm5xVHp5bTNITGFZVWE4Rk1KNm5WYl8yVnBlRHRzMTM5cW5OZGJDQVdqMTlYQmE4ZzBHc1ZYNGpJU1ZEYXBWeE9ZdlM5XzMyOGM5cWNSZExkNGlUcm9CZEJueHBkWkQ3ZVVfY3dtSUpJWHlYUGlRWkxJdDh5eDVwUmpsamxOT3Y3aVk?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOODFscjNUeU5lVjJUZGg5U2VTZFJyRGhTRmJ0elVJTk42WG1TemczdS1Obm5JV2I1ZF82cTBBU1BpX0s5NEFwZjBramw3V3Bqc01JbXk2T2lseERjSmt4a2RpaEtnWjB1dFdmWm1xcWZLb0MwdEJWaVFHWExjTG9NR3htaEhLVmxtNFlReENwTFNfX0c2MFAzbE05QWV6MDVWVzFBRGd3TEFjRkJtQWExUlRtLUNnWUFTbldvN2xuNTMtOTFtT3fSAcsBQVVfeXFMTlhNdDZ1UzRYc3JZLUZUTVBwTW9XX2J1Y1c4RDBTZ0pKTm93TEJncVNaMUxQdG9yR2tCVEtULVV6TVg4ZFZnQUpfbm5xVHp5bTNITGFZVWE4Rk1KNm5WYl8yVnBlRHRzMTM5cW5OZGJDQVdqMTlYQmE4ZzBHc1ZYNGpJU1ZEYXBWeE9ZdlM5XzMyOGM5cWNSZExkNGlUcm9CZEJueHBkWkQ3ZVVfY3dtSUpJWHlYUGlRWkxJdDh5eDVwUmpsamxOT3Y3aVk?oc=5",
    "source": "Berita Harian",
    "date": "2026-05-05T07:00:00Z",
    "lang": "ms",
@@ -10912,11 +10943,11 @@
    "date": "2026-03-31T07:00:00Z",
    "lang": "en",
    "origin": "news",
-   "query": "\"Bajau Laut\"",
+   "query": "Sabah stateless",
    "id": "f97cc4562358",
    "tags": [
-    "無国籍",
-    "バジャウ"
+    "バジャウ",
+    "無国籍"
    ],
    "title_ja": "無国籍バジャウ・ラウト4人が起訴、3人が保釈",
    "first_seen": "2026-08-09T01:55:15Z",
@@ -12997,99 +13028,7 @@
     "医療アクセス"
    ],
    "figures": []
-  },
-  {
-   "title": "\"It's A Bad Image Untuk Sabah\" - Azharina Harap PRN Sabah Bawa Perubahan, Minta Basmi Masalah PATI, Dadah & Kebersihan",
-   "summary": "Penyanyi kelahiran Sabah, Azharina tampil menjelaskan kenyataannya yang tular baru-baru ini mengenai tindakan pertama yang akan dilakukan sekiranya memegang…",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxObENVSXlQUVJPWDRKM2JMRUxocXpDbmxUQWY2RmdlZ0dwWkNwdXItUi1PZEd1X1FYMTRJZk1MTEdXV2hkTHpuUk1lOEQwbGhqbEdyLWhYWTM2MG44VUdZX3ppYktBM3hCazJOeHhZLXlVaE95NmF3SW9YOF84TVlrYnZRMlUtRXNQM2xRUHdOcFYxN29JaHdDMzY3MlB3T0ZkSmdZMWp1NzJyQVl2N05nSGJnTzY1Zw?oc=5",
-   "source": "Gempak",
-   "date": "2025-11-19T08:00:00Z",
-   "lang": "ms",
-   "origin": "news",
-   "query": "Sabah PATI",
-   "id": "d11891ca641e",
-   "tags": [
-    "入管・摘発"
-   ],
-   "title_ja": "「サバ州にとって悪いイメージだ」 - アズハリナさんはサバ州PRNが変化をもたらすことを望み、PATI、薬物、衛生問題の根絶を求める",
-   "first_seen": "2026-08-09T01:55:15Z",
-   "url_real": "https://gempak.com/its-bad-image-untuk-sabah-azharina-harap-prn-sabah-bawa-perubahan-minta-basmi-masalah-pati-dadah",
-   "image": "https://d3lmgsai2rsy7d.cloudfront.net/gempak/media/uploads/image/2025-11/Astro_Gempak_azharina_sabah.jpg",
-   "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSYJMnmZcVSN_UmTLS2_bB6xRHjm0_8M-X1gmdGHZqeq_Hl6eUHJoLbxJA6I2oEhwz0LA",
-   "site_name": "Gempak",
-   "enriched": "ok",
-   "enriched_v": 3,
-   "body": "“Pada masa itu saya ditanya, kalau saya jadi menteri, apa yang saya nak buat dulu? Siapa yang kenal saya pasti tahu saya seorang yang lantang.\n\n“Saya Sabahan. Pertama sekali saya nak bersihkan dan basmi pendatang asing tanpa izin yang ada banyak di Sabah. Siapa yang pernah pergi Sabah mesti tahu... berlambak dekat tepi jalan, minta sedekah, ketuk tingkap. It’s a very bad image untuk orang Sabah,” ujarnya kepada Gempak.\n\nAzharina ditemui pada majlis pelancaran single terbaharunya bersama penyanyi Singapura, Nana Karia berjudul Biar Gambar Bicara di Kuala Lumpur pada Isnin.\n\nKatanya lagi, isu itu bukan perkara baharu dan sering tular di platform media sosial.\n\n“Kita nampak masalah sosial di Sabah seperti penagihan dadah dan hisap gam secara terbuka.\n\n“Selain itu isu kebersihan dan masalah utiliti seperti elektrik dan air yang tak pernah habis,” katanya lagi.\n\nAzharina menegaskan jawapannya tidak mewakili mana-mana pihak, tetapi lahir daripada rasa prihatin sebagai rakyat Sabah.\n\n“Kita sebagai orang muda nak perubahan. Saya cakap bukan sebagai wakil rakyat, saya tak layak. Saya cakap sebagai anak Sabah yang mengharapkan perubahan.\n\n“Saya harap calon yang buat kerja akan memimpin ambil teguran ini sebagai satu hal yang positif dan memajukan negeri Sabah,\" tambahnya.\n\nAzharina menambah, pembangunan negeri tidak boleh dinilai hanya pada kemunculan pusat komersial atau kemudahan bandar semata-mata.\n\n“Saya nak tengok perubahan dari segi sosial... masalah sampah, pendatang asing tanpa izin, penipuan dan sebagainya. It’s a very bad thing.\n\n\"Kita Sabahan bangga dengan negeri kita dan kita ada banyak resources. Tapi kenapa rakyat kita antara tiga negeri termiskin di Malaysia?\n\n“Saya cuma mengharapkan perubahan yang bagus untuk negeri saya. Itu saja,\" ujarnya.\n\nAzharina dalam satu temubual sebelum ini berharap rakyat Sabah membuat keputusan yang betul pada PRN dengan memilih parti dan pemimpin yang diyakini mampu membawa perubahan kepada negeri berkenaan.",
-   "body_ja": "「当時、大臣になったらまず何をするかと聞かれました。私を知っている人なら誰でも、私がうるさい人間であることは知っているでしょう。\n\n「私はサバハン出身です。まずはサバ州にたくさんいる不法移民を一掃して撲滅したいと思っています。サバ州に行ったことがある人なら誰でも知っているはずです...道端で徘徊し、施しを求め、窓をノックします。それはサバハンにとって非常に悪いイメージだ」と彼はゲンパックに語った。\n\nアズハリナは月曜日、クアラルンプールでシンガポール人歌手ナナ・カリアとの最新シングル「Biar Gambar Bicara」の発表会に出席したところを目撃された。\n\n同氏はまた、この問題は新しいものではなく、ソーシャルメディアプラットフォームで急速に広まることが多いとも述べた。\n\n「私たちはサバ州で薬物中毒やガムの喫煙などの社会問題を公然と見ています。\n\n「それとは別に、衛生上の問題や、尽きることのない電気や水などの公共施設の問題もあります」と彼は付け加えた。\n\nアズハリナさんは、自分の回答はいかなる政党をも代表するものではなく、サバハンとしての懸念から生まれたものであると主張した。\n\n「私たち若者は変化を望んでいます。私は国民の代表として話しているのではありませんし、資格もありません。私は変化を望むサバ州の子供として話しています。」\n\n「この警告を前向きに受け止め、サバ州を前進させるために、活動に携わる候補者が率先して行動してくれることを願っている」と同氏は付け加えた。\n\nアズハリナ氏は、国家の発展は商業センターや都市施設の外観だけで判断することはできないと付け加えた。\n\n「私は社会的な観点から変化を見ていきたいと思っています...ゴミ問題、不法移民、詐欺など。これは非常に悪いことです。\n\n「私たちサバハン人は自分たちの州を誇りに思っており、多くの資源を持っています。しかし、なぜ我が国の国民はマレーシアで最も貧しい3つの州の中に入るのでしょうか?\n\n「私はただ祖国に良い変化が訪れることを願っています。それだけです」と彼は言った。\n\nアズハリナ氏は以前のインタビューで、サバ州の人々が州に変化をもたらすことができると信じられる政党や指導者を選び、PRNで正しい決定を下すことを望んでいた。",
-   "summary_ja2": "「当時、大臣になったらまず何をするかと聞かれました。アズハリナさんは、自分の回答はいかなる政党をも代表するものではなく、サバハンとしての懸念から生まれたものであると主張した。「私は社会的な観点から変化を見ていきたいと思っています...ゴミ問題、不法移民、詐欺など。",
-   "summary_ja": "サバ州生まれの歌手、アズハリナは、最近話題になった、もし自分がもし…",
-   "impact": 0,
-   "issues": [],
-   "figures": []
-  },
-  {
-   "title": "Rezeki di kaki lima, lumrah hidup pemegang dokumen IMM13",
-   "summary": "KUNAK, 19 Nov: Di kaki lima sebuah kedai emas di pekan Kunak, kelihatan seorang lelaki tekun menunduk di hadapan meja kecil beralaskan papan lapis. Dengan tangan yang cekap, dia memotong, membentuk dan membaiki barangan emas milik pelanggan.",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPTUxWOG9LS1I1QTR2SHFxSTQ5WEpFWU0tUE1IOGp3OERUSnNENkV3VzhNaW5OemdjWGZSSnJ4dU5zcG4wLVQzdjZ1ajJ4bUwxLUVHeVNEaDl6ZE9NUDJHU3lWaFVVTTZ5ZjB4NXhkcU1CWDBNYTJHZHdmYlpoVGF3dFdkbUJFNzZoTmZwN3Z4dkoyRHpmV05v?oc=5",
-   "source": "Saluran 122",
-   "date": "2025-11-19T08:00:00Z",
-   "lang": "ms",
-   "origin": "news",
-   "query": "MyKAS OR IMM13 Sabah",
-   "id": "ae36b6884d66",
-   "tags": [
-    "市民権"
-   ],
-   "title_ja": "IMM13 文書保持者にとって、路上での食事は通常の生活です",
-   "first_seen": "2026-08-09T01:55:15Z",
-   "url_real": "https://www.tvsarawak.my/2025/11/19/rezeki-di-kaki-lima-lumrah-hidup-pemegang-dokumen-imm13/",
-   "image": "https://s3.tvstv.my/wp-content/uploads/2025/11/WATERMARK-TVS-DO-NOT-DELETE-2025-11-19T153325.073.png",
-   "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSEi8cXjHKuPm31cBV8Uq1fttxSpzHY_Ig9tlyGL-L-B7b2qKluH1KoGwM69bmSB5T3OA",
-   "site_name": "TVS",
-   "enriched": "ok",
-   "enriched_v": 3,
-   "body": "KUNAK, 19 Nov: Di kaki lima sebuah kedai emas di pekan Kunak, kelihatan seorang lelaki tekun menunduk di hadapan meja kecil beralaskan papan lapis. Dengan tangan yang cekap, dia memotong, membentuk dan membaiki barangan emas milik pelanggan.\n\nLelaki itu ialah Ali Kolumbus, 40, bapa kepada tujuh orang anak. Anak sulung berusia 22 tahun dan sudah berkeluarga, manakala si bongsu baru berusia tiga tahun.\n\nAli menjalankan kerja pertukangannya di bahagian belakang kedai emas tersebut. Dia hanya menumpang ruang itu tanpa sewa, tanpa kontrak, hanya berbekalkan kepercayaan pemilik kedai yang mengenalinya sejak lama.\n\n“Kalau ada pelanggan, adalah rezeki. Kalau tidak, saya tunggu saja,” katanya sambil tersenyum.\n\nPendapatannya tidak menentu sekitar RM30 sehari, kadang-kadang mencecah RM60 jika ramai pelanggan mencari khidmatnya.\n\nBelajar dari ayah, bermula dari kosong\n\nAli mula berkecimpung dalam dunia pertukangan emas sejak sedekad lalu, selepas mempelajari kemahiran itu daripada bapanya.\n\nSebelum itu, hidupnya bergantung pada kerja ladang sawit dengan upah RM25 sehari, itu pun bergantung pada nasib dan cuaca.\n\n“Kontrak tak sambung… ramai orang berebut kerja. Bila tak ada pilihan, saya ikut kemahiran yang ayah ajar,” jelasnya.\n\nKerja sebagai tukang potong emas membolehkannya berada dekat dengan keluarga, sesuatu yang amat dihargainya.\n\nBergelar tukang potong emas, Ali tidak memerlukan modal yang besar kerana alatan yang digunakan adalah alatan lama dan berunsurkan besi.\n\n“Saya hanya perlu membeli petrol untuk menyalakan alatan kimpalan dan wap tersebut digunakan untuk membakar emas,” jelasnya yang turun terkesan dengan kenaikan harga minyak.\n\nNamun di sebalik senyumannya, Ali memikul beban besar… seluruh keluarganya tidak mempunyai dokumen warganegara yang sah. Mereka hanya memiliki dokumen IMM13, menyebabkan banyak pintu rezeki tertutup.\n\nDokumen IMM13 ialah dokumen yang dikeluarkan oleh Jabatan Imigresen Malaysia kepada warga Filipina yang melarikan diri ke Sabah pada tahun 1970-an akibat krisis politik di selatan Filipina.\n\n“Kalau ada dokumen, saya boleh kerja tetap. Anak-anak pun boleh belajar macam orang lain,” katanya.\n\nDisebabkan status itu, beberapa anaknya tercicir dalam pendidikan, manakala peluang pekerjaan tetap untuk Ali hampir mustahil.\n\nEkonomi keluarga pula ibarat kais pagi makan pagi, kais petang makan petang.\n\nWalaupun hidup dalam ketidakpastian sejak bertahun-tahun, Ali tidak pernah berhenti berusaha. Setiap hari dia membuka meja kecilnya seawal pagi dan pulang menjelang senja, berharap rezeki hari itu cukup untuk membeli beras dan susu anak bongsunya.\n\n“Kami cuma ikut arus. Apa yang boleh buat, kami buat. Yang lain… pasrah saja,” ujarnya.\n\nBagi Ali, masa depan mungkin kabur, pilihan raya bersilih ganti pemimpin, tetapi selagi tangannya mampu memegang alat pemotong emas, dia akan terus bekerja demi keluarganya. – TVS",
-   "body_ja": "クナック、11月19日：クナックの町にある金店の歩道で、ベニヤ板の台が付いた小さなテーブルの前で、熱心にお辞儀をする男性の姿が見られる。彼は器用な手で、顧客の所有する金製品を切断、成形、修理します。\n\nその男性はアリ・コロンバスさん（40）で、7人の子供の父親だ。長男は22歳ですでに結婚していますが、末っ子はまだ3歳です。\n\nアリは金店の裏で大工仕事をしています。彼は、昔から知っている店主の信頼だけを武器に、家賃なし、契約なしでそのスペースに乗り込んだ。\n\n「お客さんが来てくれれば幸いです。居なかったら待つだけです」と笑顔で語った。\n\n彼の収入は 1 日あたり RM30 程度で不確実ですが、多くの顧客が彼のサービスを求める場合は RM60 に達することもあります。\n\n父から学び、ゼロから始める\n\nアリは、父親から技術を学んだ後、10年前に金細工の世界に手を出し始めました。\n\nそれ以前は、彼の生活はアブラヤシ農園で 1 日 RM25 の賃金で働くことに依存していましたが、それは運と天候にも左右されました。\n\n「契約は続かない…多くの人が仕事を求めて戦っている。選択の余地がないときは、父が教えてくれたスキルに従っている」と彼は説明した。\n\n金細工師として働くことで家族と親しくなれることを、彼はとても感謝していました。\n\n金のカッターと呼ばれるアリは、使用する道具が古く鉄製であるため、大きな資金を必要としません。\n\n「溶接装置に点火するためにガソリンを購入するだけで済みます。蒸気は金を燃やすために使用されます」と、石油価格の上昇の影響を受けたと彼は説明した。\n\nしかし、アリさんは笑顔の裏で大きな重荷を背負っています…彼の家族全員が有効な市民権書類を持っていません。彼らは IMM13 文書しか持っていないため、食料の多くの扉が閉ざされています。\n\nIMM13文書は、1970年代にフィリピン南部の政治危機を理由にサバ州に逃れたフィリピン人に対してマレーシア移民局が発行した文書である。\n\n「書類があれば定期的に仕事ができる。子どもたちも他の人たちと同じように勉強できる」と彼は言う。\n\nそのような状況のため、彼の子供たちの何人かは教育を中退したが、アリにとって定職に就く機会はほとんど不可能だった。\n\n家族の経済は、朝の朝食のお金、夕方の夕食のお金のようなものです。\n\n長年にわたり不安の中で暮らしてきたにもかかわらず、アリは決して努力をやめなかった。彼は毎日早朝に小さな机を開き、日没までに帰宅し、その日の糧で末っ子に米と牛乳を買うのに十分であることを願っています。\n\n「僕らは流れに身を任せるだけだ。やれることはやる。あとは…諦めるだけだ」と彼は言った。\n\nアリにとって、将来は不透明かもしれない。選挙は指導者と交代するが、手が金切り機を握ることができる限り、彼は家族のために働き続けるだろう。 – TVS",
-   "summary_ja2": "クナック、11月19日：クナックの町にある金店の歩道で、ベニヤ板の台が付いた小さなテーブルの前で、熱心にお辞儀をする男性の姿が見られる。その男性はアリ・コロンバスさん（40）で、7人の子供の父親だ。IMM13文書は、1970年代にフィリピン南部の政治危機を理由にサバ州に逃れたフィリピン人に対してマレーシア移民局が発行した文書である。",
-   "summary_ja": "クナック、11月19日：クナックの町にある金店の歩道で、ベニヤ板の台が付いた小さなテーブルの前で、熱心にお辞儀をする男性の姿が見える。彼は器用な手で、顧客の所有する金製品を切断、成形、修理します。",
-   "impact": 3,
-   "issues": [
-    "身分証・在留資格",
-    "摘発・収容・送還",
-    "教育アクセス",
-    "労働・雇用"
-   ],
-   "figures": []
-  },
-  {
-   "title": "Calon PRN kena tahu tanggungjawab, tanggani isu PATI di Sabah – Azharina",
-   "summary": "Calon PRN kena tahu tanggungjawab, tanggani isu PATI di Sabah - Azharina",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPM1gwdzlXUTl3RXJUVjgzQldlRVBEdzFUOXo2M0hEX1YyZXp6b2trakJpUnlLRFpuUzZKVzNiaG9WbEc5RTlPLXI5azFaSE0xMjR2SW1QQWRrWHpkZ2k2d1hzdFViUDNndnBaZzJHQkYwb1ltbloteXdGNU0zeEhLSm00MW5nME1XV2EwVjBhazRzYlNqd05iQ0I4MTYyM1k5NTRCWnlLbTFZLU5neWFYbWktRTh5c1VR?oc=5",
-   "source": "Utusan Malaysia",
-   "date": "2025-11-19T08:00:00Z",
-   "lang": "ms",
-   "origin": "news",
-   "query": "Sabah PATI",
-   "id": "abefa049d769",
-   "tags": [
-    "入管・摘発"
-   ],
-   "title_ja": "PRN候補者は自らの責任を理解し、サバ州のPATI問題に対処しなければならない - アズハリナ",
-   "first_seen": "2026-08-09T01:55:15Z",
-   "url_real": "https://www.utusan.com.my/gaya/hiburan/2025/11/calon-prn-kena-tahu-tanggungjawab-tanggani-isu-pati-di-sabah-azharina/",
-   "image": "https://www.utusan.com.my/wp-content/uploads/2025/11/IMG_2026.jpeg",
-   "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTqOOsgknBqMNmrJf59Egv5H_u5KTj6nMSYBqrqKExD3dFeqBf8YHifB4HICspFny0a4w",
-   "site_name": "Utusan Malaysia",
-   "enriched": "ok",
-   "enriched_v": 3,
-   "body": "KUALA LUMPUR : Penyanyi, Azharina Azhar berharap kepimpinan yang dipilih rakyat mampu membawa pembangunan lebih baik serta menyelesaikan isu sosial yang membelenggu negeri itu.\n\nIa terutama apabila menjelangnya Pilihan Raya Negeri (PRN) Sabah ke-17 pada 29 November ini.\n\nAzharina, 40, berkata, proses demokrasi kali ini wajar dimanfaatkan sepenuhnya oleh rakyat Sabah untuk memilih kepimpinan berkaliber yang mampu membawa perubahan menyeluruh kepada negeri berkenaan.\n\n“Sebagai anak jati Sabah, saya sentiasa mengharapkan perubahan. Harapan saya agar calon yang dipilih benar-benar tahu menjalankan tanggungjawab dan membawa pembangunan nyata.\n\n“Pembangunan bukan sekadar pusat beli-belah atau parkir baharu, tetapi juga peningkatan taraf sosial rakyat,” katanya.\n\nSelain itu, penyanyi lagu Elegi Sepi itu turut menzahirkan kebimbangan terhadap isu Pendatang Asing Tanpa Izin (PATI) serta kegiatan meminta sedekah di jalanan yang menurutnya menjejaskan imej Sabah sebagai destinasi pelancongan utama.\n\n“Masalah PATI memang ketara di Sabah. Ada yang meminta sedekah di tepi jalan, mengetuk tingkap kereta. Situasi ini memberi gambaran kurang baik, bukan sahaja kepada rakyat tempatan, malah pelancong,” ujarnya.\n\nMengulas lanjut, Azharina berkata isu bekalan air dan elektrik yang berlarutan juga terus membebankan rakyat dan perlu ditangani secara tuntas oleh pihak berwajib.\n\nAzharina berkata demikian ketika ditemui pada sidang media pelancaran lagu terbaharunya berjudul Biar Gambar Bicara, duet bersama Nana Karia, di ibu negara, kelmarin.\n\nDalam pada itu, Azharina menyentuh paradoks ekonomi yang membelenggu Sabah, apabila negeri yang kaya dengan hasil sumber alam itu masih berada dalam kelompok negeri termiskin di negara ini.\n\n“Kami rakyat Sabah sangat bangga dengan negeri dan negara. Sebab itu saya berharap pemimpin yang memerintah atau bakal memerintah memberi perhatian kepada isu sosial ini.\n\n“Kita ada banyak sumber, tetapi mengapa rakyat masih termasuk antara tiga negeri termiskin? Ini sepatutnya menjadi titik untuk kita berhenti melihat masalah hanya di permukaan,” katanya.\n\nMenurut Azharina, tegurannya bukan berniat politik, sebaliknya lahir daripada rasa cinta kepada negeri sendiri.\n\n“Saya hanya mahu melihat perubahan yang baik untuk Sabah. Tiada niat lain. Saya cuma mahu yang terbaik untuk negeri saya,” katanya.",
-   "body_ja": "クアラルンプール : 歌手のアズハリナ・アズハルさんは、国民に選ばれた指導者がより良い発展をもたらし、州を悩ませている社会問題を解決できることを望んでいる。\n\n第17回サバ州選挙（PRN）が11月29日に近づいているときは特にそうだ。\n\n40歳のアズハリナ氏は、サバ州の人々は今回の民主的プロセスを最大限に活用して、州に包括的な変化をもたらすことができる才能ある指導者を選出すべきだと述べた。\n\n「サバ州出身として、私は常に変化を望んでいます。私の願いは、選ばれた候補者が自分の責任を果たし、真の発展をもたらす方法を本当に知っていることです。\n\n「開発は単なるショッピングセンターや新しい駐車場ではなく、人々の社会水準の向上でもある」と同氏は語った。\n\nさらに、エレギ・セピの歌手は、不法移民（PATI）の問題や、主要な観光地としてのサバ州のイメージに影響を与えていると述べ、路上で施しを求める活動についても懸念を表明した。\n\n「サバ州ではPATIの問題が深刻だ。道端で車の窓をたたきながら施しを乞う人もいる。この状況は地元住民だけでなく観光客にも悪い印象を与える」と語った。\n\nアズハリナ氏はさらにコメントし、現在進行中の水と電気の供給問題も引き続き国民に負担をかけており、当局が徹底的に対処する必要があると述べた。\n\nアズハリナさんは昨日、ナナ・カリアとのデュエット曲「Biar Gambar Bicara」というタイトルの最新曲を首都で発売する記者会見に出席した際にこう語った。\n\nその一方で、アズハリナ氏は、天然資源が豊富なサバ州が依然として国内で最も貧しい州の一つであるにもかかわらず、サバ州を悩ませている経済的矛盾について触れた。\n\n「私たちサバハンは州と国をとても誇りに思っています。だからこそ、統治する、あるいは統治するであろう指導者たちにこの社会問題に注意を払ってほしいと願っています。」\n\n「私たちには多くの資源があるのに、なぜ人々は依然として最も貧しい3つの州に入っているのでしょうか?これが私たちが問題を表面だけで見るのをやめるポイントになるはずです」と彼は語った。\n\nアズハリナさんによると、彼女の発言は政治的動機によるものではなく、自国への愛から生まれたものだという。\n\n「私はサバ州に良い変化が訪れることを望んでいます。それ以外の意図はありません。私は自分の州にとって最善のことを望むだけだ」と彼は語った。",
-   "summary_ja2": "クアラルンプール : 歌手のアズハリナ・アズハルさんは、国民に選ばれた指導者がより良い発展をもたらし、州を悩ませている社会問題を解決できることを望んでいる。40歳のアズハリナ氏は、サバ州の人々は今回の民主的プロセスを最大限に活用して、州に包括的な変化をもたらすことができる才能ある指導者を選出すべきだと述べた。",
-   "summary_ja": "PRN候補者は自らの責任を理解し、サバ州のPATI問題に対処しなければならない - アズハリナ",
-   "impact": 1,
-   "issues": [],
-   "figures": []
   }
  ],
- "enriched_at": "2026-12-24T06:38:29Z"
+ "enriched_at": "2026-12-24T19:13:16Z"
 }
