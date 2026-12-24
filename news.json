@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-23T23:24:36Z",
- "count": 355,
+ "updated": "2026-12-24T06:35:41Z",
+ "count": 354,
  "tags": {
-  "入管・摘発": 234,
+  "入管・摘発": 233,
   "市民権": 45,
   "無国籍": 41,
-  "子ども": 26,
+  "子ども": 25,
   "難民": 24,
   "政策・政治": 21,
   "人権・NGO": 11,
@@ -45,18 +45,18 @@
   "Nabalu News": 3,
   "Sinar Harian": 2,
   "Warta Oriental": 2,
-  "BusinessMirror": 2,
   "Utusan Malaysia": 2,
   "Utusan Borneo": 2,
   "PressReader": 2,
   "The Vibes": 2,
-  "Aliran": 1,
+  "aliran.com": 1,
   "Newswav": 1,
   "CILISOS": 1,
   "Yahoo": 1,
   "The Edge Malaysia": 1,
   "DayakDaily": 1,
   "Head Topics": 1,
+  "BusinessMirror": 1,
   "Inquirer.net": 1,
   "UNHCR - The UN Refugee Agency": 1,
   "Times Kuwait": 1,
@@ -80,10 +80,37 @@
  },
  "items": [
   {
+   "title": "Sabah’s undocumented immigrant issue linked to economic leakages nearing 10% of GDP",
+   "summary": "Economic leakages linked to Sabah’s undocumented immigrant issue are estimated at almost 10% of the state’s GDP, according to IDS Sabah CEO Datuk Dr Ramzah Dambul.",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPVUhrNjlOTVZNOHUzcUhQOUp4WmtDNE1jRnNuZnlLOFFkWFU1OUoteWMzazBDY01QY1Mtc1ZXeFJwdzZidVFlNjJuWjFfSWNZNEJob0RMamNadWh1N1RsUkFuZ0pnOEpJZWhiQ1dvZXdTN1dvRkt4SWotM0luVjhRbFZnMkhCU0c2bERMNksxV19sRGRsT1hSeVpHcHpiSTRPblZzc1hsc2U?oc=5",
+   "source": "The Sun Malaysia",
+   "date": "2026-12-22T08:52:01Z",
+   "lang": "en",
+   "origin": "news",
+   "query": "Sabah undocumented",
+   "id": "9ba20a30132e",
+   "tags": [],
+   "title_ja": "サバ州の不法移民問題はGDPの10％近くの経済漏洩と関連している",
+   "first_seen": "2026-12-07T08:47:46Z",
+   "url_real": "https://thesun.my/news/sabahs-undocumented-immigrant-issue-linked-to-economic-leakages-nearing-10-of-gdp/",
+   "image": "https://cms.thesun.my/wp-content/uploads/2026/12/Global-Chinese-Economic-and-Technology-Summit-the-sun-photo.webp",
+   "image_alt": "Sabah’s undocumented immigrant issue linked to economic leakages nearing 10% of GDP",
+   "site_name": "The Sun Malaysia",
+   "enriched": "ok",
+   "enriched_v": 3,
+   "body": "According to the Department of Statistics Malaysia’s current population estimates, Sabah had approximately 1.03 million non-citizen residents in 2026, although the figure covers the wider non-citizen population and does not refer exclusively to undocumented immigrants.\n\nMeanwhile, Ramzah identified political instability as another impediment to Sabah’s development, citing the state’s frequent changes in administration compared with neighbouring Sarawak.\n\nHe said the growing proportion of undecided voters in Sabah could increase the likelihood of further changes in government, making it imperative to safeguard the continuity of long-term development policies.\n\n“Previously, probably over the last 10 years, it was only 10% to 15%, but now, for Sabah, it is 50%.\n\n“We have undecided voters, so the risk of changes in government is already there.\n\n“At the moment, I think our planning and policies are already in place, but the problem is that every time we have a change in government, we have to change everything.\n\n“So, we have to redo it all over again,” he said.\n\nRamzah stressed that political stability should not necessarily mean retaining the same administration indefinitely, but rather establishing institutional safeguards to prevent disruptions to development planning.\n\n“One of the ways we need to do this is to institutionalise everything. Whatever our planning is, we have to institutionalise it so that it will be much harder to change.”\n\nThe 18th GCET, hosted by the Sabah government under the theme “Sabah at the China-Asean Crossroads: Advancing Connectivity, Investment and Shared Growth”, brings together policymakers, business leaders, investors and academics to strengthen regional trade, investment and technological cooperation.\n\nAlso present were Institute of Strategic Analysis and Policy Research chairman Datuk Dr Pamela Yong, Pacific Research Center of Malaysia principal adviser Dr Oh Ei Sun, Hong Kong Economic and Trade Office in Kuala Lumpur director Owin Fung and Zhenghe International Cooperation Organization director-general Sun Zhiguo.\n\nThe session was moderated by KSI Strategic Institute for Asia Pacific deputy chairman Datuk Seri Mohd Iqbal Rawther.\n\nThe summit’s opening session also featured World Business Chamber co-chairman Tan Sri Lim Hock San and China Development Institute chairman Prof Dr Fan Gang, with Tan Sri Michael Yeoh serving as the summit’s organising chairman.",
+   "body_ja": "マレーシア統計局の現在の人口推計によると、サバ州には2026年時点で約103万人の非国民が居住しているが、この数字はより広範な非国民人口をカバーしており、不法移民のみを指すものではない。\n\n一方、ラムザ首相は、隣国のサラワク州と比べて同州の頻繁な政権交代を引き合いに出し、政情不安がサバ州の発展のもう一つの障害であると指摘した。\n\n同氏は、サバ州で有権者が未定の割合が増加していることで政権交代の可能性が高まる可能性があり、長期的な開発政策の継続性を守ることが不可欠だと述べた。\n\n「以前は、おそらく過去 10 年間では、その割合はわずか 10% から 15% でしたが、現在ではサバ州では 50% です。\n\n「私たちには有権者がまだ決まっていないため、政権交代のリスクはすでに存在しています。\n\n「現時点では、私たちの計画と政策はすでに整っていると思いますが、問題は、政権が交代するたびにすべてを変更しなければならないことです。\n\n「だから、もう一度最初からやり直さなければいけないんです」と彼は言った。\n\nラムザ氏は、政治的安定とは必ずしも同じ政権を無期限に維持することを意味するものではなく、むしろ開発計画への混乱を防ぐための制度的安全策を確立することを意味すると強調した。\n\n「これを行うために必要な方法の 1 つは、すべてを制度化することです。私たちの計画が何であれ、それを変更するのがはるかに困難になるように、それを制度化する必要があります。」\n\n第18回GCETは、「中国とアセアンの岐路に立つサバ州：連結性、投資、成長の共有」をテーマにサバ州政府が主催し、地域の貿易、投資、技術協力を強化するために政策立案者、ビジネスリーダー、投資家、学者が一堂に会する。\n\nまた、戦略分析政策研究所会長のダトゥク・パメラ・ヨン博士、マレーシア太平洋研究センター首席顧問オ・エイ・スン博士、クアラルンプール香港経済貿易局のオウィン・フォン所長、正河国際協力機構の孫志国局長も出席した。\n\nこのセッションは、KSIアジア太平洋戦略研究所副会長のダトゥク・セリ・モフド・イクバル・ラウサー氏が司会を務めた。\n\nサミットの開会セッションには、世界ビジネス会議所共同会長のタン・スリ・リム・ホック・サン氏と中国開発研究所会長のファン・ガン教授も登場し、タン・スリ・マイケル・ヨー氏がサミットの組織委員長を務めた。",
+   "summary_ja2": "マレーシア統計局の現在の人口推計によると、サバ州には2026年時点で約103万人の非国民が居住しているが、この数字はより広範な非国民人口をカバーしており、不法移民のみを指すものではない。同氏は、サバ州で有権者が未定の割合が増加していることで政権交代の可能性が高まる可能性があり、長期的な開発政策の継続性を守ることが不可欠だと述べた。",
+   "summary_ja": "IDSサバ州のCEOであるダトゥク・ラムザ・ダンブル博士によると、サバ州の不法移民問題に関連した経済的漏洩は州のGDPのほぼ10％に上ると推定されている。",
+   "impact": 1,
+   "issues": [],
+   "figures": []
+  },
+  {
    "title": "Turning Sabah’s statelessness recommendations into action",
    "summary": "Suhakam hopes new legislative committee will build on royal commission’s findings and previous stakeholder consultations.",
    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNdWFwYjhFVzRxRDYyWWFpLW5PQlIwT2wzdGdwX0hDNi1KLWhZOVZXZ1pQTzlieTFudURLSjVGcFoxQkZLUXFPcVNPc1lUYUhsXy0zZGU4OGtTakVTYy1tX1ZrdEpUTmV1Y3liRkNfQUpzVG95S3Q2TS1FNjFJUm5zZDA2RW80cnVLZzBTRDh4dk9ERzJXTlZXQ0FReFM?oc=5",
-   "source": "Aliran",
+   "source": "aliran.com",
    "date": "2026-12-21T04:00:53Z",
    "lang": "en",
    "origin": "news",
@@ -781,33 +808,6 @@
     "医療アクセス",
     "難民・UNHCR"
    ],
-   "figures": []
-  },
-  {
-   "title": "Sabah’s undocumented immigrant issue linked to economic leakages nearing 10% of GDP",
-   "summary": "Economic leakages linked to Sabah’s undocumented immigrant issue are estimated at almost 10% of the state’s GDP, according to IDS Sabah CEO Datuk Dr Ramzah Dambul.",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPVUhrNjlOTVZNOHUzcUhQOUp4WmtDNE1jRnNuZnlLOFFkWFU1OUoteWMzazBDY01QY1Mtc1ZXeFJwdzZidVFlNjJuWjFfSWNZNEJob0RMamNadWh1N1RsUkFuZ0pnOEpJZWhiQ1dvZXdTN1dvRkt4SWotM0luVjhRbFZnMkhCU0c2bERMNksxV19sRGRsT1hSeVpHcHpiSTRPblZzc1hsc2U?oc=5",
-   "source": "The Sun Malaysia",
-   "date": "2026-12-07T05:11:30Z",
-   "lang": "en",
-   "origin": "news",
-   "query": "Sabah undocumented",
-   "id": "9ba20a30132e",
-   "tags": [],
-   "title_ja": "サバ州の不法移民問題はGDPの10％近くの経済漏洩と関連している",
-   "first_seen": "2026-12-07T08:47:46Z",
-   "url_real": "https://thesun.my/news/sabahs-undocumented-immigrant-issue-linked-to-economic-leakages-nearing-10-of-gdp/",
-   "image": "https://cms.thesun.my/wp-content/uploads/2026/12/Global-Chinese-Economic-and-Technology-Summit-the-sun-photo.webp",
-   "image_alt": "Sabah’s undocumented immigrant issue linked to economic leakages nearing 10% of GDP",
-   "site_name": "The Sun Malaysia",
-   "enriched": "ok",
-   "enriched_v": 3,
-   "body": "According to the Department of Statistics Malaysia’s current population estimates, Sabah had approximately 1.03 million non-citizen residents in 2026, although the figure covers the wider non-citizen population and does not refer exclusively to undocumented immigrants.\n\nMeanwhile, Ramzah identified political instability as another impediment to Sabah’s development, citing the state’s frequent changes in administration compared with neighbouring Sarawak.\n\nHe said the growing proportion of undecided voters in Sabah could increase the likelihood of further changes in government, making it imperative to safeguard the continuity of long-term development policies.\n\n“Previously, probably over the last 10 years, it was only 10% to 15%, but now, for Sabah, it is 50%.\n\n“We have undecided voters, so the risk of changes in government is already there.\n\n“At the moment, I think our planning and policies are already in place, but the problem is that every time we have a change in government, we have to change everything.\n\n“So, we have to redo it all over again,” he said.\n\nRamzah stressed that political stability should not necessarily mean retaining the same administration indefinitely, but rather establishing institutional safeguards to prevent disruptions to development planning.\n\n“One of the ways we need to do this is to institutionalise everything. Whatever our planning is, we have to institutionalise it so that it will be much harder to change.”\n\nThe 18th GCET, hosted by the Sabah government under the theme “Sabah at the China-Asean Crossroads: Advancing Connectivity, Investment and Shared Growth”, brings together policymakers, business leaders, investors and academics to strengthen regional trade, investment and technological cooperation.\n\nAlso present were Institute of Strategic Analysis and Policy Research chairman Datuk Dr Pamela Yong, Pacific Research Center of Malaysia principal adviser Dr Oh Ei Sun, Hong Kong Economic and Trade Office in Kuala Lumpur director Owin Fung and Zhenghe International Cooperation Organization director-general Sun Zhiguo.\n\nThe session was moderated by KSI Strategic Institute for Asia Pacific deputy chairman Datuk Seri Mohd Iqbal Rawther.\n\nThe summit’s opening session also featured World Business Chamber co-chairman Tan Sri Lim Hock San and China Development Institute chairman Prof Dr Fan Gang, with Tan Sri Michael Yeoh serving as the summit’s organising chairman.",
-   "body_ja": "マレーシア統計局の現在の人口推計によると、サバ州には2026年時点で約103万人の非国民が居住しているが、この数字はより広範な非国民人口をカバーしており、不法移民のみを指すものではない。\n\n一方、ラムザ首相は、隣国のサラワク州と比べて同州の頻繁な政権交代を引き合いに出し、政情不安がサバ州の発展のもう一つの障害であると指摘した。\n\n同氏は、サバ州で有権者が未定の割合が増加していることで政権交代の可能性が高まる可能性があり、長期的な開発政策の継続性を守ることが不可欠だと述べた。\n\n「以前は、おそらく過去 10 年間では、その割合はわずか 10% から 15% でしたが、現在ではサバ州では 50% です。\n\n「私たちには有権者がまだ決まっていないため、政権交代のリスクはすでに存在しています。\n\n「現時点では、私たちの計画と政策はすでに整っていると思いますが、問題は、政権が交代するたびにすべてを変更しなければならないことです。\n\n「だから、もう一度最初からやり直さなければいけないんです」と彼は言った。\n\nラムザ氏は、政治的安定とは必ずしも同じ政権を無期限に維持することを意味するものではなく、むしろ開発計画への混乱を防ぐための制度的安全策を確立することを意味すると強調した。\n\n「これを行うために必要な方法の 1 つは、すべてを制度化することです。私たちの計画が何であれ、それを変更するのがはるかに困難になるように、それを制度化する必要があります。」\n\n第18回GCETは、「中国とアセアンの岐路に立つサバ州：連結性、投資、成長の共有」をテーマにサバ州政府が主催し、地域の貿易、投資、技術協力を強化するために政策立案者、ビジネスリーダー、投資家、学者が一堂に会する。\n\nまた、戦略分析政策研究所会長のダトゥク・パメラ・ヨン博士、マレーシア太平洋研究センター首席顧問オ・エイ・スン博士、クアラルンプール香港経済貿易局のオウィン・フォン所長、正河国際協力機構の孫志国局長も出席した。\n\nこのセッションは、KSIアジア太平洋戦略研究所副会長のダトゥク・セリ・モフド・イクバル・ラウサー氏が司会を務めた。\n\nサミットの開会セッションには、世界ビジネス会議所共同会長のタン・スリ・リム・ホック・サン氏と中国開発研究所会長のファン・ガン教授も登場し、タン・スリ・マイケル・ヨー氏がサミットの組織委員長を務めた。",
-   "summary_ja2": "マレーシア統計局の現在の人口推計によると、サバ州には2026年時点で約103万人の非国民が居住しているが、この数字はより広範な非国民人口をカバーしており、不法移民のみを指すものではない。同氏は、サバ州で有権者が未定の割合が増加していることで政権交代の可能性が高まる可能性があり、長期的な開発政策の継続性を守ることが不可欠だと述べた。",
-   "summary_ja": "IDSサバ州のCEOであるダトゥク・ラムザ・ダンブル博士によると、サバ州の不法移民問題に関連した経済的漏洩は州のGDPのほぼ10％に上ると推定されている。",
-   "impact": 1,
-   "issues": [],
    "figures": []
   },
   {
@@ -2416,38 +2416,6 @@
      "raw": "122 children"
     }
    ]
-  },
-  {
-   "title": "Over 1,000 Filipinos, including 122 children, deported from Sabah as crackdown intensifies",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQTUczUDFzTHdkNlFVVGEwMkJZTkpMWWlSWWgxRmVFY3RIc0pGdlVQOFUzVGhfZHFMUG1FU05vTFJJNkxsaU9YV3M3a3FLR1NVOUZfV194Nm03d08zZzRlTWpCNV9TN3gtQnYtdXV6Z25YZEFkaWlpd2VaVjFESldDYkViMjBfS01yM2ZOR3J3eHBjWmhOUXhBeFVOWktQQzd6OTVBc0Rwa2ROd3pjQkljOUxRSEZ5aHBOdGVWQzJDZ09rTFpWVEZ5Tw?oc=5",
-   "source": "BusinessMirror",
-   "date": "2026-11-02T08:00:00Z",
-   "lang": "en",
-   "origin": "news",
-   "query": "Sabah immigration detention OR deportation",
-   "id": "2b5f244bb12e",
-   "tags": [
-    "入管・摘発",
-    "子ども"
-   ],
-   "title_ja": "弾圧激化で122人の子供を含む1,000人以上のフィリピン人がサバ州から強制送還",
-   "summary_ja": "",
-   "first_seen": "2026-12-23T23:24:29Z",
-   "impact": 0,
-   "issues": [
-    "摘発・収容・送還"
-   ],
-   "figures": [
-    {
-     "n": 122,
-     "kind": "送還",
-     "raw": "122 children"
-    }
-   ],
-   "url_real": "https://businessmirror.com.ph/2026/11/02/over-1000-filipinos-including-122-children-deported-from-sabah-as-crackdown-intensifies/?ki-cf-botcl=1",
-   "enriched": "blocked",
-   "enriched_v": 3
   },
   {
    "title": "800 deportees arrive in Zamboanga from Sabah",
@@ -6277,7 +6245,7 @@
    "title_ja": "サバ州入国管理局（JIM）は、過密な収容施設とサバ州のフィリピン国民の死亡に関するソーシャルメディアでのウイルスの主張に関して、正式に否定を発表した。報道は、出回っている画像がジム・サバからのものではないことを明らかにしている",
    "first_seen": "2026-08-30T21:24:05Z",
    "url_real": "https://www.facebook.com/MalaysiaGazette/videos/jim-sabah-nafi-depot-tahanan-sesak-warga-filipina-mati-mgflash-katanya-semua-tah/1569617291421160/",
-   "image": "https://scontent-dfw5-2.xx.fbcdn.net/v/t15.5256-10/755867915_2236356793576228_7363731188607789367_n.jpg?_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=596eb7&_nc_ohc=WrpRCcV21OcQ7kNvwE2b93m&_nc_oc=Adopzu78fGa7QHfwsKdJTwvpMxBiIgNB19AX6E8L1FOu30qSVkESYAPujkO_YO2eeBo&_nc_zt=23&_nc_ht=scontent-dfw5-2.xx&_nc_gid=H-EFZZ_gO8CgD7KSzGu_Og&_nc_ss=79389&oh=00_AQXhCuNPUroJ9jPRZr82iYGAVMrs2PzfNGyNaKPZ7i5w7w&oe=6B32342D",
+   "image": "https://scontent-ord5-2.xx.fbcdn.net/v/t15.5256-10/755867915_2236356793576228_7363731188607789367_n.jpg?_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=596eb7&_nc_ohc=WrpRCcV21OcQ7kNvwGoyphD&_nc_oc=AdoycHvyZSAYsVQTCJbzVkc5LEnlSls2JVXxAVcM3zPMR7JdNC8IhjuMmxrFEGyEBgs&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&_nc_gid=5V4DJRTdNaklb-syB8H0hA&_nc_ss=79389&oh=00_AQXdauPJTTSL8qS2ImuUEMjohTesk1RwsiFL6sThKwXkPA&oe=6B32A4AD",
    "image_alt": "405K views · 4.2K reactions | JIM Sabah Nafi Depot Tahanan Sesak, Warga Filipina Mati  #MGFlash \n\nKatanya, semua tahanan warganegara Filipina yang ditempatkan di Depot Tahanan Imigresen Sabah berada dalam keadaan baik sementara menunggu proses penghantaran pulang ke negara asal. \n\n#malaysiagazette #depottahananimigeresen | Malaysia Gazette",
    "enriched": "nobody",
    "enriched_v": 3,
@@ -7093,7 +7061,7 @@
    "first_seen": "2026-08-15T18:57:16Z",
    "url_real": "https://www.sayangsabah.com.my/2026/07/208-pati-ditahan-dalam-operasi.html",
    "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRFEWTHPCoZ0sguUSUF36nYWLuX3TFHQYIIsMvEJZMstB5y1rKqk2MPmgT5Xg52g57ivcpKY8J12k00Vg",
-   "enriched": "thin",
+   "enriched": "failed",
    "enriched_v": 3,
    "summary_ja": "",
    "impact": 0,
@@ -7793,10 +7761,10 @@
    ],
    "title_ja": "マレーシア国際人道支援機関（MHO）は政府に対し、サバ州の無国籍者専用の身分証明書を直ちに作成し、無国籍者が社会から疎外され続けることを防ぐよう要請した。",
    "first_seen": "2026-10-09T18:28:03Z",
-   "url_real": "https://www.facebook.com/login/?next=https%3A%2F%2Fwww.facebook.com%2FMalaysiaGazette%2Fposts%2Fpertubuhan-kemanusiaan-masyarakat-antarabangsa-malaysia-mho-menggesa-kerajaan-se%2F1512165217621511%2F",
-   "image": "https://scontent-sjc3-1.xx.fbcdn.net/v/t39.99422-6/728819957_27245781978365036_6367236425848268632_n.png?stp=dst-jpg_tt6&cstp=mx1200x1500&ctp=p600x600&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=cae128&_nc_ohc=m1OZfWw9zCYQ7kNvwFGS5-U&_nc_oc=AdrOcv73UOiDM5x8CUuYE5jJ1JaryZ7Wp6rcTkMo8K34ub9OY0YHLlJ08Yqkr1liiWg&_nc_zt=14&_nc_ht=scontent-sjc3-1.xx&_nc_gid=3EhWHi6UZLKarNhDAwLXsQ&_nc_ss=79389&oh=00_AQWje-TIi7Rsxwb-g-IDUJj98dP1jKu9cOwLGh7i_SOMJA&oe=6B31946F",
+   "url_real": "https://www.facebook.com/MalaysiaGazette/posts/pertubuhan-kemanusiaan-masyarakat-antarabangsa-malaysia-mho-menggesa-kerajaan-se/1512165217621511/",
+   "image": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.99422-6/728819957_27245781978365036_6367236425848268632_n.png?stp=dst-jpg_tt6&cstp=mx1200x1500&ctp=p600x600&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=cae128&_nc_ohc=m1OZfWw9zCYQ7kNvwGrxxAV&_nc_oc=Adrl2BK7xcxxOjdz9xu_qek51im4aEfzq2fSD7n04s2bOcM3XnisoVrGC5RoWwN1RBc&_nc_zt=14&_nc_ht=scontent-ord5-1.xx&_nc_gid=6msyEwDFQ6KU7tX6Y3FHWQ&_nc_ss=79389&oh=00_AQUamv34VK99J7vSM92PYt1P-4-AAmyWDZCoFTt4npMWLA&oe=6B32756F",
    "image_alt": "Malaysia Gazette",
-   "enriched": "thin",
+   "enriched": "nobody",
    "enriched_v": 3,
    "summary_ja2": "マレーシア国際人道機関（MHO）は、政府に対し、サバ州の無国籍者専用の身分証明書を直ちに作成し、危険を回避するよう要請している。",
    "summary_ja": "マレーシア国際人道機関（MHO）は、政府に対し、サバ州の無国籍者専用の身分証明書を直ちに作成し、危険を回避するよう要請している。",
@@ -8183,7 +8151,7 @@
    ],
    "title_ja": "IMM13: サバ州と未だ解決されていない50年前のスキャンダル",
    "first_seen": "2026-09-18T05:02:32Z",
-   "url_real": "https://www.youtube.com/watch?v=pbftxPKPDSk",
+   "url_real": "https://www.youtube.com/watch?si=UfEjwn6yWvQdZ5t7&v=pbftxPKPDSk&feature=youtu.be",
    "enriched": "thin",
    "enriched_v": 3,
    "summary_ja2": "YouTube でお気に入りの動画や音楽を楽しみ、オリジナルのコンテンツをアップロードして友だちや家族、世界中の人たちと共有しましょう。",
@@ -8471,11 +8439,11 @@
    "date": "2026-06-11T07:00:00Z",
    "lang": "en",
    "origin": "news",
-   "query": "Sabah IMM13 OR MyKAS",
+   "query": "Sabah immigration detention OR deportation",
    "id": "d9cf307b9450",
    "tags": [
-    "市民権",
     "入管・摘発",
+    "市民権",
     "政策・政治"
    ],
    "title_ja": "大臣、IMM13国外追放請願の慎重な検討を求める",
@@ -8958,8 +8926,8 @@
    "query": "Sabah tanpa kewarganegaraan",
    "id": "6e262ee6d7be",
    "tags": [
-    "無国籍",
-    "市民権"
+    "市民権",
+    "無国籍"
    ],
    "title_ja": "無国籍問題、MyKAS提案には早急な対応が必要",
    "first_seen": "2026-08-09T01:55:15Z",
@@ -9797,7 +9765,7 @@
   {
    "title": "MHO gesa syarat MyKas untuk kumpulan 'stateless' di Sabah dilonggarkan, diurus KDN dan JPN",
    "summary": "KUALA LUMPUR: Kerajaan digesa melonggarkan syarat permohonan Kad Pengenalan Pemastautin Sementara atau MyKas bagi membolehkan golongan ‘stateless’ (tanpa negara) terutama di Sabah mendapat dokumen pengenalan diri atas dasar kemanusiaan.",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOODFscjNUeU5lVjJUZGg5U2VTZFJyRGhTRmJ0elVJTk42WG1TemczdS1Obm5JV2I1ZF82cTBBU1BpX0s5NEFwZjBramw3V3Bqc01JbXk2T2lseERjSmt4a2RpaEtnWjB1dFdmWm1xcWZLb0MwdEJWaVFHWExjTG9NR3htaEhLVmxtNFlReENwTFNfX0c2MFAzbE05QWV6MDVWVzFBRGd3TEFjRkJtQWExUlRtLUNnWUFTbldvN2xuNTMtOTFtT3fSAcsBQVVfeXFMTlhNdDZ1UzRYc3JZLUZUTVBwTW9XX2J1Y1c4RDBTZ0pKTm93TEJncVNaMUxQdG9yR2tCVEtULVV6TVg4ZFZnQUpfbm5xVHp5bTNITGFZVWE4Rk1KNm5WYl8yVnBlRHRzMTM5cW5OZGJDQVdqMTlYQmE4ZzBHc1ZYNGpJU1ZEYXBWeE9ZdlM5XzMyOGM5cWNSZExkNGlUcm9CZEJueHBkWkQ3ZVVfY3dtSUpJWHlYUGlRWkxJdDh5eDVwUmpsamxOT3Y3aVk?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPc3RXc3lBZnZjY2M5MVEzWmxhbE1iUkZNRDNNUFV5Z2JPOFVnaHNjd3laTng4QWZqZlFxVloxel9DM0RkMVlpMWtLbzNvcVlGS1F2QTdnenZfbDlscGNnbnp5LTVaaE5CeGxteGtNRGVhYTFCd2lyTUZMdmVtTkItb0RiVUg4RnN5cGNCbWdWOTJYSGZ4N3dWVkFObUFNaTZnZXhzT3NZeURSaEFnQmlEUUxUbjhSMDAyLUZ6TUxqeXhzR0I1dE82cGYwZXdmY0J4QzNlcmRmUW_SAcsBQVVfeXFMTlhNdDZ1UzRYc3JZLUZUTVBwTW9XX2J1Y1c4RDBTZ0pKTm93TEJncVNaMUxQdG9yR2tCVEtULVV6TVg4ZFZnQUpfbm5xVHp5bTNITGFZVWE4Rk1KNm5WYl8yVnBlRHRzMTM5cW5OZGJDQVdqMTlYQmE4ZzBHc1ZYNGpJU1ZEYXBWeE9ZdlM5XzMyOGM5cWNSZExkNGlUcm9CZEJueHBkWkQ3ZVVfY3dtSUpJWHlYUGlRWkxJdDh5eDVwUmpsamxOT3Y3aVk?oc=5",
    "source": "Berita Harian",
    "date": "2026-05-05T07:00:00Z",
    "lang": "ms",
@@ -9883,14 +9851,14 @@
    "enriched": "ok",
    "enriched_v": 3,
    "body": "KOTA KINABALU: Borneo’s Plight in Malaysia Foundation (BoPiMaFo) takes serious note of the statement reported by Saifuddin Nasution Ismail that citizenship cannot be revoked if it would render a person stateless.\n\n1. DO NOT MISLEAD SABAHANS — THE LAW DOES NOT PROTECT FRAUD\n\nUnder the Federal Constitution of Malaysia:\n\ncitizenship obtained by fraud can be revoked\n\nThis is not about what the law allows.\n\nThis is about what the Government failed to do.\n\n2. THE REALITY: FAILURE FIRST, EXCUSE LATER\n\nThe current situation did not happen overnight.\n\nfailure to act on documented irregularities\n\nrefusal to implement findings of the Royal Commission of Inquiry on Illegal Immigrants in Sabah\n\n“We cannot act — because of statelessness.”\n\nThis is a consequence of negligence.\n\n3. MOMOGUN COMMUNITIES ARE BEING ASKED TO ABSORB THE CONSEQUENCES\n\nLet us speak plainly to the Momogun communities:\n\nquestionable citizenships cannot be revisited\n\ndemographic changes cannot be corrected\n\nelectoral implications cannot be undone\n\nAnd now, you are expected to live with the outcome.\n\n4. THIS IS NOT A LEGAL ISSUE — THIS IS A POLITICAL CHOICE\n\n5. MOMOGUN POLITICAL LEADERS MUST TAKE A POSITION\n\nThis is the moment of truth for all Momogun leaders:\n\nWill you remain silent while your communities bear the long-term consequences?\n\nOr will you demand full implementation of the RCI and transparent accountability?\n\nAnd now excuses are being institutionalised.\n\nfull disclosure of RCI implementation status\n\nindependent audit of citizenship irregularities\n\na clear, time-bound administrative action plan\n\nSabah is not a dumping ground for administrative failure.\n\nSabah is a constitutional partner in Malaysia.\n\nAnd Sabahans will not be told that failure is final.",
+   "body_ja": "コタキナバル：ボルネオマレーシア窮状財団（BoPiMaFo）は、無国籍になる場合には市民権を剥奪することはできないとするサイフディン・ナスティオン・イスマイル氏の報告に真剣に留意している。\n\n1. サバ州人を誤解させないでください — 法律は詐欺を保護しません\n\nマレーシア連邦憲法では次のように定められています。\n\n詐欺で得た市民権は剥奪される可能性がある\n\nこれは法律で何が許可されているかということではありません。\n\nこれは政府が何をしなかったかということです。\n\n2. 現実: まず失敗し、後で言い訳をする\n\n現在の状況は一夜にして起こったものではありません。\n\n文書化された不正行為に対処しない\n\nサバ州の不法移民に関する王立調査委員会の調査結果の実施を拒否\n\n「私たちは無国籍のため、行動することができません。」\n\nこれは怠慢の結果です。\n\n3. モモグンのコミュニティはその結果を吸収するよう求められている\n\nモモグンコミュニティにはっきりと話しましょう。\n\n疑わしい市民権を見直すことはできない\n\n人口動態の変化は修正できない\n\n選挙への影響は取り消せない\n\nそして今、あなたはその結果を受け入れることが期待されています。\n\n4. これは法的問題ではありません - これは政治的選択です\n\n5. モモグンの政治指導者は立場を定めなければならない\n\nこれはモモグンのすべてのリーダーにとって正念場です。\n\nあなたのコミュニティが長期的な影響を負っている間、あなたは沈黙を守りますか?\n\nそれともRCIの完全な実施と透明性のある説明責任を要求しますか？\n\nそして今、言い訳が制度化されつつある。\n\nRCI実施状況の完全開示\n\n市民権不正行為に対する独立した監査\n\n明確で期限付きの行政行動計画\n\nサバ州は行政上の失敗のゴミ捨て場ではありません。\n\nサバ州はマレーシアの憲法パートナーです。\n\nそしてサバ州人は、失敗が決定的であるとは言われないだろう。",
+   "summary_ja2": "コタキナバル：ボルネオマレーシア窮状財団（BoPiMaFo）は、無国籍になる場合には市民権を剥奪することはできないとするサイフディン・ナスティオン・イスマイル氏の報告に真剣に留意している。詐欺で得た市民権は剥奪される可能性がある  これは法律で何が許可されているかということではありません。",
    "summary_ja": "ボルネオ窮状マレーシア財団（BoPiMaFo）、ダニエル・ジョン・ジャンブン著 コタキナバル：ボルネオ窮状マレーシア財団（BoPiMaFo）は、サイフディン・ナスティオン・イスマイル氏が報告した、無国籍になる場合には市民権を剥奪することはできないという声明を真剣に受け止めている。私たちはこれに対し、明確な立場を 1 つ示します。これは法的な説明ではありません。これは...",
    "impact": 3,
    "issues": [
     "市民権の申請"
    ],
-   "figures": [],
-   "body_ja": "コタキナバル：ボルネオマレーシア窮状財団（BoPiMaFo）は、無国籍になる場合には市民権を剥奪することはできないとするサイフディン・ナスティオン・イスマイル氏の報告に真剣に留意している。\n\n1. サバ州人を誤解させないでください — 法律は詐欺を保護しません\n\nマレーシア連邦憲法では次のように定められています。\n\n詐欺で得た市民権は剥奪される可能性がある\n\nこれは法律で何が許可されているかということではありません。\n\nこれは政府が何をしなかったかということです。\n\n2. 現実: まず失敗し、後で言い訳をする\n\n現在の状況は一夜にして起こったものではありません。\n\n文書化された不正行為に対処しない\n\nサバ州の不法移民に関する王立調査委員会の調査結果の実施を拒否\n\n「私たちは無国籍のため、行動することができません。」\n\nこれは怠慢の結果です。\n\n3. モモグンのコミュニティはその結果を吸収するよう求められている\n\nモモグンコミュニティにはっきりと話しましょう。\n\n疑わしい市民権を見直すことはできない\n\n人口動態の変化は修正できない\n\n選挙への影響は取り消せない\n\nそして今、あなたはその結果を受け入れることが期待されています。\n\n4. これは法的問題ではありません - これは政治的選択です\n\n5. モモグンの政治指導者は立場を定めなければならない\n\nこれはモモグンのすべてのリーダーにとって正念場です。\n\nあなたのコミュニティが長期的な影響を負っている間、あなたは沈黙を守りますか?\n\nそれともRCIの完全な実施と透明性のある説明責任を要求しますか？\n\nそして今、言い訳が制度化されつつある。\n\nRCI実施状況の完全開示\n\n市民権不正行為に対する独立した監査\n\n明確で期限付きの行政行動計画\n\nサバ州は行政上の失敗のゴミ捨て場ではありません。\n\nサバ州はマレーシアの憲法パートナーです。\n\nそしてサバ州人は、失敗が決定的であるとは言われないだろう。",
-   "summary_ja2": "コタキナバル：ボルネオマレーシア窮状財団（BoPiMaFo）は、無国籍になる場合には市民権を剥奪することはできないとするサイフディン・ナスティオン・イスマイル氏の報告に真剣に留意している。詐欺で得た市民権は剥奪される可能性がある  これは法律で何が許可されているかということではありません。"
+   "figures": []
   },
   {
    "title": "Prioritize the future of Sabah's youth and TVET graduates rather than MyKas holders, says Warisan",
@@ -10944,11 +10912,11 @@
    "date": "2026-03-31T07:00:00Z",
    "lang": "en",
    "origin": "news",
-   "query": "Sabah stateless",
+   "query": "\"Bajau Laut\"",
    "id": "f97cc4562358",
    "tags": [
-    "バジャウ",
-    "無国籍"
+    "無国籍",
+    "バジャウ"
    ],
    "title_ja": "無国籍バジャウ・ラウト4人が起訴、3人が保釈",
    "first_seen": "2026-08-09T01:55:15Z",
@@ -13123,5 +13091,5 @@
    "figures": []
   }
  ],
- "enriched_at": "2026-12-23T23:27:40Z"
+ "enriched_at": "2026-12-24T06:38:29Z"
 }
