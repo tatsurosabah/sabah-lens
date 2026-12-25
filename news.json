@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-25T06:47:38Z",
+ "updated": "2026-12-25T18:55:49Z",
  "count": 351,
  "tags": {
-  "入管・摘発": 231,
-  "市民権": 44,
+  "入管・摘発": 232,
+  "市民権": 43,
   "無国籍": 41,
   "子ども": 25,
   "難民": 24,
-  "政策・政治": 21,
+  "政策・政治": 20,
   "人権・NGO": 11,
   "バジャウ": 11,
   "医療・福祉": 7,
@@ -20,20 +20,19 @@
   "Daily Express Malaysia": 29,
   "The Star": 21,
   "NST Online": 17,
-  "sabahnews.com.my": 14,
+  "sabahnews.com.my": 15,
   "Jesselton Times": 11,
   "Borneo Post": 11,
   "Berita Harian": 10,
   "Astro Awani": 9,
-  "Malay Mail": 8,
   "THE MALAYSIA PRESS": 7,
   "Sayang Sabah": 7,
+  "Malay Mail": 7,
   "Free Malaysia Today": 6,
   "sabahnewstoday.net": 6,
   "MalaysiaGazette": 5,
   "Malaysiakini": 5,
   "Portal Berita RTM": 5,
-  "Sabah News": 4,
   "Buletin TV3": 4,
   "Saluran 122": 4,
   "Bernama": 4,
@@ -41,10 +40,12 @@
   "Harian Metro": 4,
   "Sabah Post": 4,
   "The Sun Malaysia": 3,
+  "Sabah News": 3,
   "Sabah Kini2": 3,
   "Nabalu News": 3,
   "Sinar Harian": 2,
   "Warta Oriental": 2,
+  "BusinessMirror": 2,
   "Utusan Borneo": 2,
   "PressReader": 2,
   "The Vibes": 2,
@@ -55,7 +56,6 @@
   "The Edge Malaysia": 1,
   "DayakDaily": 1,
   "Head Topics": 1,
-  "BusinessMirror": 1,
   "Inquirer.net": 1,
   "Utusan Malaysia": 1,
   "UNHCR - The UN Refugee Agency": 1,
@@ -612,7 +612,7 @@
   {
    "title": "SUHAKAM sokong penubuhan Jawatankuasa Khas Pilihan tangani isu orang tanpa kewarganegaraan, dokumentasi di Sabah",
    "summary": "KUALA LUMPUR: Inisiatif penubuhan Jawatankuasa Pilihan Khas (JPK) dwipartisan di bawah Dewan Undangan Negeri (DUN) Sabah mengenai isu orang tanpa kewarganegaraan dan dokumentasi pengenalan diri, satu langkah konstruktif ke arah menangani isu berkenaan yang berlarutan di negeri itu.",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQcXdaOXJjMUM2NEk1YWc1eEN1bk1EYzJLNk1CWld3SGY3MjFpWnJwOVBPTGFWTVVFa0p4dnlpczlaZ2ZPVEM2czJxcTBDM2xOeGxkWjVQNUlmb052OU16SHFNYmlmcWgwOU5aVzhQNW9uNnFVdUVwV0VpZDlXd0FtNXo5VVNJYTVCWmFiWEdyeElMVUdwYUEtRThvdnVIdVU4aU5PbjhpNDgzUElzS3AxSmNrUExrc1F3N25sZktsWFRxRVJtSVHSAcsBQVVfeXFMTlVIN0lrbTg2NnUyVk1lRWt1WGItVDg4dkltNUVyWkFranoyRXBjUF90YWdNX0VNWVpYdE9mSmw5WW8wVTNkRF9kLVF1YTNqcGx0RDdLdmdKV0JzZEx6bndSTkMxbjhxSW9zWjhQRnlla1oyQkpaZzVtV1BqNTBZLWNpOWtmaXdFWGNyMmZrdlpJWHIwamZpZkdvYjd6YnJIVU9XemYxajJmMVB3VndQMmJ3dXlOQzB4WnRaQ2syLWxVTGh5MHQ1NnF4RWM?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPT1VqcVd3SndiR1JSMklLN3JaVkNEbFJIY2xmN2ZuLVNlM0lfMHVyXzJLV2g1RDZxSmJuSUhXcHVXQV9JMVdNTHFjVUVHXzV4N1l4MWZFV2Y0ZE82V05BSzR0SDkwQjZ6OFoyYzMzYVNQZkNPOEVhMS1fZVlpT2dEeVpRSDVjbUJnWVVZWVVCQ0VHdEhWUE1YX3FXOThDajdKTk5tSC10czh0dUxtcGdhOTdXRVA2UldiM0NtdXhmOW43UTlrR0FySGF6MU9WQUxhSlVMNnVwenTSAcsBQVVfeXFMTlVIN0lrbTg2NnUyVk1lRWt1WGItVDg4dkltNUVyWkFranoyRXBjUF90YWdNX0VNWVpYdE9mSmw5WW8wVTNkRF9kLVF1YTNqcGx0RDdLdmdKV0JzZEx6bndSTkMxbjhxSW9zWjhQRnlla1oyQkpaZzVtV1BqNTBZLWNpOWtmaXdFWGNyMmZrdlpJWHIwamZpZkdvYjd6YnJIVU9XemYxajJmMVB3VndQMmJ3dXlOQzB4WnRaQ2syLWxVTGh5MHQ1NnF4RWM?oc=5",
    "source": "Berita Harian",
    "date": "2026-12-11T08:00:00Z",
    "lang": "ms",
@@ -620,9 +620,9 @@
    "query": "Sabah tanpa kewarganegaraan",
    "id": "3efb0b1e5f23",
    "tags": [
-    "人権・NGO",
+    "無国籍",
     "市民権",
-    "無国籍"
+    "人権・NGO"
    ],
    "title_ja": "スハカムはサバ州での無国籍者問題や文書化問題に対処するための特別特別委員会の設立を支持する",
    "first_seen": "2026-12-11T15:36:06Z",
@@ -2303,37 +2303,6 @@
    ]
   },
   {
-   "title": "Majikan didenda RM10,000 kerana menggaji PATI",
-   "summary": "Seorang majikan didenda RM10,000 atau penjara enam bulan jika gagal membayar denda oleh Mahkamah Sesyen di sini kerana menggaji seorang pendatang asing tanpa izin (PATI) warga Filipina.",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNU0Q3TWxPamQ1Y2xDMWpzc0FpbjZneWctYkE4YkpFamVXUjQ0bUZpUGpJMUt1NkpVckF1VTc5WlFUQXVCNGRpcFhsS1FPLWlwZEdDaEtHd243VmRIMGFmNVdrdHRHQTdtTUtyb1lpOUZseU1acmkzenVlRnY0cDlic1hTQloxUQ?oc=5",
-   "source": "Sabah Media",
-   "date": "2026-10-22T07:00:00Z",
-   "lang": "ms",
-   "origin": "news",
-   "query": "Sabah PATI",
-   "id": "29c95b9ed56f",
-   "tags": [
-    "入管・摘発"
-   ],
-   "title_ja": "雇用主は外国人を雇用したとしてRM10,000の罰金を科せられた",
-   "first_seen": "2026-10-22T12:15:46Z",
-   "url_real": "https://sabahmedia.com/2026/10/22/majikan-didenda-rm10000-kerana-menggaji-pati/",
-   "image": "https://sabahmedia.com/wp-content/uploads/2026/09/Mahkamah-KK-1.jpeg",
-   "site_name": "Sabah Media",
-   "enriched": "ok",
-   "enriched_v": 3,
-   "body": "KOTA KINABALU: Seorang majikan didenda RM10,000 atau penjara enam bulan jika gagal membayar denda oleh Mahkamah Sesyen di sini kerana menggaji seorang pendatang asing tanpa izin (PATI) warga Filipina.\n\nHakim Hurman Hussain mengenakan denda itu terhadap Mohd Ansar selepas tertuduh membuat pengakuan bersalah.\n\nMengikut pertuduhan, tertuduh telah menggaji seorang lelaki warga Filipina berusia 31 tahun yang tidak memiliki pas sah di sebuah restoran dalam daerah Inanam, kira-kira jam 2.20 petang pada 15 Julai lalu.\n\nDia melakukan kesalahan mengikut Seksyen 55B(1) Akta Imigresen 1959/63 yang memperuntukkan denda antara RM10,000 hingga RM50,000 atau penjara sehingga 12 bulan atau kedua-duanya bagi setiap pekerja yang diambil bekerja.\n\nPendakwaan dikendalikan Pegawai Pendakwa Baxter Junior Goh.\n\nManakala dalam kes berasingan, seorang lelaki didenda keseluruhan RM20,000 selepas mengaku bersalah membenarkan empat imigran haram berada di premis di bawah kawalannya.\n\nMohd Azmi dikenakan denda RM5,000 atau penjara enam bulan jika gagal membayar denda bagi setiap imigran haram terbabit oleh hakim sama.\n\nMengikut pertuduhan, tertuduh selaku individu yang mempunyai kuasa dan kawalan terhadap premis makanan di Jalan Tuaran, Likas, didapati membenarkan empat imigran haram memasuki premis berkenaan kira-kira jam 4.10 petang pada 15 Julai lalu.\n\nDia melakukan kesalahan mengikut Seksyen 55E(1) Akta Imigresen 1959/63 dan boleh dihukum mengikut Seksyen 55E(2) akta sama.\n\nPendakwaan dikendalikan Pegawai Pendakwa Mohd Hairul Bona.",
-   "body_ja": "コタキナバル：フィリピンの不法移民（PATI）国民を雇用した雇用主は、当地のセッションズ裁判所により罰金を支払わなかった場合、RM10,000の罰金または懲役6か月を科せられた。\n\n被告が有罪を認めた後、ハーマン・フセイン判事はモフド・アンサールに罰金を課した。\n\n起訴状によると、被告は７月１５日午後２時２０分ごろ、イナナム地区のレストランで、有効なパスポートを持たない３１歳のフィリピン人男性を雇った。\n\n彼は、雇用された労働者ごとにRM10,000からRM50,000の罰金または12か月以下の懲役、またはその両方を規定する1959/63年移民法第55B条(1)に基づく違反を犯した。\n\n訴追はバクスター・ジュニア・ゴー検察官が担当した。\n\n別の事件では、男性が管理下の敷地内に不法移民4人を滞在させたとして有罪を認め、合計2万リンギットの罰金を科せられた。\n\nモフド・アズミ氏は、同じ裁判官によって関与した不法移民１人当たりの罰金を支払わなかった場合、RM5,000の罰金または6か月の懲役刑を言い渡された。\n\n起訴状によると、被告はリカスのジャラン・トゥアランにある食品施設を管理する権限と管理権を持つ個人として、7月15日午後4時10分頃、4人の不法移民に敷地内への立ち入りを許可したことが判明した。\n\n彼は 1959/1963 年の移民法第 55E(1) 条に基づく犯罪を犯しており、同法の第 55E(2) 条に基づいて処罰される可能性があります。\n\n訴追はモフド・ハイル・ボナ検察官が担当した。",
-   "summary_ja2": "コタキナバル：フィリピンの不法移民（PATI）国民を雇用した雇用主は、当地のセッションズ裁判所により罰金を支払わなかった場合、RM10,000の罰金または懲役6か月を科せられた。被告が有罪を認めた後、ハーマン・フセイン判事はモフド・アンサールに罰金を課した。モフド・アズミ氏は、同じ裁判官によって関与した不法移民１人当たりの罰金を支払わなかった場合、RM5,000の罰金または6か月の懲役刑を言い渡された。",
-   "summary_ja": "フィリピンの不法移民（PATI）国民を雇用した雇用主は、当地のセッションズ裁判所により罰金を支払わなかった場合、RM10,000の罰金または懲役6か月が科せられた。",
-   "impact": 1,
-   "issues": [
-    "摘発・収容・送還",
-    "労働・雇用"
-   ],
-   "figures": []
-  },
-  {
    "title": "1,069 PATI warga Filipina dihantar pulang ke negara asal",
    "summary": "Oleh: Nurul Fazliana Norman",
    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQOHdoRWxZU1ZDVzV4STRTbVRWMmVGUlo0aEJhdmRvdmF5aWZ5V0dmZ0VZcTZWY2JvYjJBWlBXN2xGcldITEl0eERBYmxUUFdIR1VwVElXM0F5QkUzSnVtSEhsTXZzWXZOeENnREdwc2hHbTNUX1A5OHR5MF9PY2c2ZDVhNUhYaG8?oc=5",
@@ -2415,6 +2384,41 @@
      "raw": "122 children"
     }
    ]
+  },
+  {
+   "title": "Over 1,000 Filipinos, including 122 children, deported from Sabah as crackdown intensifies",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQTUczUDFzTHdkNlFVVGEwMkJZTkpMWWlSWWgxRmVFY3RIc0pGdlVQOFUzVGhfZHFMUG1FU05vTFJJNkxsaU9YV3M3a3FLR1NVOUZfV194Nm03d08zZzRlTWpCNV9TN3gtQnYtdXV6Z25YZEFkaWlpd2VaVjFESldDYkViMjBfS01yM2ZOR3J3eHBjWmhOUXhBeFVOWktQQzd6OTVBc0Rwa2ROd3pjQkljOUxRSEZ5aHBOdGVWQzJDZ09rTFpWVEZ5Tw?oc=5",
+   "source": "BusinessMirror",
+   "date": "2026-11-02T08:00:00Z",
+   "lang": "en",
+   "origin": "news",
+   "query": "Sabah immigration detention OR deportation",
+   "id": "2b5f244bb12e",
+   "tags": [
+    "入管・摘発",
+    "子ども"
+   ],
+   "title_ja": "弾圧激化で122人の子供を含む1,000人以上のフィリピン人がサバ州から強制送還",
+   "summary_ja": "",
+   "first_seen": "2026-12-25T18:55:47Z",
+   "impact": 0,
+   "issues": [
+    "摘発・収容・送還"
+   ],
+   "figures": [
+    {
+     "n": 122,
+     "kind": "送還",
+     "raw": "122 children"
+    }
+   ],
+   "url_real": "https://businessmirror.com.ph/2026/11/02/over-1000-filipinos-including-122-children-deported-from-sabah-as-crackdown-intensifies/?ki-cf-botcl=1",
+   "enriched": "ok",
+   "enriched_v": 3,
+   "body": "This website uses a security service to protect against malicious bots. This page is displayed while the website verifies you are not a bot.\n\nThis verification can take longer due to an older computer or a slow internet connection.",
+   "body_ja": "この Web サイトは、悪意のあるボットから保護するためにセキュリティ サービスを使用しています。このページは、Web サイトがボットではないことを確認しているときに表示されます。\n\n古いコンピュータやインターネット接続が遅い場合、この検証にはさらに時間がかかることがあります。",
+   "summary_ja2": "この Web サイトは、悪意のあるボットから保護するためにセキュリティ サービスを使用しています。このページは、Web サイトがボットではないことを確認しているときに表示されます。古いコンピュータやインターネット接続が遅い場合、この検証にはさらに時間がかかることがあります。"
   },
   {
    "title": "800 deportees arrive in Zamboanga from Sabah",
@@ -2554,12 +2558,12 @@
   {
    "title": "800 undocumented Filipinos deported from Sandakan Port",
    "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNQzdNbUI3UU9ITGwydlhaMFZDZW9vMVF5QW96THZicnJ3VjhhOVRYOHNNMnQtVFo5T1JVV3cwV2xfRVhzUkV1dWdlMkd3T3VzdmhUSklSWDlQbThQQnR2Q3Jsc2wwLUJVQXNvRkFrOVRpSVY2b3JWWkpseV9PTEpUU3BKQ3VqblZPUFhyd2FxT1hwUGJoZHFYdnYyZG52ckRu?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOS3NsS1lSRS1FUkxaOXlsVzUxLVVvcEFxN2hELWR4aXV1SGJBdzNla1NRSy00c0hVMEhzTmp6amJua2hiLVYwQVQtZUN4b3l0VjdHUlcwNTF1a0ZYYlhxTFRhcVJncmVlU3F1aG5XelExbVd4OEx4UXdweWQ4UTZ6cDlBZlFzY2JwalJuTHY1RDBWUEszdlk4TEFmQUlBYVhuUHZUZGlZY3paQjFuanROMXRUaGxNc1JZWTl1STF1NlIxdERFZ1IwN3BPVDlCYlZ1c2c?oc=5",
    "source": "Daily Express Malaysia",
    "date": "2026-10-29T07:00:00Z",
    "lang": "en",
    "origin": "news",
-   "query": "Sabah immigration detention OR deportation",
+   "query": "Sabah undocumented",
    "id": "0e1131bb385c",
    "tags": [
     "入管・摘発"
@@ -2852,6 +2856,37 @@
      "raw": "732 permohonan"
     }
    ]
+  },
+  {
+   "title": "Majikan didenda RM10,000 kerana menggaji PATI",
+   "summary": "Seorang majikan didenda RM10,000 atau penjara enam bulan jika gagal membayar denda oleh Mahkamah Sesyen di sini kerana menggaji seorang pendatang asing tanpa izin (PATI) warga Filipina.",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNU0Q3TWxPamQ1Y2xDMWpzc0FpbjZneWctYkE4YkpFamVXUjQ0bUZpUGpJMUt1NkpVckF1VTc5WlFUQXVCNGRpcFhsS1FPLWlwZEdDaEtHd243VmRIMGFmNVdrdHRHQTdtTUtyb1lpOUZseU1acmkzenVlRnY0cDlic1hTQloxUQ?oc=5",
+   "source": "Sabah Media",
+   "date": "2026-10-22T07:00:00Z",
+   "lang": "ms",
+   "origin": "news",
+   "query": "Sabah PATI",
+   "id": "29c95b9ed56f",
+   "tags": [
+    "入管・摘発"
+   ],
+   "title_ja": "雇用主は外国人を雇用したとしてRM10,000の罰金を科せられた",
+   "first_seen": "2026-10-22T12:15:46Z",
+   "url_real": "https://sabahmedia.com/2026/10/22/majikan-didenda-rm10000-kerana-menggaji-pati/",
+   "image": "https://sabahmedia.com/wp-content/uploads/2026/09/Mahkamah-KK-1.jpeg",
+   "site_name": "Sabah Media",
+   "enriched": "ok",
+   "enriched_v": 3,
+   "body": "KOTA KINABALU: Seorang majikan didenda RM10,000 atau penjara enam bulan jika gagal membayar denda oleh Mahkamah Sesyen di sini kerana menggaji seorang pendatang asing tanpa izin (PATI) warga Filipina.\n\nHakim Hurman Hussain mengenakan denda itu terhadap Mohd Ansar selepas tertuduh membuat pengakuan bersalah.\n\nMengikut pertuduhan, tertuduh telah menggaji seorang lelaki warga Filipina berusia 31 tahun yang tidak memiliki pas sah di sebuah restoran dalam daerah Inanam, kira-kira jam 2.20 petang pada 15 Julai lalu.\n\nDia melakukan kesalahan mengikut Seksyen 55B(1) Akta Imigresen 1959/63 yang memperuntukkan denda antara RM10,000 hingga RM50,000 atau penjara sehingga 12 bulan atau kedua-duanya bagi setiap pekerja yang diambil bekerja.\n\nPendakwaan dikendalikan Pegawai Pendakwa Baxter Junior Goh.\n\nManakala dalam kes berasingan, seorang lelaki didenda keseluruhan RM20,000 selepas mengaku bersalah membenarkan empat imigran haram berada di premis di bawah kawalannya.\n\nMohd Azmi dikenakan denda RM5,000 atau penjara enam bulan jika gagal membayar denda bagi setiap imigran haram terbabit oleh hakim sama.\n\nMengikut pertuduhan, tertuduh selaku individu yang mempunyai kuasa dan kawalan terhadap premis makanan di Jalan Tuaran, Likas, didapati membenarkan empat imigran haram memasuki premis berkenaan kira-kira jam 4.10 petang pada 15 Julai lalu.\n\nDia melakukan kesalahan mengikut Seksyen 55E(1) Akta Imigresen 1959/63 dan boleh dihukum mengikut Seksyen 55E(2) akta sama.\n\nPendakwaan dikendalikan Pegawai Pendakwa Mohd Hairul Bona.",
+   "body_ja": "コタキナバル：フィリピンの不法移民（PATI）国民を雇用した雇用主は、当地のセッションズ裁判所により罰金を支払わなかった場合、RM10,000の罰金または懲役6か月を科せられた。\n\n被告が有罪を認めた後、ハーマン・フセイン判事はモフド・アンサールに罰金を課した。\n\n起訴状によると、被告は７月１５日午後２時２０分ごろ、イナナム地区のレストランで、有効なパスポートを持たない３１歳のフィリピン人男性を雇った。\n\n彼は、雇用された労働者ごとにRM10,000からRM50,000の罰金または12か月以下の懲役、またはその両方を規定する1959/63年移民法第55B条(1)に基づく違反を犯した。\n\n訴追はバクスター・ジュニア・ゴー検察官が担当した。\n\n別の事件では、男性が管理下の敷地内に不法移民4人を滞在させたとして有罪を認め、合計2万リンギットの罰金を科せられた。\n\nモフド・アズミ氏は、同じ裁判官によって関与した不法移民１人当たりの罰金を支払わなかった場合、RM5,000の罰金または6か月の懲役刑を言い渡された。\n\n起訴状によると、被告はリカスのジャラン・トゥアランにある食品施設を管理する権限と管理権を持つ個人として、7月15日午後4時10分頃、4人の不法移民に敷地内への立ち入りを許可したことが判明した。\n\n彼は 1959/1963 年の移民法第 55E(1) 条に基づく犯罪を犯しており、同法の第 55E(2) 条に基づいて処罰される可能性があります。\n\n訴追はモフド・ハイル・ボナ検察官が担当した。",
+   "summary_ja2": "コタキナバル：フィリピンの不法移民（PATI）国民を雇用した雇用主は、当地のセッションズ裁判所により罰金を支払わなかった場合、RM10,000の罰金または懲役6か月を科せられた。被告が有罪を認めた後、ハーマン・フセイン判事はモフド・アンサールに罰金を課した。モフド・アズミ氏は、同じ裁判官によって関与した不法移民１人当たりの罰金を支払わなかった場合、RM5,000の罰金または6か月の懲役刑を言い渡された。",
+   "summary_ja": "フィリピンの不法移民（PATI）国民を雇用した雇用主は、当地のセッションズ裁判所により罰金を支払わなかった場合、RM10,000の罰金または懲役6か月が科せられた。",
+   "impact": 1,
+   "issues": [
+    "摘発・収容・送還",
+    "労働・雇用"
+   ],
+   "figures": []
   },
   {
    "title": "UNHCR and Saud Al-Nasser Al-Sabah Diplomatic Institute sign a Memorandum of Understanding to Enhance Cooperation in Humanitarian Diplomacy",
@@ -6244,7 +6279,7 @@
    "title_ja": "サバ州入国管理局（JIM）は、過密な収容施設とサバ州のフィリピン国民の死亡に関するソーシャルメディアでのウイルスの主張に関して、正式に否定を発表した。報道は、出回っている画像がジム・サバからのものではないことを明らかにしている",
    "first_seen": "2026-08-30T21:24:05Z",
    "url_real": "https://www.facebook.com/MalaysiaGazette/videos/jim-sabah-nafi-depot-tahanan-sesak-warga-filipina-mati-mgflash-katanya-semua-tah/1569617291421160/",
-   "image": "https://scontent-iad3-2.xx.fbcdn.net/v/t15.5256-10/755867915_2236356793576228_7363731188607789367_n.jpg?_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=596eb7&_nc_ohc=WrpRCcV21OcQ7kNvwGCUcHM&_nc_oc=AdoE8TIMosGX0uAMWxcHTeyVzSTXXjyg0JXNbx_hjESLT1FXi6eHGEGJXS8IduZD3D0&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&_nc_gid=sv7FiN83fQVXdpLNMGQu0A&_nc_ss=79389&oh=00_AQUvI-2dSSpIGsKtf9DT8keo6OWM5i5jTfcQXinJyH4pJw&oe=6B33F62D",
+   "image": "https://scontent-sea5-1.xx.fbcdn.net/v/t15.5256-10/755867915_2236356793576228_7363731188607789367_n.jpg?_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=596eb7&_nc_ohc=WrpRCcV21OcQ7kNvwG_jJIF&_nc_oc=Adp8trR-5950_Q6UP16I-uj0DFpx7yywBWsViWBv57Ya350sq0mv040KP3vQt8NR8Wc&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&_nc_gid=9xWJicad0xWTvnVoETDUJg&_nc_ss=79389&oh=00_AQXRiczIh6rQTH0X7iv7-Yw9Bv1H_-tyqj3pzO93tEKmkQ&oe=6B349EED",
    "image_alt": "405K views · 4.2K reactions | JIM Sabah Nafi Depot Tahanan Sesak, Warga Filipina Mati  #MGFlash \n\nKatanya, semua tahanan warganegara Filipina yang ditempatkan di Depot Tahanan Imigresen Sabah berada dalam keadaan baik sementara menunggu proses penghantaran pulang ke negara asal. \n\n#malaysiagazette #depottahananimigeresen | Malaysia Gazette",
    "enriched": "nobody",
    "enriched_v": 3,
@@ -7761,7 +7796,7 @@
    "title_ja": "マレーシア国際人道支援機関（MHO）は政府に対し、サバ州の無国籍者専用の身分証明書を直ちに作成し、無国籍者が社会から疎外され続けることを防ぐよう要請した。",
    "first_seen": "2026-10-09T18:28:03Z",
    "url_real": "https://www.facebook.com/MalaysiaGazette/posts/pertubuhan-kemanusiaan-masyarakat-antarabangsa-malaysia-mho-menggesa-kerajaan-se/1512165217621511/",
-   "image": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.99422-6/728819957_27245781978365036_6367236425848268632_n.png?stp=dst-jpg_tt6&cstp=mx1200x1500&ctp=p600x600&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=cae128&_nc_ohc=CEZLd4aul0kQ7kNvwHgBvjj&_nc_oc=AdpF8MZIhkIWpwgNGrYtbfwIshaQFjfVh_GytY4Sy15c03nO42segjLFbcm8PIPe1GE&_nc_zt=14&_nc_ht=scontent-iad6-1.xx&_nc_gid=UD5q3xEigg6BOJpIZa4yaw&_nc_ss=79389&oh=00_AQWs8tAUPYpdpufvTQ6dQchLdtlVMoMed0cCpDVdSr-AIg&oe=6B33FF2F",
+   "image": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.99422-6/728819957_27245781978365036_6367236425848268632_n.png?stp=dst-jpg_tt6&cstp=mx1200x1500&ctp=p600x600&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=cae128&_nc_ohc=CEZLd4aul0kQ7kNvwGRVxyQ&_nc_oc=AdpCn6uBOFwv55aQ7KfdXO70PAC0uXmiK3Q7f2xOxnwO4wj8xRAK1BuAvbMKV-y8xjI&_nc_zt=14&_nc_ht=scontent-sea5-1.xx&_nc_gid=K0rDyt7_KlAYHRXkmRsIyw&_nc_ss=79389&oh=00_AQXJgHU-VD8-Tbv6SEt3jJUpaKV1cy4eplihCGe0Lc13-g&oe=6B34A7EF",
    "image_alt": "Malaysia Gazette",
    "enriched": "nobody",
    "enriched_v": 3,
@@ -9230,7 +9265,7 @@
    "title": "MHO Gesa Pembaharuan Dasar MyKAS, Isu ‘Stateless’ Sabah Semakin Membimbangkan",
    "summary": "KOTA KINABALU: Malaysia International Humanitarian Organisation (MHO) menggesa kerajaan Persekutuan menyemak semula dasar MyKAS kerana syarat sedia ada didakwa terlalu ketat sehingga menyebabkan ramai individu tanpa kewarganegaraan di Sabah terus tidak memiliki dokumen pengenalan sah. Penyelaras MHO Sabah, Jerry Jaimeh berkata mekanisme MyKAS tidak perlu digantikan, sebaliknya perlu ditambah baik ",
    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNcE9kbkFoMkpobzhVdExfby1uZjBMdXpmd1lNLWVEc3RUM1NHdkk2dllvNElPQXNuZEltRE96bHp5QXFsZ0VjcEdnUFBJNERUR05lcTljc2JVSG81U21JZ25WNkxRS1ZHa21ZazE0VGl0eDJmRzdiUmdjdE9GNVc3RGhQSDRWb3hPOVZTRVhxRUJpZEltOHh0bjU2T0xhQ1NtUGc?oc=5",
-   "source": "Sabah News",
+   "source": "sabahnews.com.my",
    "date": "2026-05-21T07:00:00Z",
    "lang": "ms",
    "origin": "news",
@@ -9731,7 +9766,7 @@
   {
    "title": "MHO backs MyKAS card for stateless people to address documentation crisis",
    "summary": "KUALA LUMPUR: A humanitarian organisation has called on the Home Ministry to extend the MyKAS temporary resident identity card to stateless to address a long-running documentation crisis that poses risks to both the affected individuals and national security.",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPV1ZZZnRRZzBzbGFyOWliLUxoZUZUb0JFOGhrcW45TFhHS094MENGUmd1aGFGRHA5UENMbjcwQlp2NUN4czdidzc0RFpFRzQ1SmhsSENHdUdYTVZ0TDdWNnl0NllfZjNTUUNOcVFyNkJfdnhoaG16aE1rNkhqQ3h5YUFEVkpxYVpGYWJRTjFwY2YxdDBlWVhCR290WXIyZTZpSmtCTGliMElRcVFyT2h5ZEhMeXJRU09N0gG-AUFVX3lxTFBPaldObk9mUjVnQVNpRmJGZUJpVTItQ0dQcVpLS0hyVFotaThZeUw2QlZCRGNLTU1lUTJuVkROYXNSYThEWjM2cVp5QW1jTlN4ZkRLR1lMMUtHaUktVkRYd21YUWNOUHh4alh2RGxXRmtLbEY0V0dDbks5MlkwQmFEOEZ1NnVfVTVGZ3FrUG5uY3B3V0twcHQzRzdpc1RVSklnNThwaHpWTjd5by05dkRTY0NyY2hkcVptQVcyS2c?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQS1E1bGZlZmlwRmd0dmdXVHdVSnUyaVRRanljYXJJRkJ4dE1lcUQyREZEZkJSNTN6eXFnUHlxSE1FdTNQLWdybk9ROEFKOFBIYnF0dFZUc1Z6Z3Radlh5ODRtVkNobXFNWkM5Y1BhVkdrX3VsaGVvbFJPZlFyaEFFbDhiZVpXSzk1OWlzb2Q4aW1GUmF4S2RIelJZT3BldDNRZksxWFRrVV9BTXhrMHJWZ0J3dVVaRnJNZGRBaGJKeWd5WEdXR2xUUmlmd9IBvgFBVV95cUxQT2pXTm5PZlI1Z0FTaUZiRmVCaVUyLUNHUHFaS0tIclRaLWk4WXlMNkJWQkRjS01NZVEyblZETmFzUmE4RFozNnFaeUFtY05TeGZES0dZTDFLR2lJLVZEWHdtWFFjTlB4eGpYdkRsV0ZrS2xGNFdHQ25LOTJZMEJhRDhGdTZ1X1U1Rmdxa1BubmNwd1dLcHB0M0c3aXNUVUpJZzU4cGh6Vk43eW8tOXZEU2NDcmNoZHFabUFXMktn?oc=5",
    "source": "NST Online",
    "date": "2026-05-06T07:00:00Z",
    "lang": "en",
@@ -9764,7 +9799,7 @@
   {
    "title": "MHO gesa syarat MyKas untuk kumpulan 'stateless' di Sabah dilonggarkan, diurus KDN dan JPN",
    "summary": "KUALA LUMPUR: Kerajaan digesa melonggarkan syarat permohonan Kad Pengenalan Pemastautin Sementara atau MyKas bagi membolehkan golongan ‘stateless’ (tanpa negara) terutama di Sabah mendapat dokumen pengenalan diri atas dasar kemanusiaan.",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOODFscjNUeU5lVjJUZGg5U2VTZFJyRGhTRmJ0elVJTk42WG1TemczdS1Obm5JV2I1ZF82cTBBU1BpX0s5NEFwZjBramw3V3Bqc01JbXk2T2lseERjSmt4a2RpaEtnWjB1dFdmWm1xcWZLb0MwdEJWaVFHWExjTG9NR3htaEhLVmxtNFlReENwTFNfX0c2MFAzbE05QWV6MDVWVzFBRGd3TEFjRkJtQWExUlRtLUNnWUFTbldvN2xuNTMtOTFtT3fSAcsBQVVfeXFMTlhNdDZ1UzRYc3JZLUZUTVBwTW9XX2J1Y1c4RDBTZ0pKTm93TEJncVNaMUxQdG9yR2tCVEtULVV6TVg4ZFZnQUpfbm5xVHp5bTNITGFZVWE4Rk1KNm5WYl8yVnBlRHRzMTM5cW5OZGJDQVdqMTlYQmE4ZzBHc1ZYNGpJU1ZEYXBWeE9ZdlM5XzMyOGM5cWNSZExkNGlUcm9CZEJueHBkWkQ3ZVVfY3dtSUpJWHlYUGlRWkxJdDh5eDVwUmpsamxOT3Y3aVk?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPc3RXc3lBZnZjY2M5MVEzWmxhbE1iUkZNRDNNUFV5Z2JPOFVnaHNjd3laTng4QWZqZlFxVloxel9DM0RkMVlpMWtLbzNvcVlGS1F2QTdnenZfbDlscGNnbnp5LTVaaE5CeGxteGtNRGVhYTFCd2lyTUZMdmVtTkItb0RiVUg4RnN5cGNCbWdWOTJYSGZ4N3dWVkFObUFNaTZnZXhzT3NZeURSaEFnQmlEUUxUbjhSMDAyLUZ6TUxqeXhzR0I1dE82cGYwZXdmY0J4QzNlcmRmUW_SAcsBQVVfeXFMTlhNdDZ1UzRYc3JZLUZUTVBwTW9XX2J1Y1c4RDBTZ0pKTm93TEJncVNaMUxQdG9yR2tCVEtULVV6TVg4ZFZnQUpfbm5xVHp5bTNITGFZVWE4Rk1KNm5WYl8yVnBlRHRzMTM5cW5OZGJDQVdqMTlYQmE4ZzBHc1ZYNGpJU1ZEYXBWeE9ZdlM5XzMyOGM5cWNSZExkNGlUcm9CZEJueHBkWkQ3ZVVfY3dtSUpJWHlYUGlRWkxJdDh5eDVwUmpsamxOT3Y3aVk?oc=5",
    "source": "Berita Harian",
    "date": "2026-05-05T07:00:00Z",
    "lang": "ms",
@@ -10849,7 +10884,7 @@
    "date": "2026-04-01T07:00:00Z",
    "lang": "en",
    "origin": "news",
-   "query": "\"Bajau Laut\"",
+   "query": "Sabah stateless",
    "id": "6c59922f9c78",
    "tags": [
     "バジャウ"
@@ -12961,42 +12996,7 @@
     "労働・雇用"
    ],
    "figures": []
-  },
-  {
-   "title": "Sabah children without documentation can apply for citizenship under joint Home Ministry-state panel, says Saifuddin Nasution",
-   "summary": "TAWAU, Nov 20 — The Home Ministry has advised Sabah residents facing the problem of children without documentation due to irregular marriages of their parents to come forward to...",
-   "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNeW9BTjZ6Tkw4ZkZqcGVpNVhtTUY1VHdFSzV5ckFMTmFKTjZ2a2xsZ21HWVFHbE1XVzdGSWNVdDRaZzdTdk1LXzNhREdHTi04QjBPZlM3bXRZUzd1UFUxVHh4a1Q4cDM5YV9RUmZYeXpkXzA4dHBVTnRuczlOQzczZnVIMWs0ODFoZjBiMWRnWno5OVR2Y0VyWk8wNXF2ekFDbXhTVnFYek5aU0NxRGl2LU5ZcmNOSmJPbWttem82Z0N5REN2UmhQSDdNV3pNTHFMUHl1S1Y4dEZqTC1XQl9XME5peG1TUVlJcTNoMHRpTjZDTFFLUlZHVVd2QndrV2hrMlJTQ25DYmlMcUppUVFv0gGUAkFVX3lxTE4wRlgzWWVWUmlpZ2VCUHprVGxVVmVtVjBXWmVtR2JIalJiX3dVOTRJU0l4NWRUay1Uc2xvZ1J0dm9jVHZMWjZ2YnFxSkdmU19LRW1HOGY1TEM2MUR3dVk5TGxBMTBKcUFBWUxaYnAydVhhOTdySXBWLUlHVkt0OE10VGhXaldpdUlQaWMzb0FqWGVpZHRNQXQxNl9oNFV6TEFQVUdSSHFqclpzTDJNbjNIalZIZkQ0UWVSNjEzTEZiRFM2Ti1PMnFwb0NWZ3p2ME1XVE0ySVA5OV9uc3FwZFNENXlJOHJWMUd5V1pKYzJLVXJTRXZWb2t0aDBrMUY3elZoUHphU3pkbzBCZk5aRkFFVG45SA?oc=5",
-   "source": "Malay Mail",
-   "date": "2025-11-20T08:00:00Z",
-   "lang": "en",
-   "origin": "news",
-   "query": "Sabah citizenship children",
-   "id": "7490b235134f",
-   "tags": [
-    "市民権",
-    "子ども",
-    "政策・政治"
-   ],
-   "title_ja": "サイフディン・ナスティオン氏は、書類のないサバ州の子供たちは内務省と州の共同委員会の下で市民権を申請できると述べた",
-   "first_seen": "2026-08-09T01:55:15Z",
-   "url_real": "https://www.malaymail.com/news/malaysia/2025/11/20/sabah-children-without-documentation-can-apply-for-citizenship-under-joint-home-ministry-state-panel-says-saifuddin-nasution/199109",
-   "image": "https://www.malaymail.com/malaymail/uploads/images/2025/11/20/310665.JPG",
-   "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRZVPy8GsQKYL5aohFQmt2J_0p2NtoITNbw0JjUhxz7duQh80sc24YBK6pYD-a7DRZUWKU&fopt=w679-h407-rw-dcMUWGj6EI",
-   "site_name": "Malay Mail",
-   "enriched": "ok",
-   "enriched_v": 3,
-   "body": "TAWAU, Nov 20 — The Home Ministry has advised Sabah residents facing the problem of children without documentation due to irregular marriages of their parents to come forward to apply for their children’s citizenship under Article 15A of the Federal Constitution.\n\nIts Minister Datuk Seri Saifuddin Nasution Ismail said his ministry is ready to assist but applications from the parties involved would be scrutinised including data collection.\n\n“The applications will later be managed by a joint committee (Special Committee on Citizenship Status by the Sabah government and the Home Ministry). This year, two meetings of the committee were held at my level and (Chief Minister) Datuk Seri Hajiji Noor and we have approved a number of applications submitted in accordance with the law.\n\n“Although this is a small start, we believe we are moving towards the right direction. “Marriage must be registered according to the law, otherwise, children born would be victims,” he told reporters after the Merotai Community Leadership Gathering today.\n\nSaifuddin said the government had done the right thing in terms of regulations and laws that were sufficient in terms of governance, namely the establishment of a joint committee between the state government and the Ministry of Home Affairs.\n\nEarlier in his speech, Saifuddin said the application needed to be registered with the Chief Minister’s Department and the applications also needed to be accompanied by confirmation, including from the village headman at the location where they were married.\n\n“We are reorganising, including re-registering the marriage with the Islamic Religious Department even though the marriage took place a long time ago. According to the law, the application will be reviewed before being approved for the issuance of identity documents.\n\n“We should not punish children, because these children have difficulty going to school, when they are sick, they have to pay much more at the hospital due to the lack of identification documents. It is our responsibility to solve this problem,” he said.\n\nSaifuddin said the problem could be easily solved if the state and federal governments worked as a team.\n\nVoting day for the 17th Sabah polls is set for Nov 29 while early voting is on Nov 25.\n\nAccording to statistics from the Election Commission (EC), a total of 1,784,843 voters are eligible to exercise their responsibilities in this election, consisting of 1,760,417 ordinary voters, 11,697 military personnel and their spouses and 12,729 police personnel and their spouses. — Bernama",
-   "body_ja": "タワウ、11月20日 — 内務省は、両親の非正規結婚により子供が書類を持たないという問題に直面しているサバ州住民に対し、連邦憲法第15A条に基づいて子供の市民権を申請するために名乗り出るよう勧告した。\n\nダトゥク・セリ・サイフディン・ナスティオン・イスマイル大臣は、同省は支援の用意があるが、関係者からの申請はデータ収集を含めて精査されると述べた。\n\n「申請はその後、合同委員会（サバ州政府と内務省による市民権ステータスに関する特別委員会）によって管理されることになる。今年は、私と（首相）ダトゥク・セリ・ハジジ・ヌールレベルで委員会が２回開催され、法律に従って提出された多数の申請を承認した。」\n\n「これは小さなスタートではありますが、正しい方向に向かって進んでいると信じています。 「結婚は法律に従って登録されなければならない。そうしないと、生まれる子供たちが犠牲になるだろう」と、今日のメロタイ地域指導者集会の後、同氏は記者団に語った。\n\nサイフディン氏は、政府は統治の観点から十分な規制や法律、すなわち州政府と内務省との合同委員会の設置という点で正しいことを行ったと述べた。\n\nサイフディン氏は演説の冒頭で、申請書は首相府に登録する必要があり、申請書には結婚した場所の村長などからの確認書も添付する必要があると述べた。\n\n「私たちは結婚がかなり前に行われたにもかかわらず、イスラム宗教局に結婚を再登録するなど、組織の再構築を行っています。法律によれば、申請は身分証明書の発行が承認される前に審査されることになっています。」\n\n「私たちは子供たちを罰すべきではありません。なぜなら、子供たちは学校に行くことが困難であり、病気になったとき、身分証明書がないために病院でより多くの費用を支払わなければならないからです。この問題を解決するのは私たちの責任です」と彼は語った。\n\nサイフディン氏は、州政府と連邦政府がチームとして働けば、この問題は簡単に解決できると述べた。\n\n第17回サバ州の投票日は11月29日、期日前投票は11月25日に予定されている。\n\n選挙管理委員会（EC）の統計によると、この選挙で責任を果たす資格のある有権者は合計178万4,843人で、内訳は一般有権者1,760,417人、軍人とその配偶者11,697人、警察職員とその配偶者12,729人である。 — ベルナマ",
-   "summary_ja2": "タワウ、11月20日 — 内務省は、両親の非正規結婚により子供が書類を持たないという問題に直面しているサバ州住民に対し、連邦憲法第15A条に基づいて子供の市民権を申請するために名乗り出るよう勧告した。サイフディン氏は、政府は統治の観点から十分な規制や法律、すなわち州政府と内務省との合同委員会の設置という点で正しいことを行ったと述べた。",
-   "summary_ja": "タワウ、11月20日 — 内務省は、両親の不規則な結婚により書類のない子供たちの問題に直面しているサバ州住民に対し、名乗り出るよう勧告した。",
-   "impact": 3,
-   "issues": [
-    "市民権の申請",
-    "教育アクセス",
-    "医療アクセス"
-   ],
-   "figures": []
   }
  ],
- "enriched_at": "2026-12-25T06:50:35Z"
+ "enriched_at": "2026-12-25T18:59:14Z"
 }
