@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-26T13:42:16Z",
- "count": 351,
+ "updated": "2026-12-26T22:17:00Z",
+ "count": 352,
  "tags": {
-  "入管・摘発": 232,
-  "市民権": 43,
-  "無国籍": 42,
-  "子ども": 25,
+  "入管・摘発": 231,
+  "市民権": 44,
+  "無国籍": 43,
+  "子ども": 24,
   "難民": 24,
   "政策・政治": 20,
   "人権・NGO": 12,
@@ -27,13 +27,13 @@
   "Astro Awani": 9,
   "THE MALAYSIA PRESS": 7,
   "Sayang Sabah": 7,
-  "Malay Mail": 7,
+  "Bernama": 6,
+  "Malay Mail": 6,
   "Free Malaysia Today": 6,
   "sabahnewstoday.net": 6,
   "MalaysiaGazette": 5,
   "Malaysiakini": 5,
   "Portal Berita RTM": 5,
-  "Bernama": 4,
   "Buletin TV3": 4,
   "Saluran 122": 4,
   "tvsabahnews.com": 4,
@@ -45,10 +45,10 @@
   "Nabalu News": 3,
   "Sinar Harian": 2,
   "Warta Oriental": 2,
-  "BusinessMirror": 2,
   "Utusan Borneo": 2,
   "PressReader": 2,
   "The Vibes": 2,
+  "Change.org": 2,
   "aliran.com": 1,
   "Newswav": 1,
   "CILISOS": 1,
@@ -56,6 +56,7 @@
   "The Edge Malaysia": 1,
   "DayakDaily": 1,
   "Head Topics": 1,
+  "BusinessMirror": 1,
   "Inquirer.net": 1,
   "Utusan Malaysia": 1,
   "UNHCR - The UN Refugee Agency": 1,
@@ -69,7 +70,6 @@
   "Migrant Times": 1,
   "Facebook": 1,
   "YouTube": 1,
-  "Change.org": 1,
   "South China Morning Post": 1,
   "Options, The Edge": 1,
   "negrosnowdaily.com": 1,
@@ -586,25 +586,24 @@
    "query": "Sabah stateless",
    "id": "9f305360d2a7",
    "tags": [
-    "人権・NGO",
-    "入管・摘発",
-    "無国籍"
+    "無国籍",
+    "人権・NGO"
    ],
-   "title_ja": "",
+   "title_ja": "スハカム氏、無国籍に関する超党派委員会に対するサバ州の提案を歓迎",
    "first_seen": "2026-09-01T11:56:13Z",
    "url_real": "https://www.bernama.com/en/general/news.php?id=2647017",
    "image": "https://www.bernama.com/storage/photos/80e5d1b931eeb9c7543d3a3cdc28277864870a9d562ef",
+   "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRXI6CsvJ9v3Yprta3lrkBZCL-2HU6t7F9gDmzrikvQF-MsXsQEB2HHjMmGQ9h-gDNoV1Y&fopt=w700-h394-rw-dcATCGpKAI",
    "site_name": "BERNAMA",
    "enriched": "ok",
    "enriched_v": 3,
    "body": "“The establishment of the proposed committee provides an opportunity to revisit the recommendations and consider practical measures for their implementation. The initiative also creates room to strengthen existing efforts through a more structured and inclusive approach,” the commission said in a statement.\n\nSuhakam said it had also engaged with various stakeholders and organised the colloquium on identity issues in Sabah in November 2024, which brought together policymakers, community representatives, civil society organisations and other stakeholders.\n\nThe colloquium report recommended a non-partisan approach, improvements in data and research, greater public awareness, and clearer information on the processes for obtaining documentation. Suhakam hopes that the findings and recommendations will serve as a reference for the proposed special select committee.",
-   "summary_ja": "ジム・サバ、不法滞在者、国外退去、タワウ、ヌヌカン、SPLP、",
-   "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRXI6CsvJ9v3Yprta3lrkBZCL-2HU6t7F9gDmzrikvQF-MsXsQEB2HHjMmGQ9h-gDNoV1Y&fopt=w700-h394-rw-dcATCGpKAI",
    "body_ja": "声明によると、インドネシア人全員の拘束者は3歳から68歳までで、成人男性107人、成人女性26人、少年4人、少女7人で構成されており、子供には両親またはそれぞれの付き添いが同伴していた。\n\n彼ら全員は、コタキナバル、パパール、サンダカンの入国者収容所から、関連する法規定に基づいて刑期を終え、パスポートに代わる有効な渡航書類（SPLP）を取得した後に移送された。\n\n「マレーシア入国管理局は、すべての関係者に対し、地域社会の周囲をより警戒し、不法移民の保護や雇用を目的とした共謀を控え、不法移民が関与するあらゆる活動を公式ルートを通じて直ちに報告するよう要請する」と述べた。",
+   "summary_ja2": "声明によると、インドネシア人全員の拘束者は3歳から68歳までで、成人男性107人、成人女性26人、少年4人、少女7人で構成されており、子供には両親またはそれぞれの付き添いが同伴していた。彼ら全員は、コタキナバル、パパール、サンダカンの入国者収容所から、関連する法規定に基づいて刑期を終え、パスポートに代わる有効な渡航書類（SPLP）を取得した後に移送された。「マレーシア入国管理局は、すべての関係者に対し、地域社会の周囲をより警戒し、不法移",
+   "summary_ja": "ジム・サバ、不法滞在者、国外退去、タワウ、ヌヌカン、SPLP、",
    "impact": 5,
    "issues": [],
-   "figures": [],
-   "summary_ja2": "声明によると、インドネシア人全員の拘束者は3歳から68歳までで、成人男性107人、成人女性26人、少年4人、少女7人で構成されており、子供には両親またはそれぞれの付き添いが同伴していた。彼ら全員は、コタキナバル、パパール、サンダカンの入国者収容所から、関連する法規定に基づいて刑期を終え、パスポートに代わる有効な渡航書類（SPLP）を取得した後に移送された。「マレーシア入国管理局は、すべての関係者に対し、地域社会の周囲をより警戒し、不法移"
+   "figures": []
   },
   {
    "title": "SUHAKAM sokong JPK tangani isu tanpa kewarganegaraan di Sabah",
@@ -2415,38 +2414,6 @@
      "raw": "122 children"
     }
    ]
-  },
-  {
-   "title": "Over 1,000 Filipinos, including 122 children, deported from Sabah as crackdown intensifies",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQTUczUDFzTHdkNlFVVGEwMkJZTkpMWWlSWWgxRmVFY3RIc0pGdlVQOFUzVGhfZHFMUG1FU05vTFJJNkxsaU9YV3M3a3FLR1NVOUZfV194Nm03d08zZzRlTWpCNV9TN3gtQnYtdXV6Z25YZEFkaWlpd2VaVjFESldDYkViMjBfS01yM2ZOR3J3eHBjWmhOUXhBeFVOWktQQzd6OTVBc0Rwa2ROd3pjQkljOUxRSEZ5aHBOdGVWQzJDZ09rTFpWVEZ5Tw?oc=5",
-   "source": "BusinessMirror",
-   "date": "2026-11-02T08:00:00Z",
-   "lang": "en",
-   "origin": "news",
-   "query": "Sabah immigration detention OR deportation",
-   "id": "2b5f244bb12e",
-   "tags": [
-    "入管・摘発",
-    "子ども"
-   ],
-   "title_ja": "",
-   "summary_ja": "",
-   "first_seen": "2026-12-26T13:38:37Z",
-   "impact": 0,
-   "issues": [
-    "摘発・収容・送還"
-   ],
-   "figures": [
-    {
-     "n": 122,
-     "kind": "送還",
-     "raw": "122 children"
-    }
-   ],
-   "url_real": "https://businessmirror.com.ph/2026/11/02/over-1000-filipinos-including-122-children-deported-from-sabah-as-crackdown-intensifies/?ki-cf-botcl=1",
-   "enriched": "blocked",
-   "enriched_v": 3
   },
   {
    "title": "800 deportees arrive in Zamboanga from Sabah",
@@ -5101,6 +5068,42 @@
    "figures": []
   },
   {
+   "title": "Sabah Immigration Repatriates 4,750 Illegal Immigrants So Far This Year",
+   "summary": "JIM Sabah, illegals, deport, Tawau, Nunukan, SPLP,",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5kMExDM3BxaXpsTnVhQ0J1cEpId25KbEhwQlh2N3pvWXRadkVHTERqSHlpcThQeUthTkpRTVp5Zkh6MmZQVUZMNUxIcEktMkRMRnpuVXBrZ1E0TTZOLV9KY0ZFZTA?oc=5",
+   "source": "Bernama",
+   "date": "2026-08-20T07:00:00Z",
+   "lang": "en",
+   "origin": "news",
+   "query": "Sabah immigration detention OR deportation",
+   "id": "1ae622bf5b3a",
+   "tags": [
+    "入管・摘発"
+   ],
+   "title_ja": "サバ州移民局、今年これまでに不法移民4,750人を送還",
+   "summary_ja": "ジム・サバ、不法滞在者、国外退去、タワウ、ヌヌカン、SPLP、",
+   "first_seen": "2026-12-26T22:16:55Z",
+   "impact": 0,
+   "issues": [
+    "摘発・収容・送還"
+   ],
+   "figures": [
+    {
+     "n": 4750,
+     "kind": "送還",
+     "raw": "4,750 Illegal Immigrant"
+    }
+   ],
+   "url_real": "https://www.bernama.com/en/general/news.php?id=2597145",
+   "image": "https://www.bernama.com/storage/photos/ce5554f28753da234265dc075320a89b6a8704db83e64",
+   "site_name": "BERNAMA",
+   "body": "The statement said all the Indonesian detainees, aged between three and 68, comprised 107 adult men, 26 adult women, four boys and seven girls, with the children accompanied by their parents or respective escorts.\n\nAll of them, from the Kota Kinabalu, Papar and Sandakan Immigration Detention Depots, were transferred after completing their sentences under the relevant legal provisions and obtaining valid Travel Documents in Lieu of Passport (SPLP).\n\n\"The Immigration Department of Malaysia urges all parties to be more vigilant about their surroundings in the community, refrain from colluding to protect or employ illegal immigrants and immediately report any activities involving illegal immigrants through official channels,\" it said.",
+   "body_ja": "声明によると、インドネシア人全員の拘束者は3歳から68歳までで、成人男性107人、成人女性26人、少年4人、少女7人で構成されており、子供には両親またはそれぞれの付き添いが同伴していた。\n\n彼ら全員は、コタキナバル、パパール、サンダカンの入国者収容所から、関連する法規定に基づいて刑期を終え、パスポートに代わる有効な渡航書類（SPLP）を取得した後に移送された。\n\n「マレーシア入国管理局は、すべての関係者に対し、地域社会の周囲をより警戒し、不法移民の保護や雇用を目的とした共謀を控え、不法移民が関与するあらゆる活動を公式ルートを通じて直ちに報告するよう要請する」と述べた。",
+   "enriched": "ok",
+   "enriched_v": 3,
+   "summary_ja2": "声明によると、インドネシア人全員の拘束者は3歳から68歳までで、成人男性107人、成人女性26人、少年4人、少女7人で構成されており、子供には両親またはそれぞれの付き添いが同伴していた。彼ら全員は、コタキナバル、パパール、サンダカンの入国者収容所から、関連する法規定に基づいて刑期を終え、パスポートに代わる有効な渡航書類（SPLP）を取得した後に移送された。「マレーシア入国管理局は、すべての関係者に対し、地域社会の周囲をより警戒し、不法移"
+  },
+  {
    "title": "Malaysia, Filipina bincang percepat penghantaran pulang PATI di Sabah",
    "summary": "",
    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQV01UT2M0aWRiTi16ZGVZb1pGVGRqYWNTdE1HUWJ3dXNXVlh2bXJVYnJvM0d5ZVJDUDlrQjRNNS02U1pkNWZEcUJjZ0wzWnRiWVRpWnR1TXZoTlExVm9kbko3bEt0MUs3WHY2dDlDWmF0WTN4R182QmdSSHdxNHR4R1lmbHJhQ2FraGNKekJpOFJqbng2cDV1Ni1YWU9fc0NnS1BPcWcyaTc?oc=5",
@@ -6191,10 +6194,10 @@
    ]
   },
   {
-   "title": "Sabah Immigration denies viral claim of Filipino detainee deaths at depot",
+   "title": "Sabah Immigration Denies Viral Claim Of Filipino Detainee Deaths At Depot",
    "summary": "Sabah, Immigration, claims, denies, Filipino, det",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPY2pLX0tOLWNEOFRYWW5hRGZIZnhTNkNOWmpLdDlXdE9uM3pmY25QUVBCTDZnNmktLTRyOThFZzJ4ajRpeHExaEdhcFZ1a1BpT1pHZVJLLVMwN041OGhTV0VBdVpSU3FfOV9LTE9TQ2VDU3ZZZXZia1d0dEVyV1NjanZ6SWRZcUg0LU1ZeEtTZnB2Njc1YzREd0JQX1ZWTlZzaXkyLW96MmZIaHRMNEhWeEZKQzIxMnZBZVcwMW13bDFId3lGMGlNYkxMNNIB0AFBVV95cUxNY1NVdm9WTGJIcDA3VldyX3VDQVk1aWFLOUhreEc0dnVCUG12LXF2RHFaZDg4a1RGQTA1OFlrTGRRSHJlN3RocVZFc0RGeXVuMWJUQ2tIYXE2NWFuNEFxZ3FvOGtvM3JZMExfczNkZGVnTjVJMW90SDNUX294RlFvSE94aV9rUW42Z21RTjdvdWs5cGN2clA1X3Rkb040R1p1T0hmdWpJNE5Pd3FmX0NyWFd4WVRXMF8tWTBaQVE5T3pTUGFUZ1hoQVJna2hkRnpX?oc=5",
-   "source": "Malay Mail",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE55NDVVQTNpVGlnMHl1WFgxWFA5RG52THJFQUFJTUMyV2ZCZ2pTQWUwTEo1QzNsMGotS0RTcHJaY3JlUFpnSV8wTF9qT01RLWhwa1JjUw?oc=5",
+   "source": "Bernama",
    "date": "2026-07-26T07:00:00Z",
    "lang": "en",
    "origin": "news",
@@ -6270,7 +6273,7 @@
    "title_ja": "サバ州入国管理局（JIM）は、過密な収容施設とサバ州のフィリピン国民の死亡に関するソーシャルメディアでのウイルスの主張に関して、正式に否定を発表した。報道は、出回っている画像がジム・サバからのものではないことを明らかにしている",
    "first_seen": "2026-08-30T21:24:05Z",
    "url_real": "https://www.facebook.com/MalaysiaGazette/videos/jim-sabah-nafi-depot-tahanan-sesak-warga-filipina-mati-mgflash-katanya-semua-tah/1569617291421160/",
-   "image": "https://scontent-dfw5-2.xx.fbcdn.net/v/t15.5256-10/755867915_2236356793576228_7363731188607789367_n.jpg?_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=596eb7&_nc_ohc=WrpRCcV21OcQ7kNvwGJbv8F&_nc_oc=AdpKMV59D5r4ApGcnBbm9g1XomKhN3kRgkX4LB2qULS_GlcXebMplQCps-ECjHnyolE&_nc_zt=23&_nc_ht=scontent-dfw5-2.xx&_nc_gid=Ta6OgxE9HmPosj_NW6d68Q&_nc_ss=79389&oh=00_AQWBZugF9_UC43N-GIsSvv-He_Fj-MJEu4bjAIFigOJAHQ&oe=6B357FED",
+   "image": "https://scontent-sea5-1.xx.fbcdn.net/v/t15.5256-10/755867915_2236356793576228_7363731188607789367_n.jpg?_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=596eb7&_nc_ohc=WrpRCcV21OcQ7kNvwGPM836&_nc_oc=AdpXSlWvP_4NF9pJUVYLbdjdVe1iSZvCgrLGG1uaEAI0OPsUY7yJKOApByodbSP4jjY&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&_nc_gid=GWdKdPUewVMfgpMxR_Y1Rg&_nc_ss=79389&oh=00_AQbCrprzBHab8dV0w5PmVL_0MTNuFgMCJJW2BR4lanefEA&oe=6B3628AD",
    "image_alt": "405K views · 4.2K reactions | JIM Sabah Nafi Depot Tahanan Sesak, Warga Filipina Mati  #MGFlash \n\nKatanya, semua tahanan warganegara Filipina yang ditempatkan di Depot Tahanan Imigresen Sabah berada dalam keadaan baik sementara menunggu proses penghantaran pulang ke negara asal. \n\n#malaysiagazette #depottahananimigeresen | Malaysia Gazette",
    "enriched": "nobody",
    "enriched_v": 3,
@@ -7581,7 +7584,7 @@
   {
    "title": "351 PATI diusir pulang ke negara asal",
    "summary": "Tawau: Seramai 351 pendatang asing tanpa izin (PATI) warga Indonesia dan Filipina dihantar pulang ke negara asal menerusi Program Pemindahan Tahanan PATI Siri 7/2026, menjadikan keseluruhan 3,990 PATI sudah diusir dari Sabah setakat enam bulan pertama tahun ini.",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPM3NBTTZ1RUlsNVk1bENGWDZISXphZDVMUjBONklzU1R5WFVMWE82Wm5SUVhhNTdVblpXMF91N3VIODk4LVRKOG5hdE5UR2JwRlpMNjBzRjBna05FNUQ1SmJiUmFibWNjZVZVVzVLM1ZkY2hhYzN1ak9XcjF1eEtkRUJweG10NmxRb2wtemF0QjBmd9IBlwFBVV95cUxQNzIyMlJRQ1NvdHhDVTVOVGVnZXNleElnTkdJcXRlaHoxWWhBaW1QRmIwUUM3bEZncG5FMm1OdmNxVHFPQklOT1RTQlZJNUpZZ1JxeThiMjdhcWRRTDNHakhIRi0xdU1IcF9NMFBxRzNBWE1qN3kzc0dqd1NlbE15bGFtbGwxTkNnNGtoWkFDTDBab1dSTzVr?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNbjdyT0lkSjY0eTdfSHVvd3BLRWJqQmxIcDVtdnpLcU9XLVZmNGx2a2ZFTmxaMWpJV2J6WTRJT28zNERYOTlhenhKM09xWkZldW5xREhMaHo5eDZiSkRsLXlxRWlKZ3ZCbDZGZUNsLW5JNU5WcXJ2c182ZXc3cVpBd1djNEJtQUJSVjA2NHM4VGxkZy1XWER1endlSm9rMHlBa0FyVNIBlwFBVV95cUxQNzIyMlJRQ1NvdHhDVTVOVGVnZXNleElnTkdJcXRlaHoxWWhBaW1QRmIwUUM3bEZncG5FMm1OdmNxVHFPQklOT1RTQlZJNUpZZ1JxeThiMjdhcWRRTDNHakhIRi0xdU1IcF9NMFBxRzNBWE1qN3kzc0dqd1NlbE15bGFtbGwxTkNnNGtoWkFDTDBab1dSTzVr?oc=5",
    "source": "Harian Metro",
    "date": "2026-06-25T07:00:00Z",
    "lang": "ms",
@@ -7787,7 +7790,7 @@
    "title_ja": "マレーシア国際人道支援機関（MHO）は政府に対し、サバ州の無国籍者専用の身分証明書を直ちに作成し、無国籍者が社会から疎外され続けることを防ぐよう要請した。",
    "first_seen": "2026-10-09T18:28:03Z",
    "url_real": "https://www.facebook.com/MalaysiaGazette/posts/pertubuhan-kemanusiaan-masyarakat-antarabangsa-malaysia-mho-menggesa-kerajaan-se/1512165217621511/",
-   "image": "https://scontent-dfw5-3.xx.fbcdn.net/v/t39.99422-6/728819957_27245781978365036_6367236425848268632_n.png?stp=dst-jpg_tt6&cstp=mx1200x1500&ctp=p600x600&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=cae128&_nc_ohc=CEZLd4aul0kQ7kNvwGGHBHD&_nc_oc=Adq6_Itw_koZXnMlTSQefSqSHMpXneVzqGUmfQivvswxlwHCAaSUH7AqE-UROIieggY&_nc_zt=14&_nc_ht=scontent-dfw5-3.xx&_nc_gid=eEQNhzurLeNhW2kXnLTKBA&_nc_ss=79389&oh=00_AQWS4tFalMY5AYkMaA0pygS0EStr1dqv7ehqi_J8YapzMA&oe=6B3588EF",
+   "image": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.99422-6/728819957_27245781978365036_6367236425848268632_n.png?stp=dst-jpg_tt6&cstp=mx1200x1500&ctp=p600x600&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=cae128&_nc_ohc=CEZLd4aul0kQ7kNvwGPhss3&_nc_oc=Adq9DGz_NO-OGBScn-2MR8aJExAYMaoswGW1uPz9sWpuiQM2iOv5MJgchH3wkPxT8y4&_nc_zt=14&_nc_ht=scontent-sea5-1.xx&_nc_gid=-Aursul8BSpnKhFkcbiiOQ&_nc_ss=79389&oh=00_AQZHGyFaSVOjLUZ_7NqY4B6I0ikip3IgQyK2X_UpMk2olA&oe=6B35F96F",
    "image_alt": "Malaysia Gazette",
    "enriched": "nobody",
    "enriched_v": 3,
@@ -8177,7 +8180,7 @@
    "title_ja": "IMM13: サバ州と未だ解決されていない50年前のスキャンダル",
    "first_seen": "2026-09-18T05:02:32Z",
    "url_real": "https://www.youtube.com/watch?v=pbftxPKPDSk",
-   "enriched": "thin",
+   "enriched": "failed",
    "enriched_v": 3,
    "summary_ja2": "YouTube でお気に入りの動画や音楽を楽しみ、オリジナルのコンテンツをアップロードして友だちや家族、世界中の人たちと共有しましょう。",
    "summary_ja": "YouTube でお気に入りの動画や音楽を楽しみ、オリジナルのコンテンツをアップロードして友だちや家族、世界中の人たちと共有しましょう。",
@@ -8653,6 +8656,40 @@
     "難民・UNHCR"
    ],
    "figures": []
+  },
+  {
+   "title": "Mohon Penyelesaian Isu IMM13 & Golongan Stateless Secara Teratur Demi Kedaulatan Sabah",
+   "summary": "Mohon Penyelesaian Isu IMM13 & Golongan Stateless Secara Teratur Demi Kedaulatan Sabah",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQaVN3RGtwOG5pWHdCaU1HVjU0U05sZGlwXzhEVjhIcV9CUklfaG9rSVF0Nm80eEpoZ2otUW0ta0ZuUld3UTBuNWo5cnNiZlltU1dhSW5sUkkzSEVWWWVaUzlhaXNtRl9Pc1IyMUh1U3R6U0hNMTVPaGVNNjc0eEhqdGlLM2ozczNaUFpHV2EtbEY4dUJnMDRHaHp5TjZlSm05NVlvOHZJYnh5X3ZpNnc?oc=5",
+   "source": "Change.org",
+   "date": "2026-06-05T07:00:00Z",
+   "lang": "ms",
+   "origin": "news",
+   "query": "MyKAS OR IMM13 Sabah",
+   "id": "37d6e9035400",
+   "tags": [
+    "無国籍",
+    "市民権"
+   ],
+   "title_ja": "サバ州の主権のためにIMM13と無国籍問題の定期的な解決を求める",
+   "summary_ja": "サバ州の主権のためにIMM13と無国籍問題の定期的な解決を求める",
+   "first_seen": "2026-12-26T22:16:55Z",
+   "impact": 4,
+   "issues": [
+    "身分証・在留資格",
+    "市民権の申請",
+    "摘発・収容・送還",
+    "労働・雇用"
+   ],
+   "figures": [],
+   "url_real": "https://www.change.org/p/mohon-penyelesaian-isu-imm13-golongan-stateless-secara-teratur-demi-kedaulatan-sabah",
+   "image": "https://assets.change.org/photos/2/be/bm/UaBEbMBCMBSAoEe-1600x900-noPad.jpg?1780716861",
+   "site_name": "Change.org",
+   "body": "SINOPSIS PETISYEN Kami, rakyat Sabah dan warganegara Malaysia yang prihatin, tampil memohon ihsan dan mengemukakan cadangan secara baik kepada pihak kerajaan untuk menyusun satu pelan penyelesaian tuntas bagi isu dokumen IMM13 serta rantaian isu golongan tanpa negara (stateless) yang telah berlarutan sekian lama. Kami sangat menghargai segala usaha yang telah dilakukan oleh pihak kerajaan dalam menjaga keharmonian selama ini.\n\nDemi masa depan sosioekonomi dan keselamatan Tanah Air, kami percaya sudah tiba masanya status \"sementara\" ini diberikan satu jalan penyelesaian yang muktamad. Realitinya, isu IMM13 kini telah melahirkan rantaian isu generasi kedua dan ketiga, termasuk kewujudan golongan stateless dan kanak-kanak tanpa dokumen akibat perkahwinan tidak teratur atau ketiadaan pendaftaran kewarganegaraan asal.\n\nSebagai rakyat yang patuh pada undang-undang, kami ingin mengemukakan cadangan dan rayuan secara baik agar keseluruhan rantaian isu ini ditangani mengikut saluran perundangan sedia ada, berlandaskan perlembagaan, dan melalui rantaian birokrasi yang betul demi keadilan semua pihak.\n\n4 SARANAN UTAMA & ASAS PERUNDANGAN Kami dengan rendah diri memohon pihak-pihak berkuasa yang dihormati untuk meneliti saranan berfasa berikut:\n\n1. Memohon Semakan Garis Masa Status IMM13 (Seksyen 55 Akta Imigresen) Asas Fakta: Dokumen IMM13 dikeluarkan di bawah Kuasa Pengecualian Menteri Dalam Negeri Persekutuan (Seksyen 55 Akta Imigresen 1959/63). Permohonan Kami: Kami memohon ihsan pihak KDN untuk meneliti semula keperluan warta pengecualian ini dan menetapkan satu pelan garis masa (timeline) yang bersesuaian untuk menutup skim IMM13 secara berperingkat, memandangkan keadaan di wilayah asal mereka kini sudah kembali aman.\n\n2. Menyokong Saringan Keselamatan Komprehensif Berkenaan Isu Stateless & Ketulenan Dokumen Asas Fakta: Di bawah Bahagian VII Akta Imigresen 1959/63, Ketua Menteri Sabah mempunyai kuasa eksekutif khas untuk mengawal dan menyekat hak tinggal (right to remain) di dalam sempadan Negeri Sabah. Permohonan Kami: Kami memohon dan menyokong penuh agar Kerajaan Negeri Sabah bersama Jabatan Imigresen melaksanakan Saringan Keselamatan dan Pencaman Biometrik yang khusus. Langkah ini penting untuk memisahkan data yang jelas antara pemegang IMM13 yang tulen dengan golongan stateless sedia ada bagi memudahkan fasa penyelesaian.\n\n3. Memohon Penyelesaian Kemanusiaan Bagi Golongan Stateless Melalui Kerangka Undang-Undang Asas Fakta: Golongan stateless atau anak-anak pemegang IMM13 yang tidak didaftarkan kelahirannya tidak boleh diusir begitu sahaja tanpa pengesahan identiti dan kerakyatan oleh negara penerima. Permohonan Kami: Kami memohon pihak KDN and Pihak Berkuasa Negeri menyusun satu mekanisma perundangan yang adil dari sudut kemanusiaan untuk menyelesaikan status dokumentasi golongan stateless ini - sama ada melalui penyelarasan status pekerja asing yang sah, atau dokumentasi khas mengikut lunas undang-undang Malaysia tanpa menggugat hak keutamaan warganegara tempatan.\n\n4. Memohon Rundingan Diplomat G2G untuk Pengeluaran Travel Document (TD) Asas Fakta: Urusan hubungan luar negeri tertakluk di bawah Senarai Persekutuan (Perlembagaan Persekutuan). Proses pemulangan (repatriation) memerlukan pengeluaran Travel Document (TD) atau Sijil Perakuan Cemas oleh Kedutaan Filipina agar mereka diterima masuk ke negara asal secara sah mengikut piagam antarabangsa. Permohonan Kami: Kami memohon agar Menteri Luar Negeri mempermudahkan rundingan diplomatik peringkat tertinggi bersama kerajaan Filipina, supaya pihak kedutaan mereka dapat membantu mengesahkan salasilah keluarga pemegang IMM13 serta keturunan mereka yang berstatus stateless, bagi membolehkan pengeluaran dokumen perjalanan (TD) dilakukan dengan teratur.\n\nKESIMPULAN Kami percaya, kedaulatan undang-undang dan keadilan kemanusiaan akan tercapai dengan jayanya apabila Kerajaan Negeri (melalui kuasa kawalan domestik) dan Kerajaan Persekutuan (melalui punca kuasa akta dan hubungan luar negeri) bekerjasama erat dalam menyelesaikan lambakan dokumentasi dan isu stateless ini secara harmoni.\n\nSila tandatangani petisyen ini sebagai tanda sokongan murni kita sebagai rakyat biasa yang mahukan penyelesaian yang TERATUR, BIJAK, SAHIH, dan BERLANDASKAN UNDANG-UNDANG demi kemakmuran Sabah dan Malaysia.",
+   "body_ja": "嘆願書の概要 私たちサバ州の人々と関係するマレーシア国民は、IMM13文書の問題と長年続いている一連の無国籍問題に対する包括的な解決計画をまとめるための善意を求め、政府に良い提案を提出するために名乗り出た。私たちは、これまで調和を維持するために政府が行ってきたすべての努力に本当に感謝しています。\n\n社会経済の将来と祖国の安全のために、私たちはこの「一時的な」状態に決定的な解決策が与えられる時期が来たと信じています。実際、IMM13問題は現在、非正規結婚や元々の国籍登録の欠如による無国籍者や不法滞在の子供の存在など、第2世代、第3世代の問題の連鎖を引き起こしている。\n\n私たちは法を遵守する国民として、すべての当事者の正義のために、憲法に基づき、既存の法的経路に従って、正しい官僚機構を通じて問題の連鎖全体が処理されるよう、適切な方法で提案や訴えを提出したいと考えています。\n\n4 つの主な勧告と法的根拠 私たちは、尊敬される当局に対し、以下の段階的な勧告を検討するよう謹んで要請します。\n\n1. IMM13 ステータスタイムラインレビューの申請 (移民法第 55 条) 事実の根拠: IMM13 文書は、連邦内務大臣の免除権限 (1959/63 年移民法第 55 条) に基づいて発行されます。私たちの要請: 私たちは、KDN の厚意により、本免除公報の要件を再検討し、本拠地地域の状況が平和に戻ったことを考慮して、IMM13 制度を段階的に閉鎖するための適切なスケジュールを確立するよう要請します。\n\n2. 無国籍問題および文書の真正性に関する包括的な安全検査のサポート 基本事実: 1959/63 年移民法第 7 部に基づき、サバ州州首相はサバ州の国境内に留まる権利を管理および制限する特別な行政権限を有します。私たちの要望: 私たちは、サバ州政府が入国管理局と協力して、特定のセキュリティ検査と生体認証を実施することを要請し、全面的に支持します。このステップは、本物の IMM13 保有者と既存の無国籍グループの間でクリアなデータを分離し、和解段階を促進するために重要です。\n\n3. 基本的な法的枠組みを通じた無国籍者に対する人道的解決策の申請 事実: 無国籍者、または出生が登録されていない IMM13 保有者の子供は、受け入れ国による身元と市民権の確認なしに単純に国外追放することはできません。私たちの要請: 私たちは、KDN と州当局に対し、合法的な外国人労働者の地位の調整、または地元住民の優先権を侵害することなくマレーシア法に基づく特別な文書化を通じて、これらの無国籍者の文書化状況を解決するための人道的観点から公平な法的メカニズムを構築することを要請します。\n\n4. 渡航文書 (TD) の発行のための G2G 外交協議を申請する 事実の根拠: 外交問題は連邦リスト (連邦憲法) の対象となります。本国送還プロセスでは、国際憲章に従って合法的に本国への入国を許可するために、フィリピン大使館による旅行書類（TD）または緊急事態宣言証明書の発行が必要です。私たちの要望：私たちは、外務大臣に対し、フィリピン政府との最高レベルでの外交交渉を促進し、フィリピン大使館がIMM13保持者と無国籍であるその子孫の家系図の確認を支援し、渡航書類（TD）の発行が秩序ある方法で行われることを可能にするよう要請します。\n\n結論 我々は、州政府（国内統制の力を通じて）と連邦政府（行為権と外交関係の源泉を通じて）が文書ダンピングとこの無国籍問題を円満に解決するために緊密に協力するときに、法の支配と人道的正義が首尾よく達成されると信じている。\n\nサバ州とマレーシアの繁栄のため、組織的で賢明で本物の法に基づいた解決策を求める一般の人々としての私たちの純粋な支援のしるしとして、この嘆願書に署名してください。",
+   "enriched": "ok",
+   "enriched_v": 3,
+   "summary_ja2": "嘆願書の概要 私たちサバ州の人々と関係するマレーシア国民は、IMM13文書の問題と長年続いている一連の無国籍問題に対する包括的な解決計画をまとめるための善意を求め、政府に良い提案を提出するために名乗り出た。"
   },
   {
    "title": "Sabah study shows stateless children excluded from healthcare, schooling and social protection systems",
@@ -12989,5 +13026,5 @@
    "figures": []
   }
  ],
- "enriched_at": "2026-12-26T13:45:29Z"
+ "enriched_at": "2026-12-26T22:19:55Z"
 }
