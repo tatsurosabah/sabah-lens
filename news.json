@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-25T18:55:49Z",
+ "updated": "2026-12-26T06:30:20Z",
  "count": 351,
  "tags": {
-  "入管・摘発": 232,
+  "入管・摘発": 231,
   "市民権": 43,
-  "無国籍": 41,
-  "子ども": 25,
+  "無国籍": 42,
+  "子ども": 24,
   "難民": 24,
   "政策・政治": 20,
-  "人権・NGO": 11,
+  "人権・NGO": 12,
   "バジャウ": 11,
   "医療・福祉": 7,
   "ロヒンギャ": 4,
@@ -31,11 +31,11 @@
   "Free Malaysia Today": 6,
   "sabahnewstoday.net": 6,
   "MalaysiaGazette": 5,
+  "Bernama": 5,
   "Malaysiakini": 5,
   "Portal Berita RTM": 5,
   "Buletin TV3": 4,
   "Saluran 122": 4,
-  "Bernama": 4,
   "tvsabahnews.com": 4,
   "Harian Metro": 4,
   "Sabah Post": 4,
@@ -45,7 +45,6 @@
   "Nabalu News": 3,
   "Sinar Harian": 2,
   "Warta Oriental": 2,
-  "BusinessMirror": 2,
   "Utusan Borneo": 2,
   "PressReader": 2,
   "The Vibes": 2,
@@ -56,6 +55,7 @@
   "The Edge Malaysia": 1,
   "DayakDaily": 1,
   "Head Topics": 1,
+  "BusinessMirror": 1,
   "Inquirer.net": 1,
   "Utusan Malaysia": 1,
   "UNHCR - The UN Refugee Agency": 1,
@@ -576,6 +576,34 @@
    "figures": []
   },
   {
+   "title": "SUHAKAM Welcomes Sabah's Proposal For Bipartisan Committee On Statelessness",
+   "summary": "Suhakam, Sabah, special select committee, citizens",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5VZEZGYXdtUXNNNFZIVlRjblZ3dHF1Z3QzQ3kxQy04Sm1LUGd0MFFPSVN6SmE2aTFfcURuYWN2RllXZ2tNNDloUkhuNFI5UmtFaFpWT2lYSW12VVVRM1Z3X00zOGg?oc=5",
+   "source": "Bernama",
+   "date": "2026-12-11T08:00:00Z",
+   "lang": "en",
+   "origin": "news",
+   "query": "Sabah stateless",
+   "id": "9f305360d2a7",
+   "tags": [
+    "無国籍",
+    "人権・NGO"
+   ],
+   "title_ja": "",
+   "summary_ja": "",
+   "first_seen": "2026-12-26T06:29:07Z",
+   "impact": 5,
+   "issues": [],
+   "figures": [],
+   "url_real": "https://www.bernama.com/en/general/news.php?id=2647017",
+   "image": "https://www.bernama.com/storage/photos/80e5d1b931eeb9c7543d3a3cdc28277864870a9d562ef",
+   "site_name": "BERNAMA",
+   "enriched": "ok",
+   "enriched_v": 3,
+   "body": "“The establishment of the proposed committee provides an opportunity to revisit the recommendations and consider practical measures for their implementation. The initiative also creates room to strengthen existing efforts through a more structured and inclusive approach,” the commission said in a statement.\n\nSuhakam said it had also engaged with various stakeholders and organised the colloquium on identity issues in Sabah in November 2024, which brought together policymakers, community representatives, civil society organisations and other stakeholders.\n\nThe colloquium report recommended a non-partisan approach, improvements in data and research, greater public awareness, and clearer information on the processes for obtaining documentation. Suhakam hopes that the findings and recommendations will serve as a reference for the proposed special select committee.",
+   "body_ja": ""
+  },
+  {
    "title": "SUHAKAM sokong JPK tangani isu tanpa kewarganegaraan di Sabah",
    "summary": "Oleh: Mukhriz Mat Husin KUALA LUMPUR: Suruhanjaya Hak Asasi Manusia Malaysia (SUHAKAM) menyokong penubuhan Jawatankuasa Pilihan Khas (JPK) dwipartisan di bawah Dewan Undangan Negeri (DUN) Sabah bagi menangani isu orang tanpa kewarganegaraan dan do...",
    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPTnVkQUxkeFVnMlZuSDRIUXF2aU5UazR2ZU1ad3BLZXJZQ1c3S1ZRMDgyVmhUUmNIS2J0MW5BMGVKWVllZ3NxZ0RJaUVoVDhDWjNya28wRk9Ld1pVbFQ0OWRKUG9wc25aQnFQTV9GWkZXN2toZDZ6YXkwZTBhWmZBWG9iTlRHS1RjUGpXb3VPLVZMOWF2WTRzbnJWeThWUQ?oc=5",
@@ -612,7 +640,7 @@
   {
    "title": "SUHAKAM sokong penubuhan Jawatankuasa Khas Pilihan tangani isu orang tanpa kewarganegaraan, dokumentasi di Sabah",
    "summary": "KUALA LUMPUR: Inisiatif penubuhan Jawatankuasa Pilihan Khas (JPK) dwipartisan di bawah Dewan Undangan Negeri (DUN) Sabah mengenai isu orang tanpa kewarganegaraan dan dokumentasi pengenalan diri, satu langkah konstruktif ke arah menangani isu berkenaan yang berlarutan di negeri itu.",
-   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPT1VqcVd3SndiR1JSMklLN3JaVkNEbFJIY2xmN2ZuLVNlM0lfMHVyXzJLV2g1RDZxSmJuSUhXcHVXQV9JMVdNTHFjVUVHXzV4N1l4MWZFV2Y0ZE82V05BSzR0SDkwQjZ6OFoyYzMzYVNQZkNPOEVhMS1fZVlpT2dEeVpRSDVjbUJnWVVZWVVCQ0VHdEhWUE1YX3FXOThDajdKTk5tSC10czh0dUxtcGdhOTdXRVA2UldiM0NtdXhmOW43UTlrR0FySGF6MU9WQUxhSlVMNnVwenTSAcsBQVVfeXFMTlVIN0lrbTg2NnUyVk1lRWt1WGItVDg4dkltNUVyWkFranoyRXBjUF90YWdNX0VNWVpYdE9mSmw5WW8wVTNkRF9kLVF1YTNqcGx0RDdLdmdKV0JzZEx6bndSTkMxbjhxSW9zWjhQRnlla1oyQkpaZzVtV1BqNTBZLWNpOWtmaXdFWGNyMmZrdlpJWHIwamZpZkdvYjd6YnJIVU9XemYxajJmMVB3VndQMmJ3dXlOQzB4WnRaQ2syLWxVTGh5MHQ1NnF4RWM?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQcXdaOXJjMUM2NEk1YWc1eEN1bk1EYzJLNk1CWld3SGY3MjFpWnJwOVBPTGFWTVVFa0p4dnlpczlaZ2ZPVEM2czJxcTBDM2xOeGxkWjVQNUlmb052OU16SHFNYmlmcWgwOU5aVzhQNW9uNnFVdUVwV0VpZDlXd0FtNXo5VVNJYTVCWmFiWEdyeElMVUdwYUEtRThvdnVIdVU4aU5PbjhpNDgzUElzS3AxSmNrUExrc1F3N25sZktsWFRxRVJtSVHSAcsBQVVfeXFMTlVIN0lrbTg2NnUyVk1lRWt1WGItVDg4dkltNUVyWkFranoyRXBjUF90YWdNX0VNWVpYdE9mSmw5WW8wVTNkRF9kLVF1YTNqcGx0RDdLdmdKV0JzZEx6bndSTkMxbjhxSW9zWjhQRnlla1oyQkpaZzVtV1BqNTBZLWNpOWtmaXdFWGNyMmZrdlpJWHIwamZpZkdvYjd6YnJIVU9XemYxajJmMVB3VndQMmJ3dXlOQzB4WnRaQ2syLWxVTGh5MHQ1NnF4RWM?oc=5",
    "source": "Berita Harian",
    "date": "2026-12-11T08:00:00Z",
    "lang": "ms",
@@ -2384,41 +2412,6 @@
      "raw": "122 children"
     }
    ]
-  },
-  {
-   "title": "Over 1,000 Filipinos, including 122 children, deported from Sabah as crackdown intensifies",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQTUczUDFzTHdkNlFVVGEwMkJZTkpMWWlSWWgxRmVFY3RIc0pGdlVQOFUzVGhfZHFMUG1FU05vTFJJNkxsaU9YV3M3a3FLR1NVOUZfV194Nm03d08zZzRlTWpCNV9TN3gtQnYtdXV6Z25YZEFkaWlpd2VaVjFESldDYkViMjBfS01yM2ZOR3J3eHBjWmhOUXhBeFVOWktQQzd6OTVBc0Rwa2ROd3pjQkljOUxRSEZ5aHBOdGVWQzJDZ09rTFpWVEZ5Tw?oc=5",
-   "source": "BusinessMirror",
-   "date": "2026-11-02T08:00:00Z",
-   "lang": "en",
-   "origin": "news",
-   "query": "Sabah immigration detention OR deportation",
-   "id": "2b5f244bb12e",
-   "tags": [
-    "入管・摘発",
-    "子ども"
-   ],
-   "title_ja": "弾圧激化で122人の子供を含む1,000人以上のフィリピン人がサバ州から強制送還",
-   "summary_ja": "",
-   "first_seen": "2026-12-25T18:55:47Z",
-   "impact": 0,
-   "issues": [
-    "摘発・収容・送還"
-   ],
-   "figures": [
-    {
-     "n": 122,
-     "kind": "送還",
-     "raw": "122 children"
-    }
-   ],
-   "url_real": "https://businessmirror.com.ph/2026/11/02/over-1000-filipinos-including-122-children-deported-from-sabah-as-crackdown-intensifies/?ki-cf-botcl=1",
-   "enriched": "ok",
-   "enriched_v": 3,
-   "body": "This website uses a security service to protect against malicious bots. This page is displayed while the website verifies you are not a bot.\n\nThis verification can take longer due to an older computer or a slow internet connection.",
-   "body_ja": "この Web サイトは、悪意のあるボットから保護するためにセキュリティ サービスを使用しています。このページは、Web サイトがボットではないことを確認しているときに表示されます。\n\n古いコンピュータやインターネット接続が遅い場合、この検証にはさらに時間がかかることがあります。",
-   "summary_ja2": "この Web サイトは、悪意のあるボットから保護するためにセキュリティ サービスを使用しています。このページは、Web サイトがボットではないことを確認しているときに表示されます。古いコンピュータやインターネット接続が遅い場合、この検証にはさらに時間がかかることがあります。"
   },
   {
    "title": "800 deportees arrive in Zamboanga from Sabah",
@@ -6279,7 +6272,7 @@
    "title_ja": "サバ州入国管理局（JIM）は、過密な収容施設とサバ州のフィリピン国民の死亡に関するソーシャルメディアでのウイルスの主張に関して、正式に否定を発表した。報道は、出回っている画像がジム・サバからのものではないことを明らかにしている",
    "first_seen": "2026-08-30T21:24:05Z",
    "url_real": "https://www.facebook.com/MalaysiaGazette/videos/jim-sabah-nafi-depot-tahanan-sesak-warga-filipina-mati-mgflash-katanya-semua-tah/1569617291421160/",
-   "image": "https://scontent-sea5-1.xx.fbcdn.net/v/t15.5256-10/755867915_2236356793576228_7363731188607789367_n.jpg?_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=596eb7&_nc_ohc=WrpRCcV21OcQ7kNvwG_jJIF&_nc_oc=Adp8trR-5950_Q6UP16I-uj0DFpx7yywBWsViWBv57Ya350sq0mv040KP3vQt8NR8Wc&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&_nc_gid=9xWJicad0xWTvnVoETDUJg&_nc_ss=79389&oh=00_AQXRiczIh6rQTH0X7iv7-Yw9Bv1H_-tyqj3pzO93tEKmkQ&oe=6B349EED",
+   "image": "https://scontent-sea5-1.xx.fbcdn.net/v/t15.5256-10/755867915_2236356793576228_7363731188607789367_n.jpg?_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=596eb7&_nc_ohc=WrpRCcV21OcQ7kNvwEFxX11&_nc_oc=Adot5MMKepViTAgP2pz-ItD8NUEP5Mgm06aDMeq0tRUIE2V_rI9qn8OaKE_KO1WuOL4&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&_nc_gid=z-4YiKfvZde6ayiOcvPOiw&_nc_ss=79389&oh=00_AQXNeOp7M1HLz_jRrkj_7rbJLGK5K7b9G0JikHjenYIDKQ&oe=6B3547AD",
    "image_alt": "405K views · 4.2K reactions | JIM Sabah Nafi Depot Tahanan Sesak, Warga Filipina Mati  #MGFlash \n\nKatanya, semua tahanan warganegara Filipina yang ditempatkan di Depot Tahanan Imigresen Sabah berada dalam keadaan baik sementara menunggu proses penghantaran pulang ke negara asal. \n\n#malaysiagazette #depottahananimigeresen | Malaysia Gazette",
    "enriched": "nobody",
    "enriched_v": 3,
@@ -7796,7 +7789,7 @@
    "title_ja": "マレーシア国際人道支援機関（MHO）は政府に対し、サバ州の無国籍者専用の身分証明書を直ちに作成し、無国籍者が社会から疎外され続けることを防ぐよう要請した。",
    "first_seen": "2026-10-09T18:28:03Z",
    "url_real": "https://www.facebook.com/MalaysiaGazette/posts/pertubuhan-kemanusiaan-masyarakat-antarabangsa-malaysia-mho-menggesa-kerajaan-se/1512165217621511/",
-   "image": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.99422-6/728819957_27245781978365036_6367236425848268632_n.png?stp=dst-jpg_tt6&cstp=mx1200x1500&ctp=p600x600&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=cae128&_nc_ohc=CEZLd4aul0kQ7kNvwGRVxyQ&_nc_oc=AdpCn6uBOFwv55aQ7KfdXO70PAC0uXmiK3Q7f2xOxnwO4wj8xRAK1BuAvbMKV-y8xjI&_nc_zt=14&_nc_ht=scontent-sea5-1.xx&_nc_gid=K0rDyt7_KlAYHRXkmRsIyw&_nc_ss=79389&oh=00_AQXJgHU-VD8-Tbv6SEt3jJUpaKV1cy4eplihCGe0Lc13-g&oe=6B34A7EF",
+   "image": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.99422-6/728819957_27245781978365036_6367236425848268632_n.png?stp=dst-jpg_tt6&cstp=mx1200x1500&ctp=p600x600&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=cae128&_nc_ohc=CEZLd4aul0kQ7kNvwHPLkZR&_nc_oc=AdqSWp6oVgS9N1OO5Fx9dY3QtO3CJNB2JW-pkq_mHTk0qLHxcyBQaGPOVFe9LWlAx2g&_nc_zt=14&_nc_ht=scontent-sea5-1.xx&_nc_gid=hQg5Z00e8Q2euR-BOmh7Wg&_nc_ss=79389&oh=00_AQUcpLV_eTD44s2X38Tb-Q5Oi2uO47-5UCRtqbkeidexGg&oe=6B35186F",
    "image_alt": "Malaysia Gazette",
    "enriched": "nobody",
    "enriched_v": 3,
@@ -8185,8 +8178,8 @@
    ],
    "title_ja": "IMM13: サバ州と未だ解決されていない50年前のスキャンダル",
    "first_seen": "2026-09-18T05:02:32Z",
-   "url_real": "https://www.youtube.com/watch?si=UfEjwn6yWvQdZ5t7&v=pbftxPKPDSk&feature=youtu.be",
-   "enriched": "failed",
+   "url_real": "https://www.youtube.com/watch?v=pbftxPKPDSk",
+   "enriched": "thin",
    "enriched_v": 3,
    "summary_ja2": "YouTube でお気に入りの動画や音楽を楽しみ、オリジナルのコンテンツをアップロードして友だちや家族、世界中の人たちと共有しましょう。",
    "summary_ja": "YouTube でお気に入りの動画や音楽を楽しみ、オリジナルのコンテンツをアップロードして友だちや家族、世界中の人たちと共有しましょう。",
@@ -8968,7 +8961,7 @@
    "url_real": "https://www.dailyexpress.com.my/news/282174/perlu-tindakan-segera-isu-tanpa-kewarganegaraan-cadangan-mykas/",
    "image": "https://www.dailyexpress.com.my/uploads/news2/2026/05/Jafery_Jomion_2.jpg",
    "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS2rAwDeJTJUuVPbIjgVI38xc4N0bMFk2jJRp4tPT6D1BavH5Y0o3isgygv4Gssr3dWzj_Yx8Oyf2ow0w",
-   "enriched": "blocked",
+   "enriched": "failed",
    "enriched_v": 3,
    "summary_ja2": "コタキナバル：外国人労働者雇用主協会（ペマバ）サバ州支部は、サバ州の無国籍者問題に対処するために直ちに行動を起こすよう政府に要請し、この提案を支持する。",
    "summary_ja": "コタキナバル：外国人労働者雇用主協会（ペマバ）サバ州支部は、サバ州の無国籍者問題に対処するために直ちに行動を起こすよう政府に要請し、この提案を支持する。",
@@ -8999,7 +8992,7 @@
    "url_real": "https://www.dailyexpress.com.my/news/282132/action-urged-on-stateless-issue-mykas-proposal/",
    "image": "https://www.dailyexpress.com.my/uploads/news2/2026/05/Jafery_Jomion_2.jpg",
    "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS2rAwDeJTJUuVPbIjgVI38xc4N0bMFk2jJRp4tPT6D1BavH5Y0o3isgygv4Gssr3dWzj_Yx8Oyf2ow0w",
-   "enriched": "blocked",
+   "enriched": "failed",
    "enriched_v": 3,
    "summary_ja2": "コタキナバル：外国人労働者雇用者協会（ペマバ）サバ州支部は、MyKAS発行提案を支持し、サバ州の無国籍者に対処するための政府の緊急措置を要請した。",
    "summary_ja": "コタキナバル：外国人労働者雇用者協会（ペマバ）サバ州支部は、MyKAS発行提案を支持し、サバ州の無国籍者に対処するための政府の緊急措置を要請した。",
@@ -9158,7 +9151,7 @@
    "url_real": "https://www.dailyexpress.com.my/news/281911/improve-rather-than-replace-mykas-malaysia-international-humanitarian-organisation/",
    "image": "https://www.dailyexpress.com.my/uploads/news2/2026/05/MHO_220526.jpg",
    "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSazZjp8cq7-fgd9-DFkJSq8JWHUS9Afu4Gn6FUYSftnqcMnXDhZcMCXpanigVSuj_Uhdg&fopt=w736-h375-rw-dcBTGSo5ypkS0C",
-   "enriched": "blocked",
+   "enriched": "failed",
    "enriched_v": 3,
    "summary_ja2": "コタキナバル：マレーシア国際人道機関（MHO）は連邦政府に対し、グリーン一時滞在（MyKAS）政策を改訂するよう要請し、厳格な要件は以下のとおりであると警告した。",
    "summary_ja": "コタキナバル：マレーシア国際人道機関（MHO）は連邦政府に対し、グリーン一時滞在（MyKAS）政策を改訂するよう要請し、厳格な要件は以下のとおりであると警告した。",
@@ -9766,7 +9759,7 @@
   {
    "title": "MHO backs MyKAS card for stateless people to address documentation crisis",
    "summary": "KUALA LUMPUR: A humanitarian organisation has called on the Home Ministry to extend the MyKAS temporary resident identity card to stateless to address a long-running documentation crisis that poses risks to both the affected individuals and national security.",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQS1E1bGZlZmlwRmd0dmdXVHdVSnUyaVRRanljYXJJRkJ4dE1lcUQyREZEZkJSNTN6eXFnUHlxSE1FdTNQLWdybk9ROEFKOFBIYnF0dFZUc1Z6Z3Radlh5ODRtVkNobXFNWkM5Y1BhVkdrX3VsaGVvbFJPZlFyaEFFbDhiZVpXSzk1OWlzb2Q4aW1GUmF4S2RIelJZT3BldDNRZksxWFRrVV9BTXhrMHJWZ0J3dVVaRnJNZGRBaGJKeWd5WEdXR2xUUmlmd9IBvgFBVV95cUxQT2pXTm5PZlI1Z0FTaUZiRmVCaVUyLUNHUHFaS0tIclRaLWk4WXlMNkJWQkRjS01NZVEyblZETmFzUmE4RFozNnFaeUFtY05TeGZES0dZTDFLR2lJLVZEWHdtWFFjTlB4eGpYdkRsV0ZrS2xGNFdHQ25LOTJZMEJhRDhGdTZ1X1U1Rmdxa1BubmNwd1dLcHB0M0c3aXNUVUpJZzU4cGh6Vk43eW8tOXZEU2NDcmNoZHFabUFXMktn?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPV1ZZZnRRZzBzbGFyOWliLUxoZUZUb0JFOGhrcW45TFhHS094MENGUmd1aGFGRHA5UENMbjcwQlp2NUN4czdidzc0RFpFRzQ1SmhsSENHdUdYTVZ0TDdWNnl0NllfZjNTUUNOcVFyNkJfdnhoaG16aE1rNkhqQ3h5YUFEVkpxYVpGYWJRTjFwY2YxdDBlWVhCR290WXIyZTZpSmtCTGliMElRcVFyT2h5ZEhMeXJRU09N0gG-AUFVX3lxTFBPaldObk9mUjVnQVNpRmJGZUJpVTItQ0dQcVpLS0hyVFotaThZeUw2QlZCRGNLTU1lUTJuVkROYXNSYThEWjM2cVp5QW1jTlN4ZkRLR1lMMUtHaUktVkRYd21YUWNOUHh4alh2RGxXRmtLbEY0V0dDbks5MlkwQmFEOEZ1NnVfVTVGZ3FrUG5uY3B3V0twcHQzRzdpc1RVSklnNThwaHpWTjd5by05dkRTY0NyY2hkcVptQVcyS2c?oc=5",
    "source": "NST Online",
    "date": "2026-05-06T07:00:00Z",
    "lang": "en",
@@ -12998,5 +12991,5 @@
    "figures": []
   }
  ],
- "enriched_at": "2026-12-25T18:59:14Z"
+ "enriched_at": "2026-12-26T06:32:48Z"
 }
