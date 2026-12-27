@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-26T22:17:00Z",
+ "updated": "2026-12-27T06:19:55Z",
  "count": 352,
  "tags": {
-  "入管・摘発": 231,
+  "入管・摘発": 232,
   "市民権": 44,
   "無国籍": 43,
-  "子ども": 24,
+  "子ども": 25,
   "難民": 24,
   "政策・政治": 20,
   "人権・NGO": 12,
@@ -27,11 +27,11 @@
   "Astro Awani": 9,
   "THE MALAYSIA PRESS": 7,
   "Sayang Sabah": 7,
-  "Bernama": 6,
   "Malay Mail": 6,
   "Free Malaysia Today": 6,
   "sabahnewstoday.net": 6,
   "MalaysiaGazette": 5,
+  "Bernama": 5,
   "Malaysiakini": 5,
   "Portal Berita RTM": 5,
   "Buletin TV3": 4,
@@ -45,6 +45,7 @@
   "Nabalu News": 3,
   "Sinar Harian": 2,
   "Warta Oriental": 2,
+  "BusinessMirror": 2,
   "Utusan Borneo": 2,
   "PressReader": 2,
   "The Vibes": 2,
@@ -56,7 +57,6 @@
   "The Edge Malaysia": 1,
   "DayakDaily": 1,
   "Head Topics": 1,
-  "BusinessMirror": 1,
   "Inquirer.net": 1,
   "Utusan Malaysia": 1,
   "UNHCR - The UN Refugee Agency": 1,
@@ -586,8 +586,9 @@
    "query": "Sabah stateless",
    "id": "9f305360d2a7",
    "tags": [
-    "無国籍",
-    "人権・NGO"
+    "人権・NGO",
+    "入管・摘発",
+    "無国籍"
    ],
    "title_ja": "スハカム氏、無国籍に関する超党派委員会に対するサバ州の提案を歓迎",
    "first_seen": "2026-09-01T11:56:13Z",
@@ -2414,6 +2415,38 @@
      "raw": "122 children"
     }
    ]
+  },
+  {
+   "title": "Over 1,000 Filipinos, including 122 children, deported from Sabah as crackdown intensifies",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQTUczUDFzTHdkNlFVVGEwMkJZTkpMWWlSWWgxRmVFY3RIc0pGdlVQOFUzVGhfZHFMUG1FU05vTFJJNkxsaU9YV3M3a3FLR1NVOUZfV194Nm03d08zZzRlTWpCNV9TN3gtQnYtdXV6Z25YZEFkaWlpd2VaVjFESldDYkViMjBfS01yM2ZOR3J3eHBjWmhOUXhBeFVOWktQQzd6OTVBc0Rwa2ROd3pjQkljOUxRSEZ5aHBOdGVWQzJDZ09rTFpWVEZ5Tw?oc=5",
+   "source": "BusinessMirror",
+   "date": "2026-11-02T08:00:00Z",
+   "lang": "en",
+   "origin": "news",
+   "query": "Sabah immigration detention OR deportation",
+   "id": "2b5f244bb12e",
+   "tags": [
+    "入管・摘発",
+    "子ども"
+   ],
+   "title_ja": "弾圧激化で122人の子供を含む1,000人以上のフィリピン人がサバ州から強制送還",
+   "summary_ja": "",
+   "first_seen": "2026-12-27T06:19:53Z",
+   "impact": 0,
+   "issues": [
+    "摘発・収容・送還"
+   ],
+   "figures": [
+    {
+     "n": 122,
+     "kind": "送還",
+     "raw": "122 children"
+    }
+   ],
+   "url_real": "https://businessmirror.com.ph/2026/11/02/over-1000-filipinos-including-122-children-deported-from-sabah-as-crackdown-intensifies/?ki-cf-botcl=1",
+   "enriched": "blocked",
+   "enriched_v": 3
   },
   {
    "title": "800 deportees arrive in Zamboanga from Sabah",
@@ -5068,42 +5101,6 @@
    "figures": []
   },
   {
-   "title": "Sabah Immigration Repatriates 4,750 Illegal Immigrants So Far This Year",
-   "summary": "JIM Sabah, illegals, deport, Tawau, Nunukan, SPLP,",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5kMExDM3BxaXpsTnVhQ0J1cEpId25KbEhwQlh2N3pvWXRadkVHTERqSHlpcThQeUthTkpRTVp5Zkh6MmZQVUZMNUxIcEktMkRMRnpuVXBrZ1E0TTZOLV9KY0ZFZTA?oc=5",
-   "source": "Bernama",
-   "date": "2026-08-20T07:00:00Z",
-   "lang": "en",
-   "origin": "news",
-   "query": "Sabah immigration detention OR deportation",
-   "id": "1ae622bf5b3a",
-   "tags": [
-    "入管・摘発"
-   ],
-   "title_ja": "サバ州移民局、今年これまでに不法移民4,750人を送還",
-   "summary_ja": "ジム・サバ、不法滞在者、国外退去、タワウ、ヌヌカン、SPLP、",
-   "first_seen": "2026-12-26T22:16:55Z",
-   "impact": 0,
-   "issues": [
-    "摘発・収容・送還"
-   ],
-   "figures": [
-    {
-     "n": 4750,
-     "kind": "送還",
-     "raw": "4,750 Illegal Immigrant"
-    }
-   ],
-   "url_real": "https://www.bernama.com/en/general/news.php?id=2597145",
-   "image": "https://www.bernama.com/storage/photos/ce5554f28753da234265dc075320a89b6a8704db83e64",
-   "site_name": "BERNAMA",
-   "body": "The statement said all the Indonesian detainees, aged between three and 68, comprised 107 adult men, 26 adult women, four boys and seven girls, with the children accompanied by their parents or respective escorts.\n\nAll of them, from the Kota Kinabalu, Papar and Sandakan Immigration Detention Depots, were transferred after completing their sentences under the relevant legal provisions and obtaining valid Travel Documents in Lieu of Passport (SPLP).\n\n\"The Immigration Department of Malaysia urges all parties to be more vigilant about their surroundings in the community, refrain from colluding to protect or employ illegal immigrants and immediately report any activities involving illegal immigrants through official channels,\" it said.",
-   "body_ja": "声明によると、インドネシア人全員の拘束者は3歳から68歳までで、成人男性107人、成人女性26人、少年4人、少女7人で構成されており、子供には両親またはそれぞれの付き添いが同伴していた。\n\n彼ら全員は、コタキナバル、パパール、サンダカンの入国者収容所から、関連する法規定に基づいて刑期を終え、パスポートに代わる有効な渡航書類（SPLP）を取得した後に移送された。\n\n「マレーシア入国管理局は、すべての関係者に対し、地域社会の周囲をより警戒し、不法移民の保護や雇用を目的とした共謀を控え、不法移民が関与するあらゆる活動を公式ルートを通じて直ちに報告するよう要請する」と述べた。",
-   "enriched": "ok",
-   "enriched_v": 3,
-   "summary_ja2": "声明によると、インドネシア人全員の拘束者は3歳から68歳までで、成人男性107人、成人女性26人、少年4人、少女7人で構成されており、子供には両親またはそれぞれの付き添いが同伴していた。彼ら全員は、コタキナバル、パパール、サンダカンの入国者収容所から、関連する法規定に基づいて刑期を終え、パスポートに代わる有効な渡航書類（SPLP）を取得した後に移送された。「マレーシア入国管理局は、すべての関係者に対し、地域社会の周囲をより警戒し、不法移"
-  },
-  {
    "title": "Malaysia, Filipina bincang percepat penghantaran pulang PATI di Sabah",
    "summary": "",
    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQV01UT2M0aWRiTi16ZGVZb1pGVGRqYWNTdE1HUWJ3dXNXVlh2bXJVYnJvM0d5ZVJDUDlrQjRNNS02U1pkNWZEcUJjZ0wzWnRiWVRpWnR1TXZoTlExVm9kbko3bEt0MUs3WHY2dDlDWmF0WTN4R182QmdSSHdxNHR4R1lmbHJhQ2FraGNKekJpOFJqbng2cDV1Ni1YWU9fc0NnS1BPcWcyaTc?oc=5",
@@ -6273,8 +6270,8 @@
    "title_ja": "サバ州入国管理局（JIM）は、過密な収容施設とサバ州のフィリピン国民の死亡に関するソーシャルメディアでのウイルスの主張に関して、正式に否定を発表した。報道は、出回っている画像がジム・サバからのものではないことを明らかにしている",
    "first_seen": "2026-08-30T21:24:05Z",
    "url_real": "https://www.facebook.com/MalaysiaGazette/videos/jim-sabah-nafi-depot-tahanan-sesak-warga-filipina-mati-mgflash-katanya-semua-tah/1569617291421160/",
-   "image": "https://scontent-sea5-1.xx.fbcdn.net/v/t15.5256-10/755867915_2236356793576228_7363731188607789367_n.jpg?_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=596eb7&_nc_ohc=WrpRCcV21OcQ7kNvwGPM836&_nc_oc=AdpXSlWvP_4NF9pJUVYLbdjdVe1iSZvCgrLGG1uaEAI0OPsUY7yJKOApByodbSP4jjY&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&_nc_gid=GWdKdPUewVMfgpMxR_Y1Rg&_nc_ss=79389&oh=00_AQbCrprzBHab8dV0w5PmVL_0MTNuFgMCJJW2BR4lanefEA&oe=6B3628AD",
-   "image_alt": "405K views · 4.2K reactions | JIM Sabah Nafi Depot Tahanan Sesak, Warga Filipina Mati  #MGFlash \n\nKatanya, semua tahanan warganegara Filipina yang ditempatkan di Depot Tahanan Imigresen Sabah berada dalam keadaan baik sementara menunggu proses penghantaran pulang ke negara asal. \n\n#malaysiagazette #depottahananimigeresen | Malaysia Gazette",
+   "image": "https://scontent-dfw5-2.xx.fbcdn.net/v/t15.5256-10/755867915_2236356793576228_7363731188607789367_n.jpg?_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=596eb7&_nc_ohc=xs4PFLpWxvEQ7kNvwFLvjXS&_nc_oc=AdpoB1f61R3CIz-b75GrPgojl7Ztqjjgsi2IGtqcuD4CqGeyJaW2i6Gwtuq4byZjvlg&_nc_zt=23&_nc_ht=scontent-dfw5-2.xx&_nc_gid=5npdbtw3xXCDGk9wyIUddw&_nc_ss=79389&oh=00_AQbtd5aL70KstmXZUjuTgv4Ug3BQMJ8zZkDdpxk6w01y0A&oe=6B36992D",
+   "image_alt": "4.2K reactions · 1.2K shares | JIM Sabah Nafi Depot Tahanan Sesak, Warga Filipina Mati  #MGFlash \n\nKatanya, semua tahanan warganegara Filipina yang ditempatkan di Depot Tahanan Imigresen Sabah berada dalam keadaan baik sementara menunggu proses penghantaran pulang ke negara asal. \n\n#malaysiagazette #depottahananimigeresen | Malaysia Gazette",
    "enriched": "nobody",
    "enriched_v": 3,
    "summary_ja2": "ジム・サバ州、超満員の拘置所を否定、フィリピン人死亡 #MGFlash   同氏は、サバ州入国管理所に収容されているフィリピン人全員の健康状態は良好だと述べた。",
@@ -7584,7 +7581,7 @@
   {
    "title": "351 PATI diusir pulang ke negara asal",
    "summary": "Tawau: Seramai 351 pendatang asing tanpa izin (PATI) warga Indonesia dan Filipina dihantar pulang ke negara asal menerusi Program Pemindahan Tahanan PATI Siri 7/2026, menjadikan keseluruhan 3,990 PATI sudah diusir dari Sabah setakat enam bulan pertama tahun ini.",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNbjdyT0lkSjY0eTdfSHVvd3BLRWJqQmxIcDVtdnpLcU9XLVZmNGx2a2ZFTmxaMWpJV2J6WTRJT28zNERYOTlhenhKM09xWkZldW5xREhMaHo5eDZiSkRsLXlxRWlKZ3ZCbDZGZUNsLW5JNU5WcXJ2c182ZXc3cVpBd1djNEJtQUJSVjA2NHM4VGxkZy1XWER1endlSm9rMHlBa0FyVNIBlwFBVV95cUxQNzIyMlJRQ1NvdHhDVTVOVGVnZXNleElnTkdJcXRlaHoxWWhBaW1QRmIwUUM3bEZncG5FMm1OdmNxVHFPQklOT1RTQlZJNUpZZ1JxeThiMjdhcWRRTDNHakhIRi0xdU1IcF9NMFBxRzNBWE1qN3kzc0dqd1NlbE15bGFtbGwxTkNnNGtoWkFDTDBab1dSTzVr?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPM3NBTTZ1RUlsNVk1bENGWDZISXphZDVMUjBONklzU1R5WFVMWE82Wm5SUVhhNTdVblpXMF91N3VIODk4LVRKOG5hdE5UR2JwRlpMNjBzRjBna05FNUQ1SmJiUmFibWNjZVZVVzVLM1ZkY2hhYzN1ak9XcjF1eEtkRUJweG10NmxRb2wtemF0QjBmd9IBlwFBVV95cUxQNzIyMlJRQ1NvdHhDVTVOVGVnZXNleElnTkdJcXRlaHoxWWhBaW1QRmIwUUM3bEZncG5FMm1OdmNxVHFPQklOT1RTQlZJNUpZZ1JxeThiMjdhcWRRTDNHakhIRi0xdU1IcF9NMFBxRzNBWE1qN3kzc0dqd1NlbE15bGFtbGwxTkNnNGtoWkFDTDBab1dSTzVr?oc=5",
    "source": "Harian Metro",
    "date": "2026-06-25T07:00:00Z",
    "lang": "ms",
@@ -7790,7 +7787,7 @@
    "title_ja": "マレーシア国際人道支援機関（MHO）は政府に対し、サバ州の無国籍者専用の身分証明書を直ちに作成し、無国籍者が社会から疎外され続けることを防ぐよう要請した。",
    "first_seen": "2026-10-09T18:28:03Z",
    "url_real": "https://www.facebook.com/MalaysiaGazette/posts/pertubuhan-kemanusiaan-masyarakat-antarabangsa-malaysia-mho-menggesa-kerajaan-se/1512165217621511/",
-   "image": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.99422-6/728819957_27245781978365036_6367236425848268632_n.png?stp=dst-jpg_tt6&cstp=mx1200x1500&ctp=p600x600&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=cae128&_nc_ohc=CEZLd4aul0kQ7kNvwGPhss3&_nc_oc=Adq9DGz_NO-OGBScn-2MR8aJExAYMaoswGW1uPz9sWpuiQM2iOv5MJgchH3wkPxT8y4&_nc_zt=14&_nc_ht=scontent-sea5-1.xx&_nc_gid=-Aursul8BSpnKhFkcbiiOQ&_nc_ss=79389&oh=00_AQZHGyFaSVOjLUZ_7NqY4B6I0ikip3IgQyK2X_UpMk2olA&oe=6B35F96F",
+   "image": "https://scontent-dfw5-3.xx.fbcdn.net/v/t39.99422-6/728819957_27245781978365036_6367236425848268632_n.png?stp=dst-jpg_tt6&cstp=mx1200x1500&ctp=p600x600&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=cae128&_nc_ohc=CEZLd4aul0kQ7kNvwFr_L88&_nc_oc=AdqjEIA5amBBd-9J6AnN7szL1pEY6ASH-5-CuF4YwkqLoxe5gQUdXOHrhN7TPRvT4P8&_nc_zt=14&_nc_ht=scontent-dfw5-3.xx&_nc_gid=KYHlcFZAFd46-ozzUgGpbg&_nc_ss=79389&oh=00_AQbWaReViiieVG28KbXprW1-vYWE4Orxho0BUEgXIh2MxA&oe=6B3669EF",
    "image_alt": "Malaysia Gazette",
    "enriched": "nobody",
    "enriched_v": 3,
@@ -8180,7 +8177,7 @@
    "title_ja": "IMM13: サバ州と未だ解決されていない50年前のスキャンダル",
    "first_seen": "2026-09-18T05:02:32Z",
    "url_real": "https://www.youtube.com/watch?v=pbftxPKPDSk",
-   "enriched": "failed",
+   "enriched": "thin",
    "enriched_v": 3,
    "summary_ja2": "YouTube でお気に入りの動画や音楽を楽しみ、オリジナルのコンテンツをアップロードして友だちや家族、世界中の人たちと共有しましょう。",
    "summary_ja": "YouTube でお気に入りの動画や音楽を楽しみ、オリジナルのコンテンツをアップロードして友だちや家族、世界中の人たちと共有しましょう。",
@@ -10974,11 +10971,11 @@
    "date": "2026-03-31T07:00:00Z",
    "lang": "en",
    "origin": "news",
-   "query": "Sabah stateless",
+   "query": "\"Bajau Laut\"",
    "id": "f97cc4562358",
    "tags": [
-    "バジャウ",
-    "無国籍"
+    "無国籍",
+    "バジャウ"
    ],
    "title_ja": "無国籍バジャウ・ラウト4人が起訴、3人が保釈",
    "first_seen": "2026-08-09T01:55:15Z",
@@ -13026,5 +13023,5 @@
    "figures": []
   }
  ],
- "enriched_at": "2026-12-26T22:19:55Z"
+ "enriched_at": "2026-12-27T06:23:12Z"
 }
