@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-27T06:19:55Z",
- "count": 352,
+ "updated": "2026-12-27T13:50:18Z",
+ "count": 350,
  "tags": {
-  "入管・摘発": 232,
+  "入管・摘発": 230,
   "市民権": 44,
   "無国籍": 43,
-  "子ども": 25,
+  "子ども": 24,
   "難民": 24,
   "政策・政治": 20,
   "人権・NGO": 12,
@@ -27,15 +27,15 @@
   "Astro Awani": 9,
   "THE MALAYSIA PRESS": 7,
   "Sayang Sabah": 7,
+  "Bernama": 6,
   "Malay Mail": 6,
-  "Free Malaysia Today": 6,
   "sabahnewstoday.net": 6,
   "MalaysiaGazette": 5,
-  "Bernama": 5,
   "Malaysiakini": 5,
   "Portal Berita RTM": 5,
   "Buletin TV3": 4,
   "Saluran 122": 4,
+  "Free Malaysia Today": 4,
   "tvsabahnews.com": 4,
   "Harian Metro": 4,
   "Sabah Post": 4,
@@ -45,7 +45,6 @@
   "Nabalu News": 3,
   "Sinar Harian": 2,
   "Warta Oriental": 2,
-  "BusinessMirror": 2,
   "Utusan Borneo": 2,
   "PressReader": 2,
   "The Vibes": 2,
@@ -57,6 +56,7 @@
   "The Edge Malaysia": 1,
   "DayakDaily": 1,
   "Head Topics": 1,
+  "BusinessMirror": 1,
   "Inquirer.net": 1,
   "Utusan Malaysia": 1,
   "UNHCR - The UN Refugee Agency": 1,
@@ -586,9 +586,8 @@
    "query": "Sabah stateless",
    "id": "9f305360d2a7",
    "tags": [
-    "人権・NGO",
-    "入管・摘発",
-    "無国籍"
+    "無国籍",
+    "人権・NGO"
    ],
    "title_ja": "スハカム氏、無国籍に関する超党派委員会に対するサバ州の提案を歓迎",
    "first_seen": "2026-09-01T11:56:13Z",
@@ -2415,38 +2414,6 @@
      "raw": "122 children"
     }
    ]
-  },
-  {
-   "title": "Over 1,000 Filipinos, including 122 children, deported from Sabah as crackdown intensifies",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQTUczUDFzTHdkNlFVVGEwMkJZTkpMWWlSWWgxRmVFY3RIc0pGdlVQOFUzVGhfZHFMUG1FU05vTFJJNkxsaU9YV3M3a3FLR1NVOUZfV194Nm03d08zZzRlTWpCNV9TN3gtQnYtdXV6Z25YZEFkaWlpd2VaVjFESldDYkViMjBfS01yM2ZOR3J3eHBjWmhOUXhBeFVOWktQQzd6OTVBc0Rwa2ROd3pjQkljOUxRSEZ5aHBOdGVWQzJDZ09rTFpWVEZ5Tw?oc=5",
-   "source": "BusinessMirror",
-   "date": "2026-11-02T08:00:00Z",
-   "lang": "en",
-   "origin": "news",
-   "query": "Sabah immigration detention OR deportation",
-   "id": "2b5f244bb12e",
-   "tags": [
-    "入管・摘発",
-    "子ども"
-   ],
-   "title_ja": "弾圧激化で122人の子供を含む1,000人以上のフィリピン人がサバ州から強制送還",
-   "summary_ja": "",
-   "first_seen": "2026-12-27T06:19:53Z",
-   "impact": 0,
-   "issues": [
-    "摘発・収容・送還"
-   ],
-   "figures": [
-    {
-     "n": 122,
-     "kind": "送還",
-     "raw": "122 children"
-    }
-   ],
-   "url_real": "https://businessmirror.com.ph/2026/11/02/over-1000-filipinos-including-122-children-deported-from-sabah-as-crackdown-intensifies/?ki-cf-botcl=1",
-   "enriched": "blocked",
-   "enriched_v": 3
   },
   {
    "title": "800 deportees arrive in Zamboanga from Sabah",
@@ -5101,6 +5068,42 @@
    "figures": []
   },
   {
+   "title": "Sabah Immigration Repatriates 4,750 Illegal Immigrants So Far This Year",
+   "summary": "JIM Sabah, illegals, deport, Tawau, Nunukan, SPLP,",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5kMExDM3BxaXpsTnVhQ0J1cEpId25KbEhwQlh2N3pvWXRadkVHTERqSHlpcThQeUthTkpRTVp5Zkh6MmZQVUZMNUxIcEktMkRMRnpuVXBrZ1E0TTZOLV9KY0ZFZTA?oc=5",
+   "source": "Bernama",
+   "date": "2026-08-20T07:00:00Z",
+   "lang": "en",
+   "origin": "news",
+   "query": "Sabah immigration detention OR deportation",
+   "id": "1ae622bf5b3a",
+   "tags": [
+    "入管・摘発"
+   ],
+   "title_ja": "サバ州移民局、今年これまでに不法移民4,750人を送還",
+   "summary_ja": "ジム・サバ、不法滞在者、国外退去、タワウ、ヌヌカン、SPLP、",
+   "first_seen": "2026-12-27T13:50:16Z",
+   "impact": 0,
+   "issues": [
+    "摘発・収容・送還"
+   ],
+   "figures": [
+    {
+     "n": 4750,
+     "kind": "送還",
+     "raw": "4,750 Illegal Immigrant"
+    }
+   ],
+   "url_real": "https://www.bernama.com/en/general/news.php?id=2597145",
+   "image": "https://www.bernama.com/storage/photos/ce5554f28753da234265dc075320a89b6a8704db83e64",
+   "site_name": "BERNAMA",
+   "body": "The statement said all the Indonesian detainees, aged between three and 68, comprised 107 adult men, 26 adult women, four boys and seven girls, with the children accompanied by their parents or respective escorts.\n\nAll of them, from the Kota Kinabalu, Papar and Sandakan Immigration Detention Depots, were transferred after completing their sentences under the relevant legal provisions and obtaining valid Travel Documents in Lieu of Passport (SPLP).\n\n\"The Immigration Department of Malaysia urges all parties to be more vigilant about their surroundings in the community, refrain from colluding to protect or employ illegal immigrants and immediately report any activities involving illegal immigrants through official channels,\" it said.",
+   "body_ja": "声明によると、インドネシア人全員の拘束者は3歳から68歳までで、成人男性107人、成人女性26人、少年4人、少女7人で構成されており、子供には両親またはそれぞれの付き添いが同伴していた。\n\n彼ら全員は、コタキナバル、パパール、サンダカンの入国者収容所から、関連する法規定に基づいて刑期を終え、パスポートに代わる有効な渡航書類（SPLP）を取得した後に移送された。\n\n「マレーシア入国管理局は、すべての関係者に対し、地域社会の周囲をより警戒し、不法移民の保護や雇用を目的とした共謀を控え、不法移民が関与するあらゆる活動を公式ルートを通じて直ちに報告するよう要請する」と述べた。",
+   "enriched": "ok",
+   "enriched_v": 3,
+   "summary_ja2": "声明によると、インドネシア人全員の拘束者は3歳から68歳までで、成人男性107人、成人女性26人、少年4人、少女7人で構成されており、子供には両親またはそれぞれの付き添いが同伴していた。彼ら全員は、コタキナバル、パパール、サンダカンの入国者収容所から、関連する法規定に基づいて刑期を終え、パスポートに代わる有効な渡航書類（SPLP）を取得した後に移送された。「マレーシア入国管理局は、すべての関係者に対し、地域社会の周囲をより警戒し、不法移"
+  },
+  {
    "title": "Malaysia, Filipina bincang percepat penghantaran pulang PATI di Sabah",
    "summary": "",
    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQV01UT2M0aWRiTi16ZGVZb1pGVGRqYWNTdE1HUWJ3dXNXVlh2bXJVYnJvM0d5ZVJDUDlrQjRNNS02U1pkNWZEcUJjZ0wzWnRiWVRpWnR1TXZoTlExVm9kbko3bEt0MUs3WHY2dDlDWmF0WTN4R182QmdSSHdxNHR4R1lmbHJhQ2FraGNKekJpOFJqbng2cDV1Ni1YWU9fc0NnS1BPcWcyaTc?oc=5",
@@ -6270,8 +6273,8 @@
    "title_ja": "サバ州入国管理局（JIM）は、過密な収容施設とサバ州のフィリピン国民の死亡に関するソーシャルメディアでのウイルスの主張に関して、正式に否定を発表した。報道は、出回っている画像がジム・サバからのものではないことを明らかにしている",
    "first_seen": "2026-08-30T21:24:05Z",
    "url_real": "https://www.facebook.com/MalaysiaGazette/videos/jim-sabah-nafi-depot-tahanan-sesak-warga-filipina-mati-mgflash-katanya-semua-tah/1569617291421160/",
-   "image": "https://scontent-dfw5-2.xx.fbcdn.net/v/t15.5256-10/755867915_2236356793576228_7363731188607789367_n.jpg?_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=596eb7&_nc_ohc=xs4PFLpWxvEQ7kNvwFLvjXS&_nc_oc=AdpoB1f61R3CIz-b75GrPgojl7Ztqjjgsi2IGtqcuD4CqGeyJaW2i6Gwtuq4byZjvlg&_nc_zt=23&_nc_ht=scontent-dfw5-2.xx&_nc_gid=5npdbtw3xXCDGk9wyIUddw&_nc_ss=79389&oh=00_AQbtd5aL70KstmXZUjuTgv4Ug3BQMJ8zZkDdpxk6w01y0A&oe=6B36992D",
-   "image_alt": "4.2K reactions · 1.2K shares | JIM Sabah Nafi Depot Tahanan Sesak, Warga Filipina Mati  #MGFlash \n\nKatanya, semua tahanan warganegara Filipina yang ditempatkan di Depot Tahanan Imigresen Sabah berada dalam keadaan baik sementara menunggu proses penghantaran pulang ke negara asal. \n\n#malaysiagazette #depottahananimigeresen | Malaysia Gazette",
+   "image": "https://scontent-ord5-2.xx.fbcdn.net/v/t15.5256-10/755867915_2236356793576228_7363731188607789367_n.jpg?_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=596eb7&_nc_ohc=xs4PFLpWxvEQ7kNvwGwHso6&_nc_oc=Adqb9J26OH0k_OW3dtxJ9DajZty67Rr2N_SWST6uIGOHcBXM0LaGcWzz29qgmI6ckCo&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&_nc_gid=nJ_S0RfAMa1lL8SS3p87_g&_nc_ss=79389&oh=00_AQZBaNlF7ZkIlpAbmpWT-hvKvQPZzfD5Lv7ZgZzIv7yNkA&oe=6B36D16D",
+   "image_alt": "405K views · 4.2K reactions | JIM Sabah Nafi Depot Tahanan Sesak, Warga Filipina Mati  #MGFlash \n\nKatanya, semua tahanan warganegara Filipina yang ditempatkan di Depot Tahanan Imigresen Sabah berada dalam keadaan baik sementara menunggu proses penghantaran pulang ke negara asal. \n\n#malaysiagazette #depottahananimigeresen | Malaysia Gazette",
    "enriched": "nobody",
    "enriched_v": 3,
    "summary_ja2": "ジム・サバ州、超満員の拘置所を否定、フィリピン人死亡 #MGFlash   同氏は、サバ州入国管理所に収容されているフィリピン人全員の健康状態は良好だと述べた。",
@@ -7787,7 +7790,7 @@
    "title_ja": "マレーシア国際人道支援機関（MHO）は政府に対し、サバ州の無国籍者専用の身分証明書を直ちに作成し、無国籍者が社会から疎外され続けることを防ぐよう要請した。",
    "first_seen": "2026-10-09T18:28:03Z",
    "url_real": "https://www.facebook.com/MalaysiaGazette/posts/pertubuhan-kemanusiaan-masyarakat-antarabangsa-malaysia-mho-menggesa-kerajaan-se/1512165217621511/",
-   "image": "https://scontent-dfw5-3.xx.fbcdn.net/v/t39.99422-6/728819957_27245781978365036_6367236425848268632_n.png?stp=dst-jpg_tt6&cstp=mx1200x1500&ctp=p600x600&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=cae128&_nc_ohc=CEZLd4aul0kQ7kNvwFr_L88&_nc_oc=AdqjEIA5amBBd-9J6AnN7szL1pEY6ASH-5-CuF4YwkqLoxe5gQUdXOHrhN7TPRvT4P8&_nc_zt=14&_nc_ht=scontent-dfw5-3.xx&_nc_gid=KYHlcFZAFd46-ozzUgGpbg&_nc_ss=79389&oh=00_AQbWaReViiieVG28KbXprW1-vYWE4Orxho0BUEgXIh2MxA&oe=6B3669EF",
+   "image": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.99422-6/728819957_27245781978365036_6367236425848268632_n.png?stp=dst-jpg_tt6&cstp=mx1200x1500&ctp=p600x600&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=cae128&_nc_ohc=CEZLd4aul0kQ7kNvwETudGB&_nc_oc=AdraNzaLSyWJNCc3d5--6iGIXHvjKIY_G9fCvuUpH6IJnqB2ZAyz77i6bkzCYyFSy8E&_nc_zt=14&_nc_ht=scontent-ord5-1.xx&_nc_gid=FN3zw0TrgVO12uGS7RYXjw&_nc_ss=79389&oh=00_AQa2njJfxam4HqT3-Q0lEHDOiNiuR71_TjFqsr19a7aoGw&oe=6B36DA6F",
    "image_alt": "Malaysia Gazette",
    "enriched": "nobody",
    "enriched_v": 3,
@@ -8260,7 +8263,7 @@
    "date": "2026-06-13T07:00:00Z",
    "lang": "en",
    "origin": "news",
-   "query": "Sabah stateless",
+   "query": "Sabah undocumented",
    "id": "e48f0a90f072",
    "tags": [
     "市民権"
@@ -8464,11 +8467,11 @@
    "date": "2026-06-11T07:00:00Z",
    "lang": "en",
    "origin": "news",
-   "query": "Sabah immigration detention OR deportation",
+   "query": "Sabah IMM13 OR MyKAS",
    "id": "d9cf307b9450",
    "tags": [
-    "入管・摘発",
     "市民権",
+    "入管・摘発",
     "政策・政治"
    ],
    "title_ja": "大臣、IMM13国外追放請願の慎重な検討を求める",
@@ -8669,8 +8672,16 @@
     "市民権"
    ],
    "title_ja": "サバ州の主権のためにIMM13と無国籍問題の定期的な解決を求める",
-   "summary_ja": "サバ州の主権のためにIMM13と無国籍問題の定期的な解決を求める",
    "first_seen": "2026-12-26T22:16:55Z",
+   "url_real": "https://www.change.org/p/mohon-penyelesaian-isu-imm13-golongan-stateless-secara-teratur-demi-kedaulatan-sabah",
+   "image": "https://assets.change.org/photos/2/be/bm/UaBEbMBCMBSAoEe-1600x900-noPad.jpg?1780716861",
+   "site_name": "Change.org",
+   "enriched": "ok",
+   "enriched_v": 3,
+   "body": "SINOPSIS PETISYEN Kami, rakyat Sabah dan warganegara Malaysia yang prihatin, tampil memohon ihsan dan mengemukakan cadangan secara baik kepada pihak kerajaan untuk menyusun satu pelan penyelesaian tuntas bagi isu dokumen IMM13 serta rantaian isu golongan tanpa negara (stateless) yang telah berlarutan sekian lama. Kami sangat menghargai segala usaha yang telah dilakukan oleh pihak kerajaan dalam menjaga keharmonian selama ini.\n\nDemi masa depan sosioekonomi dan keselamatan Tanah Air, kami percaya sudah tiba masanya status \"sementara\" ini diberikan satu jalan penyelesaian yang muktamad. Realitinya, isu IMM13 kini telah melahirkan rantaian isu generasi kedua dan ketiga, termasuk kewujudan golongan stateless dan kanak-kanak tanpa dokumen akibat perkahwinan tidak teratur atau ketiadaan pendaftaran kewarganegaraan asal.\n\nSebagai rakyat yang patuh pada undang-undang, kami ingin mengemukakan cadangan dan rayuan secara baik agar keseluruhan rantaian isu ini ditangani mengikut saluran perundangan sedia ada, berlandaskan perlembagaan, dan melalui rantaian birokrasi yang betul demi keadilan semua pihak.\n\n4 SARANAN UTAMA & ASAS PERUNDANGAN Kami dengan rendah diri memohon pihak-pihak berkuasa yang dihormati untuk meneliti saranan berfasa berikut:\n\n1. Memohon Semakan Garis Masa Status IMM13 (Seksyen 55 Akta Imigresen) Asas Fakta: Dokumen IMM13 dikeluarkan di bawah Kuasa Pengecualian Menteri Dalam Negeri Persekutuan (Seksyen 55 Akta Imigresen 1959/63). Permohonan Kami: Kami memohon ihsan pihak KDN untuk meneliti semula keperluan warta pengecualian ini dan menetapkan satu pelan garis masa (timeline) yang bersesuaian untuk menutup skim IMM13 secara berperingkat, memandangkan keadaan di wilayah asal mereka kini sudah kembali aman.\n\n2. Menyokong Saringan Keselamatan Komprehensif Berkenaan Isu Stateless & Ketulenan Dokumen Asas Fakta: Di bawah Bahagian VII Akta Imigresen 1959/63, Ketua Menteri Sabah mempunyai kuasa eksekutif khas untuk mengawal dan menyekat hak tinggal (right to remain) di dalam sempadan Negeri Sabah. Permohonan Kami: Kami memohon dan menyokong penuh agar Kerajaan Negeri Sabah bersama Jabatan Imigresen melaksanakan Saringan Keselamatan dan Pencaman Biometrik yang khusus. Langkah ini penting untuk memisahkan data yang jelas antara pemegang IMM13 yang tulen dengan golongan stateless sedia ada bagi memudahkan fasa penyelesaian.\n\n3. Memohon Penyelesaian Kemanusiaan Bagi Golongan Stateless Melalui Kerangka Undang-Undang Asas Fakta: Golongan stateless atau anak-anak pemegang IMM13 yang tidak didaftarkan kelahirannya tidak boleh diusir begitu sahaja tanpa pengesahan identiti dan kerakyatan oleh negara penerima. Permohonan Kami: Kami memohon pihak KDN and Pihak Berkuasa Negeri menyusun satu mekanisma perundangan yang adil dari sudut kemanusiaan untuk menyelesaikan status dokumentasi golongan stateless ini - sama ada melalui penyelarasan status pekerja asing yang sah, atau dokumentasi khas mengikut lunas undang-undang Malaysia tanpa menggugat hak keutamaan warganegara tempatan.\n\n4. Memohon Rundingan Diplomat G2G untuk Pengeluaran Travel Document (TD) Asas Fakta: Urusan hubungan luar negeri tertakluk di bawah Senarai Persekutuan (Perlembagaan Persekutuan). Proses pemulangan (repatriation) memerlukan pengeluaran Travel Document (TD) atau Sijil Perakuan Cemas oleh Kedutaan Filipina agar mereka diterima masuk ke negara asal secara sah mengikut piagam antarabangsa. Permohonan Kami: Kami memohon agar Menteri Luar Negeri mempermudahkan rundingan diplomatik peringkat tertinggi bersama kerajaan Filipina, supaya pihak kedutaan mereka dapat membantu mengesahkan salasilah keluarga pemegang IMM13 serta keturunan mereka yang berstatus stateless, bagi membolehkan pengeluaran dokumen perjalanan (TD) dilakukan dengan teratur.\n\nKESIMPULAN Kami percaya, kedaulatan undang-undang dan keadilan kemanusiaan akan tercapai dengan jayanya apabila Kerajaan Negeri (melalui kuasa kawalan domestik) dan Kerajaan Persekutuan (melalui punca kuasa akta dan hubungan luar negeri) bekerjasama erat dalam menyelesaikan lambakan dokumentasi dan isu stateless ini secara harmoni.\n\nSila tandatangani petisyen ini sebagai tanda sokongan murni kita sebagai rakyat biasa yang mahukan penyelesaian yang TERATUR, BIJAK, SAHIH, dan BERLANDASKAN UNDANG-UNDANG demi kemakmuran Sabah dan Malaysia.",
+   "body_ja": "嘆願書の概要 私たちサバ州の人々と関係するマレーシア国民は、IMM13文書の問題と長年続いている一連の無国籍問題に対する包括的な解決計画をまとめるための善意を求め、政府に良い提案を提出するために名乗り出た。私たちは、これまで調和を維持するために政府が行ってきたすべての努力に本当に感謝しています。\n\n社会経済の将来と祖国の安全のために、私たちはこの「一時的な」状態に決定的な解決策が与えられる時期が来たと信じています。実際、IMM13問題は現在、非正規結婚や元々の国籍登録の欠如による無国籍者や不法滞在の子供の存在など、第2世代、第3世代の問題の連鎖を引き起こしている。\n\n私たちは法を遵守する国民として、すべての当事者の正義のために、憲法に基づき、既存の法的経路に従って、正しい官僚機構を通じて問題の連鎖全体が処理されるよう、適切な方法で提案や訴えを提出したいと考えています。\n\n4 つの主な勧告と法的根拠 私たちは、尊敬される当局に対し、以下の段階的な勧告を検討するよう謹んで要請します。\n\n1. IMM13 ステータスタイムラインレビューの申請 (移民法第 55 条) 事実の根拠: IMM13 文書は、連邦内務大臣の免除権限 (1959/63 年移民法第 55 条) に基づいて発行されます。私たちの要請: 私たちは、KDN の厚意により、本免除公報の要件を再検討し、本拠地地域の状況が平和に戻ったことを考慮して、IMM13 制度を段階的に閉鎖するための適切なスケジュールを確立するよう要請します。\n\n2. 無国籍問題および文書の真正性に関する包括的な安全検査のサポート 基本事実: 1959/63 年移民法第 7 部に基づき、サバ州州首相はサバ州の国境内に留まる権利を管理および制限する特別な行政権限を有します。私たちの要望: 私たちは、サバ州政府が入国管理局と協力して、特定のセキュリティ検査と生体認証を実施することを要請し、全面的に支持します。このステップは、本物の IMM13 保有者と既存の無国籍グループの間でクリアなデータを分離し、和解段階を促進するために重要です。\n\n3. 基本的な法的枠組みを通じた無国籍者に対する人道的解決策の申請 事実: 無国籍者、または出生が登録されていない IMM13 保有者の子供は、受け入れ国による身元と市民権の確認なしに単純に国外追放することはできません。私たちの要請: 私たちは、KDN と州当局に対し、合法的な外国人労働者の地位の調整、または地元住民の優先権を侵害することなくマレーシア法に基づく特別な文書化を通じて、これらの無国籍者の文書化状況を解決するための人道的観点から公平な法的メカニズムを構築することを要請します。\n\n4. 渡航文書 (TD) の発行のための G2G 外交協議を申請する 事実の根拠: 外交問題は連邦リスト (連邦憲法) の対象となります。本国送還プロセスでは、国際憲章に従って合法的に本国への入国を許可するために、フィリピン大使館による旅行書類（TD）または緊急事態宣言証明書の発行が必要です。私たちの要望：私たちは、外務大臣に対し、フィリピン政府との最高レベルでの外交交渉を促進し、フィリピン大使館がIMM13保持者と無国籍であるその子孫の家系図の確認を支援し、渡航書類（TD）の発行が秩序ある方法で行われることを可能にするよう要請します。\n\n結論 我々は、州政府（国内統制の力を通じて）と連邦政府（行為権と外交関係の源泉を通じて）が文書ダンピングとこの無国籍問題を円満に解決するために緊密に協力するときに、法の支配と人道的正義が首尾よく達成されると信じている。\n\nサバ州とマレーシアの繁栄のため、組織的で賢明で本物の法に基づいた解決策を求める一般の人々としての私たちの純粋な支援のしるしとして、この嘆願書に署名してください。",
+   "summary_ja2": "嘆願書の概要 私たちサバ州の人々と関係するマレーシア国民は、IMM13文書の問題と長年続いている一連の無国籍問題に対する包括的な解決計画をまとめるための善意を求め、政府に良い提案を提出するために名乗り出た。",
+   "summary_ja": "サバ州の主権のためにIMM13と無国籍問題の定期的な解決を求める",
    "impact": 4,
    "issues": [
     "身分証・在留資格",
@@ -8678,15 +8689,7 @@
     "摘発・収容・送還",
     "労働・雇用"
    ],
-   "figures": [],
-   "url_real": "https://www.change.org/p/mohon-penyelesaian-isu-imm13-golongan-stateless-secara-teratur-demi-kedaulatan-sabah",
-   "image": "https://assets.change.org/photos/2/be/bm/UaBEbMBCMBSAoEe-1600x900-noPad.jpg?1780716861",
-   "site_name": "Change.org",
-   "body": "SINOPSIS PETISYEN Kami, rakyat Sabah dan warganegara Malaysia yang prihatin, tampil memohon ihsan dan mengemukakan cadangan secara baik kepada pihak kerajaan untuk menyusun satu pelan penyelesaian tuntas bagi isu dokumen IMM13 serta rantaian isu golongan tanpa negara (stateless) yang telah berlarutan sekian lama. Kami sangat menghargai segala usaha yang telah dilakukan oleh pihak kerajaan dalam menjaga keharmonian selama ini.\n\nDemi masa depan sosioekonomi dan keselamatan Tanah Air, kami percaya sudah tiba masanya status \"sementara\" ini diberikan satu jalan penyelesaian yang muktamad. Realitinya, isu IMM13 kini telah melahirkan rantaian isu generasi kedua dan ketiga, termasuk kewujudan golongan stateless dan kanak-kanak tanpa dokumen akibat perkahwinan tidak teratur atau ketiadaan pendaftaran kewarganegaraan asal.\n\nSebagai rakyat yang patuh pada undang-undang, kami ingin mengemukakan cadangan dan rayuan secara baik agar keseluruhan rantaian isu ini ditangani mengikut saluran perundangan sedia ada, berlandaskan perlembagaan, dan melalui rantaian birokrasi yang betul demi keadilan semua pihak.\n\n4 SARANAN UTAMA & ASAS PERUNDANGAN Kami dengan rendah diri memohon pihak-pihak berkuasa yang dihormati untuk meneliti saranan berfasa berikut:\n\n1. Memohon Semakan Garis Masa Status IMM13 (Seksyen 55 Akta Imigresen) Asas Fakta: Dokumen IMM13 dikeluarkan di bawah Kuasa Pengecualian Menteri Dalam Negeri Persekutuan (Seksyen 55 Akta Imigresen 1959/63). Permohonan Kami: Kami memohon ihsan pihak KDN untuk meneliti semula keperluan warta pengecualian ini dan menetapkan satu pelan garis masa (timeline) yang bersesuaian untuk menutup skim IMM13 secara berperingkat, memandangkan keadaan di wilayah asal mereka kini sudah kembali aman.\n\n2. Menyokong Saringan Keselamatan Komprehensif Berkenaan Isu Stateless & Ketulenan Dokumen Asas Fakta: Di bawah Bahagian VII Akta Imigresen 1959/63, Ketua Menteri Sabah mempunyai kuasa eksekutif khas untuk mengawal dan menyekat hak tinggal (right to remain) di dalam sempadan Negeri Sabah. Permohonan Kami: Kami memohon dan menyokong penuh agar Kerajaan Negeri Sabah bersama Jabatan Imigresen melaksanakan Saringan Keselamatan dan Pencaman Biometrik yang khusus. Langkah ini penting untuk memisahkan data yang jelas antara pemegang IMM13 yang tulen dengan golongan stateless sedia ada bagi memudahkan fasa penyelesaian.\n\n3. Memohon Penyelesaian Kemanusiaan Bagi Golongan Stateless Melalui Kerangka Undang-Undang Asas Fakta: Golongan stateless atau anak-anak pemegang IMM13 yang tidak didaftarkan kelahirannya tidak boleh diusir begitu sahaja tanpa pengesahan identiti dan kerakyatan oleh negara penerima. Permohonan Kami: Kami memohon pihak KDN and Pihak Berkuasa Negeri menyusun satu mekanisma perundangan yang adil dari sudut kemanusiaan untuk menyelesaikan status dokumentasi golongan stateless ini - sama ada melalui penyelarasan status pekerja asing yang sah, atau dokumentasi khas mengikut lunas undang-undang Malaysia tanpa menggugat hak keutamaan warganegara tempatan.\n\n4. Memohon Rundingan Diplomat G2G untuk Pengeluaran Travel Document (TD) Asas Fakta: Urusan hubungan luar negeri tertakluk di bawah Senarai Persekutuan (Perlembagaan Persekutuan). Proses pemulangan (repatriation) memerlukan pengeluaran Travel Document (TD) atau Sijil Perakuan Cemas oleh Kedutaan Filipina agar mereka diterima masuk ke negara asal secara sah mengikut piagam antarabangsa. Permohonan Kami: Kami memohon agar Menteri Luar Negeri mempermudahkan rundingan diplomatik peringkat tertinggi bersama kerajaan Filipina, supaya pihak kedutaan mereka dapat membantu mengesahkan salasilah keluarga pemegang IMM13 serta keturunan mereka yang berstatus stateless, bagi membolehkan pengeluaran dokumen perjalanan (TD) dilakukan dengan teratur.\n\nKESIMPULAN Kami percaya, kedaulatan undang-undang dan keadilan kemanusiaan akan tercapai dengan jayanya apabila Kerajaan Negeri (melalui kuasa kawalan domestik) dan Kerajaan Persekutuan (melalui punca kuasa akta dan hubungan luar negeri) bekerjasama erat dalam menyelesaikan lambakan dokumentasi dan isu stateless ini secara harmoni.\n\nSila tandatangani petisyen ini sebagai tanda sokongan murni kita sebagai rakyat biasa yang mahukan penyelesaian yang TERATUR, BIJAK, SAHIH, dan BERLANDASKAN UNDANG-UNDANG demi kemakmuran Sabah dan Malaysia.",
-   "body_ja": "嘆願書の概要 私たちサバ州の人々と関係するマレーシア国民は、IMM13文書の問題と長年続いている一連の無国籍問題に対する包括的な解決計画をまとめるための善意を求め、政府に良い提案を提出するために名乗り出た。私たちは、これまで調和を維持するために政府が行ってきたすべての努力に本当に感謝しています。\n\n社会経済の将来と祖国の安全のために、私たちはこの「一時的な」状態に決定的な解決策が与えられる時期が来たと信じています。実際、IMM13問題は現在、非正規結婚や元々の国籍登録の欠如による無国籍者や不法滞在の子供の存在など、第2世代、第3世代の問題の連鎖を引き起こしている。\n\n私たちは法を遵守する国民として、すべての当事者の正義のために、憲法に基づき、既存の法的経路に従って、正しい官僚機構を通じて問題の連鎖全体が処理されるよう、適切な方法で提案や訴えを提出したいと考えています。\n\n4 つの主な勧告と法的根拠 私たちは、尊敬される当局に対し、以下の段階的な勧告を検討するよう謹んで要請します。\n\n1. IMM13 ステータスタイムラインレビューの申請 (移民法第 55 条) 事実の根拠: IMM13 文書は、連邦内務大臣の免除権限 (1959/63 年移民法第 55 条) に基づいて発行されます。私たちの要請: 私たちは、KDN の厚意により、本免除公報の要件を再検討し、本拠地地域の状況が平和に戻ったことを考慮して、IMM13 制度を段階的に閉鎖するための適切なスケジュールを確立するよう要請します。\n\n2. 無国籍問題および文書の真正性に関する包括的な安全検査のサポート 基本事実: 1959/63 年移民法第 7 部に基づき、サバ州州首相はサバ州の国境内に留まる権利を管理および制限する特別な行政権限を有します。私たちの要望: 私たちは、サバ州政府が入国管理局と協力して、特定のセキュリティ検査と生体認証を実施することを要請し、全面的に支持します。このステップは、本物の IMM13 保有者と既存の無国籍グループの間でクリアなデータを分離し、和解段階を促進するために重要です。\n\n3. 基本的な法的枠組みを通じた無国籍者に対する人道的解決策の申請 事実: 無国籍者、または出生が登録されていない IMM13 保有者の子供は、受け入れ国による身元と市民権の確認なしに単純に国外追放することはできません。私たちの要請: 私たちは、KDN と州当局に対し、合法的な外国人労働者の地位の調整、または地元住民の優先権を侵害することなくマレーシア法に基づく特別な文書化を通じて、これらの無国籍者の文書化状況を解決するための人道的観点から公平な法的メカニズムを構築することを要請します。\n\n4. 渡航文書 (TD) の発行のための G2G 外交協議を申請する 事実の根拠: 外交問題は連邦リスト (連邦憲法) の対象となります。本国送還プロセスでは、国際憲章に従って合法的に本国への入国を許可するために、フィリピン大使館による旅行書類（TD）または緊急事態宣言証明書の発行が必要です。私たちの要望：私たちは、外務大臣に対し、フィリピン政府との最高レベルでの外交交渉を促進し、フィリピン大使館がIMM13保持者と無国籍であるその子孫の家系図の確認を支援し、渡航書類（TD）の発行が秩序ある方法で行われることを可能にするよう要請します。\n\n結論 我々は、州政府（国内統制の力を通じて）と連邦政府（行為権と外交関係の源泉を通じて）が文書ダンピングとこの無国籍問題を円満に解決するために緊密に協力するときに、法の支配と人道的正義が首尾よく達成されると信じている。\n\nサバ州とマレーシアの繁栄のため、組織的で賢明で本物の法に基づいた解決策を求める一般の人々としての私たちの純粋な支援のしるしとして、この嘆願書に署名してください。",
-   "enriched": "ok",
-   "enriched_v": 3,
-   "summary_ja2": "嘆願書の概要 私たちサバ州の人々と関係するマレーシア国民は、IMM13文書の問題と長年続いている一連の無国籍問題に対する包括的な解決計画をまとめるための善意を求め、政府に良い提案を提出するために名乗り出た。"
+   "figures": []
   },
   {
    "title": "Sabah study shows stateless children excluded from healthcare, schooling and social protection systems",
@@ -10971,11 +10974,11 @@
    "date": "2026-03-31T07:00:00Z",
    "lang": "en",
    "origin": "news",
-   "query": "\"Bajau Laut\"",
+   "query": "Sabah stateless",
    "id": "f97cc4562358",
    "tags": [
-    "無国籍",
-    "バジャウ"
+    "バジャウ",
+    "無国籍"
    ],
    "title_ja": "無国籍バジャウ・ラウト4人が起訴、3人が保釈",
    "first_seen": "2026-08-09T01:55:15Z",
@@ -11106,7 +11109,7 @@
   {
    "title": "Arrest of stateless teen in Malaysia highlights Sabah’s citizenship crisis",
    "summary": "Rights groups say stateless people in the country are often treated as undocumented migrants without basic protections.",
-   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPSTRGNFVDUTlLVnVzcHAxZXlsRU5sSWZzcXllUFNXeWc3Rmt2bmdHaXdlMkxQbXV1aHItZUdpcW8wazhNM2Ftc2lZd053bk14eTVqOU5tRktLQWl2WEE1T1g0QVltRzRaOXRWQlUtbjhMMTZTM2RxOEgwWVIzM285bjNiVXhONzU3RnNnYV8wdE9jRUN1a3JOVmVhT25jN0RRUWtXaEJOSEozak4zWDlud0x6aTh5SDZqOFpudlBxRkFHVHo4Nkp1T0ZfVF8?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPSTRGNFVDUTlLVnVzcHAxZXlsRU5sSWZzcXllUFNXeWc3Rmt2bmdHaXdlMkxQbXV1aHItZUdpcW8wazhNM2Ftc2lZd053bk14eTVqOU5tRktLQWl2WEE1T1g0QVltRzRaOXRWQlUtbjhMMTZTM2RxOEgwWVIzM285bjNiVXhONzU3RnNnYV8wdE9jRUN1a3JOVmVhT25jN0RRUWtXaEJOSEozak4zWDlud0x6aTh5SDZqOFpudlBxRkFHVHo4Nkp1T0ZfVF_SAcwBQVVfeXFMT2NpTmZ0eGpDdEtULTU4UC1MZS1wd2VtekNZdjNfZmFIVFI0QzdTTV9jbklxV2NpOFVKUkpXZi0tWnNtdDZzbE9YZGxWUTZWQndsRUY2aDBJME5uTjJqRTgwRmVDN0YwWHVTZENHYzRWT0ZaZE5BMEQ4SW5wWVI1ZkpyMmstY2dSMmxXdkQzc0U0MHRkSVh0bW1PRFB3SHk4NXkyM0w2cDg4QVhaOFNRMmlZV2RFYzZPQVJzb3pmTm01MWI1TDNpSDV1T2Fq?oc=5",
    "source": "South China Morning Post",
    "date": "2026-03-16T07:00:00Z",
    "lang": "en",
@@ -12960,68 +12963,7 @@
      "raw": "119 kanak-kanak"
     }
    ]
-  },
-  {
-   "title": "Migrants, roads, power supply among top issues for Sabah voters",
-   "summary": "Stable electricity supplies, more social welfare aid, and boosting the economy also figure in voters' thinking.",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPeDFkblVOWWJOMmYtaTM2Vy01cFV2dzlYVEhIaUlaS0VmNjBXc2R4cVBGWmtMemtxcVhfVFJzcnBmaVhzZVR2THEtYVRURmxTcHVUSDlTTTVxVUFXU3R2US1xb090cV9OWmltVVFqeExNazA1bHZGMk5mS2M0bEVyQVN1QmFnQm1QcEVjLS13Z05sbzFEeXQ1Vzk0cF9IZHZOMjhTZXBIaTRIMGw0YnhnSk51eUwwN1EtNmVyaXlVSDQ?oc=5",
-   "source": "Free Malaysia Today",
-   "date": "2025-11-22T08:00:00Z",
-   "lang": "en",
-   "origin": "news",
-   "query": "Sabah undocumented",
-   "id": "bbbdd8f3f8ef",
-   "tags": [],
-   "title_ja": "サバ州の有権者にとって移民、道路、電力供給が最重要課題となっている",
-   "first_seen": "2026-08-10T23:51:47Z",
-   "url_real": "https://www.freemalaysiatoday.com/category/nation/2025/11/22/migrants-roads-power-supply-among-top-issues-for-sabahs-voters",
-   "image": "https://www.freemalaysiatoday.com/cdn-cgi/image/quality=75,format=auto,fit=cover,dpr=1,width=1200,height=630,gravity=center/https://media.freemalaysiatoday.com/wp-content/uploads/2025/11/02e83661-stock-arial-view-of-city-kota-kinabalu-sabah-fmt-17112025-10.webp",
-   "image_alt": "Arial view of city - Kota Kinabalu, Sabah",
-   "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRGNklaTnduA81gteObZrpRnMzZ_Ao1_k5ehFVWDuy4jnSpkuBeVdoIvQqKleXxiRBqgi0&fopt=w701-h394-rw-dcCbCAh0AD",
-   "site_name": "Free Malaysia Today | FMT",
-   "enriched": "ok",
-   "enriched_v": 3,
-   "body": "There were also calls for the next Sabah government to boost the state’s economy and increase the amount of social welfare aid.\n\nA young voter, Mohammad Nur Azizan, 18, said he wanted the government to enact stringent laws to manage the number of undocumented migrants in the state.\n\n“We do not want a situation where these undocumented migrants come in and out at whim,” he said, adding that the young voters here also want the government to repair the roads and help them earn a decent income.\n\nThe statistics department said in 2024 that there were 1.1 million non-citizens out of the 3.7 million people living in Sabah.\n\nSafidil Mukri hopes the next state government will focus on economic expansion, which he said could be achieved through political stability and working closely with the federal government.\n\n“For Darau, I want the roads to be repaired and a steady power supply,” the 63-year-old said, referring to his hometown, a seat which will witness a six-cornered fight.\n\nFor delivery rider Matlan Anuar, 25, he hopes the next government will focus its efforts on helping the youth increase their income.\n\n“They should help the youth, especially those who are just starting out,” he said.\n\nSome 1.78 million eligible voters will cast their ballots on Nov 29 to choose members of a new state assembly. There are a record 596 candidates, 74 of which are independents, vying for the 73 seats up for grabs.\n\nThe Election Commission has announced that early voting will take place on Nov 25.",
-   "body_ja": "次期サバ州政府に対し、州経済の活性化と社会福祉援助の増額を求める声もあった。\n\n若い有権者のモハマド・ヌール・アジザンさん（18）は、州内の不法移民の数を管理するために政府が厳格な法律を制定することを望んでいると語った。\n\n「私たちは不法移民が気まぐれに出入りするような状況は望まない」と述べ、ここの若い有権者も政府が道路を修復し、彼らがまともな収入を得られるよう支援してくれることを望んでいると付け加えた。\n\n統計局は２０２４年時点でサバ州に住む３７０万人のうち非国民は１１０万人だと発表した。\n\nサフィディル・ムクリ氏は、次期州政府が経済拡大に注力することを期待しており、それは政治的安定と連邦政府との緊密な連携によって達成できると述べた。\n\n「ダラウのために、私は道路が修復され、安定した電力が供給されることを望んでいます」と63歳の彼は、6コーナーの戦いを目撃することになる故郷について言及した。\n\n配達員のマトラン・アヌアールさん（25）については、次期政府が若者の収入増加支援に注力してくれることを期待している。\n\n「彼らは若者、特に仕事を始めたばかりの人たちを助けるべきだ」と彼は言う。\n\n有権者約178万人が11月29日に投票を行い、新しい州議会の議員を選ぶ。過去最多となる596人の候補者がおり、そのうち74人が無所属で、73議席を争っている。\n\n選挙管理委員会は期日前投票が11月25日に行われると発表した。",
-   "summary_ja2": "次期サバ州政府に対し、州経済の活性化と社会福祉援助の増額を求める声もあった。「私たちは不法移民が気まぐれに出入りするような状況は望まない」と述べ、ここの若い有権者も政府が道路を修復し、彼らがまともな収入を得られるよう支援してくれることを望んでいると付け加えた。統計局は２０２４年時点でサバ州に住む３７０万人のうち非国民は１１０万人だと発表した。",
-   "summary_ja": "安定した電力供給、社会福祉援助の拡大、経済の活性化も有権者の考えに含まれます。",
-   "impact": 1,
-   "issues": [],
-   "figures": []
-  },
-  {
-   "title": "PRN Sabah: Masalah Pati, kemudahan asas kekal isu utama pengundi",
-   "summary": "Meningkatkan ekonomi turut disuarakan pengundi yang berharap ia dapat dilakukan kerajaan baharu selepas PRN 29 Nov.",
-   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQQXctLXhBRWFqQ0xXeE0xVzJDSWhTWUFoUWU3bFQtT0Q3S0NNOG5NY0J6THQxY2NOa0lEUnQwWDJKMVZ1YUpkdkZiOEVRN181a3p1UThic21vWHlpMzJLVFJ0Tm4yRm1EMjY4TGsyMWUwbW1RaXFSNGpqZlZCVTZXTTNvS2p6dnFoWmh1eXp1ZXpjUkVDV09DYmJiRHhiaXJ3dE9kQWF4WG9jMVVQV3pBUHk2WWZFZkQtRFJyZHlJSzh3U19RNWZWdVJNem8?oc=5",
-   "source": "Free Malaysia Today",
-   "date": "2025-11-22T08:00:00Z",
-   "lang": "ms",
-   "origin": "news",
-   "query": "Sabah PATI",
-   "id": "7e2da3d661d7",
-   "tags": [
-    "入管・摘発"
-   ],
-   "title_ja": "サバ州ＰＲＮ：パティの問題、基本的な施設は依然として有権者にとっての主要な問題である",
-   "first_seen": "2026-08-25T07:26:01Z",
-   "url_real": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2025/11/22/prn-sabah-masalah-pati-kemudahan-asas-kekal-isu-utama-pengundi",
-   "image": "https://www.freemalaysiatoday.com/cdn-cgi/image/quality=75,format=auto,fit=cover,dpr=1,width=1200,height=630,gravity=center/https://media.freemalaysiatoday.com/wp-content/uploads/2025/11/02e83661-stock-arial-view-of-city-kota-kinabalu-sabah-fmt-17112025-10.webp",
-   "image_alt": "Arial view of city - Kota Kinabalu, Sabah",
-   "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRGNklaTnduA81gteObZrpRnMzZ_Ao1_k5ehFVWDuy4jnSpkuBeVdoIvQqKleXxiRBqgi0&fopt=w701-h394-rw-dcCbCAh0AD",
-   "site_name": "Free Malaysia Today | FMT",
-   "enriched": "ok",
-   "enriched_v": 3,
-   "body": "Beberapa pengundi ditemui FMT turut melahirkan harapan kerajaan Sabah mampu untuk meningkatkan ekonomi yang manfaatnya dinikmati rakyat dari pelbagai sudut termasuk peningkatan bantuan sosial.\n\nMohammad Nur Azizan, 18, berkata kehadiran PATI yang membina rumah di tapak haram sekitar kediamannya menimbulkan keadaan kurang selesa.\n\nMenurutnya, turut timbul isu sosial seperti pergaduhan dan kebersihan tidak terjaga.\n\n“Kami tidak mahu lagi ada PTI yang boleh masuk sesuka hati.\n\n“Perlu ada undang-undang ketat,” katanya yang sebagai pengundi muda turut berharap kerajaan dapat memperbaiki jalan dan membantu mereka menikmati gaji lebih selesa.\n\nTugas memantau isu PATI terletak di bawah agensi pusat dan kerajaan Sabah di bawah pimpinan Hajiji Noor pada 2022 menegaskan pendiriannya supaya mereka dihantar pulang manakala hanya individu masuk secara sah diberi kad pekerja asing.\n\nLaporan Anggaran Penduduk Semasa Malaysia 2024 diterbitkan Jabatan Perangkaan Malaysia (DOSM) antara lain mendedahkan daripada 3.7 juta orang tinggal di Sabah, 2.6 juta adalah penduduk tempatan manakala kira-kira 1 juta bukan warganegara.\n\nSafidil Mukri, 63, pula berharap pemerintah selepas PRN nanti memfokuskan kepada pertumbuhan ekonomi yang beliau percaya boleh dicapai menerusi kestabilan serta kerjasama erat dengan kerajaan pusat.\n\n“Kalau di Darau pula saya harap kemudahan macam jalan raya perlu diperbaiki dan bekalan karan (elektrik) stabil,” kata Saiful merujuk keperluan di kawasan kediamannya.\n\nBagi Matlan Anuar, 25, beliau berharap kerajaan selepas PRN nanti akan memfokuskan kepada usaha meningkatkan pendapatan golongan muda.\n\n“Bantu anak muda yang baru mula membina kehidupan,” katanya yang bekerja sebagai penghantar makanan dan barangan.\n\nPRN Sabah akan berlangsung pada 29 Nov depan membabitkan 1.78 juta pemilih berdaftar layak mengundi.\n\nSuruhanjaya Pilihan Raya (SPR) mengesahkan bahawa sejumlah 596 calon bertanding membabitka 74 calon bebas, Warisan (73), Parti Impian Sabah mempertaruhkan (72), Gabungan Rakyat Sabah (55), Parti Solidariti Tanah Airku (46), Barisan Nasional (45) dan Perikatan Nasional (42).\n\nParti Kesejahteraan Demokratik Masyarakat (40), Upko (25), Pakatan Harapan (22), Parti Kebangsaan Sabah (20), Parti Kerjasama Anak Negeri (17), Parti Perpaduan Rakyat Sabah (16), Parti Bumi Kenyalang (14), Parti Rumpun Sabah (tujuh), Parti Maju Sabah dan Perjuangan Rakyat (masing-masing lima).\n\nParti Damai Sabah dan Perjuangan Rakyat, diikuti Pertubuhan Gemilang Anak Sabah, Parti Bangsa Malaysia dan Parti Aspirasi Rakyat Sarawak dengan masing-masing tiga calon, Parti Bersatu Sasa Malaysia dan Pertubuhan Perpaduan Rakyat Kebangsaan Sabah dengan seorang calon masing-masing.",
-   "summary_ja": "経済改善については、11月29日のPRN後に新政府が実現できることを期待する有権者からも声が上がった。",
-   "body_ja": "FMTが面会した一部の有権者は、サバ州政府が社会扶助の増額などさまざまな角度から国民に利益をもたらす経済を改善できるとの期待を表明した。\n\nモハマド・ヌール・アジザンさん（18）は、住居周辺の不法敷地に家を建てた不法移民の存在が不快な状況を生み出したと語った。\n\n同氏によると、喧嘩や不衛生などの社会問題もあるという。\n\n「私たちはもはやPTIが自由に参入することを望んでいません。\n\n「厳格な法律が必要だ」と同氏は述べ、若い有権者として政府が道路を改善し、彼らがより快適な給与を享受できるよう支援してくれることを期待している。\n\nPATI問題を監視する任務は中央機関にあり、2022年にハジジ・ヌール指導下のサバ州政府は、合法的に入国した個人にのみ外国人労働者カードを与える一方、彼らを帰国させるべきであるとの立場を主張した。\n\nマレーシア統計局（DOSM）が発表した2024年マレーシア現在人口推計報告書などによると、サバ州に住む370万人のうち、260万人が地元住民で、約100万人が非国民であることが明らかになった。\n\n63歳のサフィディル・ムクリ氏は、PRN後の政府が経済成長に注力することを望んでおり、経済成長は安定と中央政府との緊密な協力によって達成できると信じている。\n\n「ダラウでは、道路などの施設が改善され、カラン（電力）供給が安定することを願っています」とサイフルさんは居住地域のニーズについて語った。\n\n25歳のマトラン・アヌアール氏に関しては、PRN後の政府が若者の収入を増やす取り組みに注力することを望んでいる。\n\n食品や物品の配達員として働く彼は、「生活を築き始めたばかりの若者たちを助けてください」と語った。\n\nサバ州ＰＲＮは次回１１月２９日に開催され、投票資格のある登録有権者１７８万人が参加する。\n\n選挙管理委員会（SPR）は、ワリサン（73）、インピアン・サバ党（72）、ガブンガン・ラクヤット・サバ（55）、連帯党タナ・エアク（46）、バリサン国民（45）、ペリカタン国民（42）の無所属候補74名を含む、合計596人の候補者が争ったことを確認した。\n\n社会民主福祉党（40人）、ウプコ（25人）、パカタン・ハラパン（22人）、サバ国民党（20人）、先住民協力党（17人）、サバ人民統一党（16人）、ブミ・ケニヤラン党（14人）、サバ・ルンプン党（7人）、サバ先進党と人民闘争（各5人）。\n\nサバ平和党と人民闘争、続いてペルトゥブアン・ゲミラン・アナク・サバ州、バンサ・マレーシア党、アスピラシ・ラクヤット・サラワク党がそれぞれ3人の候補者を擁し、ベルサトゥ・ササ・マレーシア党とサバ州国民統一機構がそれぞれ1人の候補者を擁立した。",
-   "summary_ja2": "FMTが面会した一部の有権者は、サバ州政府が社会扶助の増額などさまざまな角度から国民に利益をもたらす経済を改善できるとの期待を表明した。マレーシア統計局（DOSM）が発表した2024年マレーシア現在人口推計報告書などによると、サバ州に住む370万人のうち、260万人が地元住民で、約100万人が非国民であることが明らかになった。",
-   "impact": 3,
-   "issues": [
-    "摘発・収容・送還",
-    "労働・雇用"
-   ],
-   "figures": []
   }
  ],
- "enriched_at": "2026-12-27T06:23:12Z"
+ "enriched_at": "2026-12-27T13:52:53Z"
 }
