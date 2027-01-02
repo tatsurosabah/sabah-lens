@@ -1,11 +1,11 @@
 {
- "updated": "2027-01-02T06:56:59Z",
- "count": 351,
+ "updated": "2027-01-02T18:39:50Z",
+ "count": 350,
  "tags": {
   "入管・摘発": 231,
   "市民権": 44,
   "無国籍": 42,
-  "子ども": 25,
+  "子ども": 24,
   "難民": 24,
   "政策・政治": 20,
   "人権・NGO": 12,
@@ -20,17 +20,17 @@
   "Daily Express Malaysia": 29,
   "The Star": 21,
   "NST Online": 18,
-  "sabahnews.com.my": 15,
+  "sabahnews.com.my": 16,
   "Jesselton Times": 12,
   "Borneo Post": 11,
   "Berita Harian": 10,
   "Astro Awani": 9,
   "THE MALAYSIA PRESS": 7,
   "Sayang Sabah": 7,
-  "Bernama": 6,
   "Malay Mail": 6,
   "sabahnewstoday.net": 6,
   "MalaysiaGazette": 5,
+  "Bernama": 5,
   "Portal Berita RTM": 5,
   "The Sun Malaysia": 4,
   "Buletin TV3": 4,
@@ -45,7 +45,6 @@
   "Sabah Post": 3,
   "Sinar Harian": 2,
   "Warta Oriental": 2,
-  "BusinessMirror": 2,
   "Utusan Borneo": 2,
   "PressReader": 2,
   "The Vibes": 2,
@@ -56,6 +55,7 @@
   "The Edge Malaysia": 1,
   "DayakDaily": 1,
   "Head Topics": 1,
+  "BusinessMirror": 1,
   "Inquirer.net": 1,
   "Utusan Malaysia": 1,
   "UNHCR - The UN Refugee Agency": 1,
@@ -648,8 +648,9 @@
    "query": "Sabah stateless",
    "id": "9f305360d2a7",
    "tags": [
-    "無国籍",
-    "人権・NGO"
+    "人権・NGO",
+    "入管・摘発",
+    "無国籍"
    ],
    "title_ja": "スハカム氏、無国籍に関する超党派委員会に対するサバ州の提案を歓迎",
    "first_seen": "2026-09-01T11:56:13Z",
@@ -704,7 +705,7 @@
   {
    "title": "SUHAKAM sokong penubuhan Jawatankuasa Khas Pilihan tangani isu orang tanpa kewarganegaraan, dokumentasi di Sabah",
    "summary": "KUALA LUMPUR: Inisiatif penubuhan Jawatankuasa Pilihan Khas (JPK) dwipartisan di bawah Dewan Undangan Negeri (DUN) Sabah mengenai isu orang tanpa kewarganegaraan dan dokumentasi pengenalan diri, satu langkah konstruktif ke arah menangani isu berkenaan yang berlarutan di negeri itu.",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQcXdaOXJjMUM2NEk1YWc1eEN1bk1EYzJLNk1CWld3SGY3MjFpWnJwOVBPTGFWTVVFa0p4dnlpczlaZ2ZPVEM2czJxcTBDM2xOeGxkWjVQNUlmb052OU16SHFNYmlmcWgwOU5aVzhQNW9uNnFVdUVwV0VpZDlXd0FtNXo5VVNJYTVCWmFiWEdyeElMVUdwYUEtRThvdnVIdVU4aU5PbjhpNDgzUElzS3AxSmNrUExrc1F3N25sZktsWFRxRVJtSVHSAcsBQVVfeXFMTlVIN0lrbTg2NnUyVk1lRWt1WGItVDg4dkltNUVyWkFranoyRXBjUF90YWdNX0VNWVpYdE9mSmw5WW8wVTNkRF9kLVF1YTNqcGx0RDdLdmdKV0JzZEx6bndSTkMxbjhxSW9zWjhQRnlla1oyQkpaZzVtV1BqNTBZLWNpOWtmaXdFWGNyMmZrdlpJWHIwamZpZkdvYjd6YnJIVU9XemYxajJmMVB3VndQMmJ3dXlOQzB4WnRaQ2syLWxVTGh5MHQ1NnF4RWM?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPT1VqcVd3SndiR1JSMklLN3JaVkNEbFJIY2xmN2ZuLVNlM0lfMHVyXzJLV2g1RDZxSmJuSUhXcHVXQV9JMVdNTHFjVUVHXzV4N1l4MWZFV2Y0ZE82V05BSzR0SDkwQjZ6OFoyYzMzYVNQZkNPOEVhMS1fZVlpT2dEeVpRSDVjbUJnWVVZWVVCQ0VHdEhWUE1YX3FXOThDajdKTk5tSC10czh0dUxtcGdhOTdXRVA2UldiM0NtdXhmOW43UTlrR0FySGF6MU9WQUxhSlVMNnVwenTSAcsBQVVfeXFMTlVIN0lrbTg2NnUyVk1lRWt1WGItVDg4dkltNUVyWkFranoyRXBjUF90YWdNX0VNWVpYdE9mSmw5WW8wVTNkRF9kLVF1YTNqcGx0RDdLdmdKV0JzZEx6bndSTkMxbjhxSW9zWjhQRnlla1oyQkpaZzVtV1BqNTBZLWNpOWtmaXdFWGNyMmZrdlpJWHIwamZpZkdvYjd6YnJIVU9XemYxajJmMVB3VndQMmJ3dXlOQzB4WnRaQ2syLWxVTGh5MHQ1NnF4RWM?oc=5",
    "source": "Berita Harian",
    "date": "2026-12-11T08:00:00Z",
    "lang": "ms",
@@ -1424,18 +1425,19 @@
    "id": "e61f040b24b4",
    "tags": [],
    "title_ja": "パパールで高齢男性殺害の容疑で不法滞在の男が起訴",
-   "summary_ja": "",
    "first_seen": "2027-01-02T06:56:56Z",
-   "impact": 0,
-   "issues": [],
-   "figures": [],
    "url_real": "https://www.nst.com.my/news/regional/2026/11/1580554/undocumented-man-charged-murdering-elderly-man-papar",
    "image": "https://storage.googleapis.com/origin-awsassets.nst.com.my/images/socialmedia/798D9290F4CC76B775B94F655405756F_data.jpg",
    "site_name": "NST Online",
-   "body": "PAPAR: An undocumented man was charged in the magistrate's court with murdering a 75-year-old man in Ulu Bongawan, Sabah, earlier this month.\n\nTeddy S Jalao, 33, allegedly murdered Duin Kittchi at an unnumbered house in Kampung Gading, Ulu Bongawan, between 1pm and 5.40pm on Nov 7.\n\nHe was charged under Section 302 of the Penal Code, which carries the death penalty or jail of between 30 and 40 years and at least 12 strokes of the rotan if the death penalty is not imposed.\n\nNo plea was recorded after the charge was read out before magistrate Zuraini Ali Musa.\n\nThe court fixed Dec 21 for further mention. No bail was granted.\n\nDeputy Public Prosecutor Kareena Kaur Gill Karamjit Singh prosecuted, while the accused was unrepresented.",
-   "body_ja": "",
    "enriched": "ok",
-   "enriched_v": 3
+   "enriched_v": 3,
+   "body": "PAPAR: An undocumented man was charged in the magistrate's court with murdering a 75-year-old man in Ulu Bongawan, Sabah, earlier this month.\n\nTeddy S Jalao, 33, allegedly murdered Duin Kittchi at an unnumbered house in Kampung Gading, Ulu Bongawan, between 1pm and 5.40pm on Nov 7.\n\nHe was charged under Section 302 of the Penal Code, which carries the death penalty or jail of between 30 and 40 years and at least 12 strokes of the rotan if the death penalty is not imposed.\n\nNo plea was recorded after the charge was read out before magistrate Zuraini Ali Musa.\n\nThe court fixed Dec 21 for further mention. No bail was granted.\n\nDeputy Public Prosecutor Kareena Kaur Gill Karamjit Singh prosecuted, while the accused was unrepresented.",
+   "summary_ja": "パパル：今月初め、サバ州ウル・ボンガワンで75歳の男性を殺害した罪で、不法滞在の男が治安判事裁判所で起訴された。",
+   "impact": 0,
+   "issues": [],
+   "figures": [],
+   "body_ja": "パパル：今月初め、サバ州ウル・ボンガワンで75歳の男性を殺害した罪で、不法滞在の男が治安判事裁判所で起訴された。\n\nテディ・S・ジャラオ容疑者（33歳）は、11月7日午後1時から午後5時40分までの間、ウル・ボンガワンのカンポン・ガディンにある番号のない家でドゥイン・キッチを殺害したとされる。\n\n同氏は刑法第302条に基づき起訴され、同条では死刑、もしくは死刑が課されない場合は30年から40年の懲役と少なくとも12回の殴打が課せられる。\n\nズライニ・アリ・ムサ判事の前で起訴状が読み上げられた後、嘆願は記録されなかった。\n\n裁判所はさらに言及するよう12月21日に決定した。保釈は認められなかった。\n\n副検察官カリーナ・カウル・ギル・カラムジット・シンが起訴されたが、被告には代理人がいなかった。",
+   "summary_ja2": "パパル：今月初め、サバ州ウル・ボンガワンで75歳の男性を殺害した罪で、不法滞在の男が治安判事裁判所で起訴された。テディ・S・ジャラオ容疑者（33歳）は、11月7日午後1時から午後5時40分までの間、ウル・ボンガワンのカンポン・ガディンにある番号のない家でドゥイン・キッチを殺害したとされる。同氏は刑法第302条に基づき起訴され、同条では死刑、もしくは死刑が課されない場合は30年から40年の懲役と少なくとも12回の殴打が課せられる。"
   },
   {
    "title": "MP Sabah: Sediakan pelan tindakan isu tunggakan bil hospital pelarian",
@@ -2503,38 +2505,6 @@
    ]
   },
   {
-   "title": "Over 1,000 Filipinos, including 122 children, deported from Sabah as crackdown intensifies",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQTUczUDFzTHdkNlFVVGEwMkJZTkpMWWlSWWgxRmVFY3RIc0pGdlVQOFUzVGhfZHFMUG1FU05vTFJJNkxsaU9YV3M3a3FLR1NVOUZfV194Nm03d08zZzRlTWpCNV9TN3gtQnYtdXV6Z25YZEFkaWlpd2VaVjFESldDYkViMjBfS01yM2ZOR3J3eHBjWmhOUXhBeFVOWktQQzd6OTVBc0Rwa2ROd3pjQkljOUxRSEZ5aHBOdGVWQzJDZ09rTFpWVEZ5Tw?oc=5",
-   "source": "BusinessMirror",
-   "date": "2026-11-02T08:00:00Z",
-   "lang": "en",
-   "origin": "news",
-   "query": "Sabah immigration detention OR deportation",
-   "id": "2b5f244bb12e",
-   "tags": [
-    "入管・摘発",
-    "子ども"
-   ],
-   "title_ja": "弾圧激化で122人の子供を含む1,000人以上のフィリピン人がサバ州から強制送還",
-   "summary_ja": "",
-   "first_seen": "2027-01-02T06:56:56Z",
-   "impact": 0,
-   "issues": [
-    "摘発・収容・送還"
-   ],
-   "figures": [
-    {
-     "n": 122,
-     "kind": "送還",
-     "raw": "122 children"
-    }
-   ],
-   "url_real": "https://businessmirror.com.ph/2026/11/02/over-1000-filipinos-including-122-children-deported-from-sabah-as-crackdown-intensifies/?ki-cf-botcl=1",
-   "enriched": "blocked",
-   "enriched_v": 3
-  },
-  {
    "title": "800 deportees arrive in Zamboanga from Sabah",
    "summary": "",
    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPTlRqLUJwYUVQN0FJR1BRUU9VLVlHOHBPam05NEFQSHgzSzNfeG1YelQ5RVpBSkdaZHI5OVN6eEd6NXJvSElEUXB4dVpuWV9QOW5sSUxxZWpZNy1zRjNjNE5ueUM1ampwNHpuTXUxNG42emNxaEtwZ0ppV0RDeHA3TmYtWE9TYktiM3fSAY8BQVVfeXFMTVg4d1ZXRjBxaXJBM1ZjSUR2dmowUndudXBsai0tbEZ3bkgyMFJ4WXdRR2s0LXYyTnJTTUx5Z0NBNC0yMmNVMVdQTkFfd2ROemxINjhqUWFSZVk0UWoyTkhRcU5NblVmY2RqSDlPZlVuUmdId2VZWE0yMm1wU3RjNlR6cmpRM29XZE0wT3BTZ0k?oc=5",
@@ -3452,6 +3422,43 @@
      "raw": "5,915 PATI"
     }
    ]
+  },
+  {
+   "title": "5,915 PATI Dipindahkan Pulang ke Negara Asal Sepanjang 2026 – Imigresen Sabah",
+   "summary": "KOTA KINABALU: Seramai 5,915 pendatang asing tanpa izin (PATI) daripada pelbagai warganegara telah dipindahkan pulang ke negara asal masing-masing menerusi program pemindahan tahanan yang dilaksanakan Jabatan Imigresen Malaysia (JIM) Negeri Sabah sepanjang tahun ini. JIM Sabah memaklumkan, jumlah itu merangkumi 3,974 warga Filipina, Indonesia (1,629), Pakistan (132), China (132), Vietnam (25) dan ",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOR01QeHAxRl9VM2Uwa19HeDE0cmNmWVF6cWljNmJZVHd5NXBSNTUtMnBtckkydWdIYUFzYzZaS24wZDZRblQxZ3Z1TUlxdWFUUVNUN3o1TTVabDBUUnNSeTF6MUctMlZOZW5UNTZxdnRQaUZVV25VUC1CVW5JR1dFSkhvanl1V1dsYVIxeHkxYzBEOURKU3U2bzREak1SSkprd3c?oc=5",
+   "source": "sabahnews.com.my",
+   "date": "2026-10-13T07:00:00Z",
+   "lang": "ms",
+   "origin": "news",
+   "query": "Sabah PATI",
+   "id": "4b4b4b02c00b",
+   "tags": [
+    "入管・摘発"
+   ],
+   "title_ja": "2026年を通じて5,915人のPATIが本国に送還 – サバ州移民",
+   "summary_ja": "コタキナバル：サバ州マレーシア入国管理局（JIM）が今年を通じて実施した被拘禁者移送プログラムを通じて、さまざまな国籍の合計5,915人の不法滞在者（PATI）がそれぞれの出身国に移送された。ジム・サバ氏は、その数にはフィリピン、インドネシア（1,629人）、パキスタン（132人）、中国（132人）、ベトナム（25人）の国民3,974人が含まれていると発表した。",
+   "first_seen": "2027-01-02T18:39:45Z",
+   "impact": 0,
+   "issues": [
+    "摘発・収容・送還",
+    "労働・雇用"
+   ],
+   "figures": [
+    {
+     "n": 5915,
+     "kind": "送還",
+     "raw": "5,915 PATI"
+    }
+   ],
+   "enriched": "ok",
+   "enriched_v": 3,
+   "url_real": "https://sabahnews.com.my/5915-pati-dipindahkan-pulang-ke-negara-asal-sepanjang-2026-imigresen-sabah/",
+   "image": "https://sabahnews.com.my/wp-content/uploads/2026/10/847570717_28511661201859128_5363235019000796416_n.jpg",
+   "site_name": "Sabah News - Bebas Bersuara",
+   "body": "KOTA KINABALU: Seramai 5,915 pendatang asing tanpa izin (PATI) daripada pelbagai warganegara telah dipindahkan pulang ke negara asal masing-masing menerusi program pemindahan tahanan yang dilaksanakan Jabatan Imigresen Malaysia (JIM) Negeri Sabah sepanjang tahun ini.\n\nJIM Sabah memaklumkan, jumlah itu merangkumi 3,974 warga Filipina, Indonesia (1,629), Pakistan (132), China (132), Vietnam (25) dan 23 warga negara lain.\n\nTerbaharu, seramai 280 tahanan PATI warga Filipina dari Depot Imigresen Tawau dipindahkan melalui Kompleks Imigresen, Kastam, Kuarantin dan Keselamatan (ICQS) Lahad Datu ke Pelabuhan Bongao, Filipina menggunakan feri komersial.\n\nMenurut jabatan itu, semua kanak-kanak yang terlibat turut diiringi ibu bapa atau pengiring masing-masing sepanjang proses pemindahan.\n\nSementara itu, pada 10 Oktober lalu, empat lelaki dewasa warga China dari Depot Imigresen Tawau dipindahkan melalui penerbangan terus dari Lapangan Terbang Tawau ke Guangzhou, China.\n\nDalam tempoh sama, 11 wanita dewasa warga Filipina dari Depot Imigresen Papar turut dipindahkan melalui penerbangan dari Lapangan Terbang Antarabangsa Kota Kinabalu ke Manila, Filipina.\n\nJIM Sabah menjelaskan, semua tahanan terbabit telah selesai menjalani hukuman mengikut peruntukan undang-undang serta memiliki dokumen perjalanan sah bagi membolehkan proses pemindahan dilaksanakan.\n\nSehubungan itu, jabatan berkenaan mengingatkan orang ramai supaya tidak melindungi atau menggaji PATI, selain menyalurkan maklumat berkaitan kegiatan berkenaan melalui saluran aduan rasmi.\n\nAduan boleh dikemukakan menerusi Sistem Pengurusan Aduan Awam (SISPAA) di https://spab.gov.my atau Sistem Pertanyaan Online (SPO) di https://eapp.imi.gov.my.",
+   "body_ja": "コタキナバル：サバ州マレーシア入国管理局（JIM）が今年を通じて実施した被拘禁者移送プログラムを通じて、さまざまな国籍の合計5,915人の不法滞在者（PATI）がそれぞれの出身国に移送された。\n\nジム・サバ氏は、その数にはフィリピン人3,974人、インドネシア人（1,629人）、パキスタン人（132人）、中国人（132人）、ベトナム人（25人）、その他23の国籍が含まれていると発表した。\n\nごく最近では、合計280人のフィリピン人不法移民がタワウ入国管理所から商用フェリーを使用してラハダトゥ入国管理・税関・検疫・保安（ICQS）複合施設を経由してフィリピンのボンガオ港に移送された。\n\n同署によると、関与した児童は全員、移送の過程で両親または付き添いが同伴していた。\n\n一方、10月10日、タワウ入国管理所の中国人成人男性4名がタワウ空港から中国の広州への直行便で移送された。\n\n同時期に、パパール入国管理所の成人フィリピン人女性11人もコタキナバル国際空港からフィリピンのマニラへ飛行機で移送された。\n\nジム・サバ氏は、関係するすべての被拘禁者は法の規定に従って刑期を終えており、移送手続きを実行できる有効な渡航書類を持っていると説明した。\n\nしたがって、同省は、公式の苦情チャネルを通じてこの活動に関連する情報を伝達することに加えて、不法移民を保護したり雇用したりしないよう国民に注意を喚起している。\n\n苦情は、公的苦情管理システム (SISPAA) (https://spab.gov.my) またはオンライン照会システム (SPO) (https://eapp.imi.gov.my) を通じて提出できます。",
+   "summary_ja2": "コタキナバル：サバ州マレーシア入国管理局（JIM）が今年を通じて実施した被拘禁者移送プログラムを通じて、さまざまな国籍の合計5,915人の不法滞在者（PATI）がそれぞれの出身国に移送された。ごく最近では、合計280人のフィリピン人不法移民がタワウ入国管理所から商用フェリーを使用してラハダトゥ入国管理・税関・検疫・保安（ICQS）複合施設を経由してフィリピンのボンガオ港に移送された。"
   },
   {
    "title": "750 PATI Filipina diusir pulang",
@@ -5187,41 +5194,6 @@
    "figures": []
   },
   {
-   "title": "Sabah Immigration Repatriates 4,750 Illegal Immigrants So Far This Year",
-   "summary": "JIM Sabah, illegals, deport, Tawau, Nunukan, SPLP,",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5kMExDM3BxaXpsTnVhQ0J1cEpId25KbEhwQlh2N3pvWXRadkVHTERqSHlpcThQeUthTkpRTVp5Zkh6MmZQVUZMNUxIcEktMkRMRnpuVXBrZ1E0TTZOLV9KY0ZFZTA?oc=5",
-   "source": "Bernama",
-   "date": "2026-08-20T07:00:00Z",
-   "lang": "en",
-   "origin": "news",
-   "query": "Sabah immigration detention OR deportation",
-   "id": "1ae622bf5b3a",
-   "tags": [
-    "入管・摘発"
-   ],
-   "title_ja": "サバ州移民局、今年これまでに不法移民4,750人を送還",
-   "summary_ja": "",
-   "first_seen": "2027-01-02T06:56:56Z",
-   "impact": 0,
-   "issues": [
-    "摘発・収容・送還"
-   ],
-   "figures": [
-    {
-     "n": 4750,
-     "kind": "送還",
-     "raw": "4,750 Illegal Immigrant"
-    }
-   ],
-   "url_real": "https://www.bernama.com/en/general/news.php?id=2597145",
-   "image": "https://www.bernama.com/storage/photos/ce5554f28753da234265dc075320a89b6a8704db83e64",
-   "site_name": "BERNAMA",
-   "body": "The statement said all the Indonesian detainees, aged between three and 68, comprised 107 adult men, 26 adult women, four boys and seven girls, with the children accompanied by their parents or respective escorts.\n\nAll of them, from the Kota Kinabalu, Papar and Sandakan Immigration Detention Depots, were transferred after completing their sentences under the relevant legal provisions and obtaining valid Travel Documents in Lieu of Passport (SPLP).\n\n\"The Immigration Department of Malaysia urges all parties to be more vigilant about their surroundings in the community, refrain from colluding to protect or employ illegal immigrants and immediately report any activities involving illegal immigrants through official channels,\" it said.",
-   "body_ja": "",
-   "enriched": "ok",
-   "enriched_v": 3
-  },
-  {
    "title": "Malaysia, Filipina bincang percepat penghantaran pulang PATI di Sabah",
    "summary": "",
    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQV01UT2M0aWRiTi16ZGVZb1pGVGRqYWNTdE1HUWJ3dXNXVlh2bXJVYnJvM0d5ZVJDUDlrQjRNNS02U1pkNWZEcUJjZ0wzWnRiWVRpWnR1TXZoTlExVm9kbko3bEt0MUs3WHY2dDlDWmF0WTN4R182QmdSSHdxNHR4R1lmbHJhQ2FraGNKekJpOFJqbng2cDV1Ni1YWU9fc0NnS1BPcWcyaTc?oc=5",
@@ -6391,7 +6363,7 @@
    "title_ja": "サバ州入国管理局（JIM）は、過密な収容施設とサバ州のフィリピン国民の死亡に関するソーシャルメディアでのウイルスの主張に関して、正式に否定を発表した。報道は、出回っている画像がジム・サバからのものではないことを明らかにしている",
    "first_seen": "2026-08-30T21:24:05Z",
    "url_real": "https://www.facebook.com/MalaysiaGazette/videos/jim-sabah-nafi-depot-tahanan-sesak-warga-filipina-mati-mgflash-katanya-semua-tah/1569617291421160/",
-   "image": "https://scontent-iad3-2.xx.fbcdn.net/v/t15.5256-10/755867915_2236356793576228_7363731188607789367_n.jpg?_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=596eb7&_nc_ohc=L6aKYmKmPREQ7kNvwF16K77&_nc_oc=Adq2xdgplnDGY1Up0Zvo1D2rUK8mJ2smqHLF2B7M93TQ5o39DKVdeVOqtdu5xO2BSJQ&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&_nc_gid=eXZrWpCUF7NgLZivC8CtyA&_nc_ss=79389&oh=00_AQbZxgIHqDiRQBC9wsF6sl5yjiv-N_KpPaUeO4R5aszDnw&oe=6B3E822D",
+   "image": "https://scontent-dfw5-2.xx.fbcdn.net/v/t15.5256-10/755867915_2236356793576228_7363731188607789367_n.jpg?_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=596eb7&_nc_ohc=L6aKYmKmPREQ7kNvwGq_cua&_nc_oc=AdrtN7_qAHTi4MR-PGuF3Oha5NL-3G6MyTtXsoSXKnOSVbzfKZKxMt3fEbvFQZAIyOU&_nc_zt=23&_nc_ht=scontent-dfw5-2.xx&_nc_gid=hIAoNlveE8yw5cOczyStbw&_nc_ss=79389&oh=00_AQaNIdTTHBdv3_kD-9dROeBzVzvXx2HTB7MJ3EaAGBJy2Q&oe=6B3F2AED",
    "image_alt": "406K views · 4.2K reactions | JIM Sabah Nafi Depot Tahanan Sesak, Warga Filipina Mati  #MGFlash \n\nKatanya, semua tahanan warganegara Filipina yang ditempatkan di Depot Tahanan Imigresen Sabah berada dalam keadaan baik sementara menunggu proses penghantaran pulang ke negara asal. \n\n#malaysiagazette #depottahananimigeresen | Malaysia Gazette",
    "enriched": "nobody",
    "enriched_v": 3,
@@ -7908,7 +7880,7 @@
    "title_ja": "マレーシア国際人道支援機関（MHO）は政府に対し、サバ州の無国籍者専用の身分証明書を直ちに作成し、無国籍者が社会から疎外され続けることを防ぐよう要請した。",
    "first_seen": "2026-10-09T18:28:03Z",
    "url_real": "https://www.facebook.com/MalaysiaGazette/posts/pertubuhan-kemanusiaan-masyarakat-antarabangsa-malaysia-mho-menggesa-kerajaan-se/1512165217621511/",
-   "image": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.99422-6/728819957_27245781978365036_6367236425848268632_n.png?stp=dst-jpg_tt6&cstp=mx1200x1500&ctp=p600x600&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=cae128&_nc_ohc=v5Kr9H6DeuIQ7kNvwGTCIgZ&_nc_oc=AdpyARh1vMHLv2Ve6i4E-Vi6DDSOE1l-WMR5EglP2G_uTfJbDUNRVDnnUwkyWPMdeP4&_nc_zt=14&_nc_ht=scontent-iad6-1.xx&_nc_gid=XMYkP3O4GZa4zUC1cVMLVg&_nc_ss=79389&oh=00_AQYk1XyOcpiVDmH3bUNwN0LbjJc73JrIGm4UmggfRGGj4Q&oe=6B3E8B2F",
+   "image": "https://scontent-dfw5-3.xx.fbcdn.net/v/t39.99422-6/728819957_27245781978365036_6367236425848268632_n.png?stp=dst-jpg_tt6&cstp=mx1200x1500&ctp=p600x600&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=cae128&_nc_ohc=v5Kr9H6DeuIQ7kNvwGPPVSR&_nc_oc=AdqYGubnkZV7YVgAyiz98JA9bfbmIdFRU5tPXNZjn54u_hPVIMm_EFHxnUdcc7Lv1n8&_nc_zt=14&_nc_ht=scontent-dfw5-3.xx&_nc_gid=q_pCFxTir23iMWn0QBVCvg&_nc_ss=79389&oh=00_AQZgTxBfuMVdy3A8GAsC1q0uGcY6D_fOB2bBtGjiE202ng&oe=6B3EFBAF",
    "image_alt": "Malaysia Gazette",
    "enriched": "nobody",
    "enriched_v": 3,
@@ -9114,7 +9086,7 @@
    "url_real": "https://www.dailyexpress.com.my/news/282174/perlu-tindakan-segera-isu-tanpa-kewarganegaraan-cadangan-mykas/",
    "image": "https://www.dailyexpress.com.my/uploads/news2/2026/05/Jafery_Jomion_2.jpg",
    "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS2rAwDeJTJUuVPbIjgVI38xc4N0bMFk2jJRp4tPT6D1BavH5Y0o3isgygv4Gssr3dWzj_Yx8Oyf2ow0w",
-   "enriched": "blocked",
+   "enriched": "failed",
    "enriched_v": 3,
    "summary_ja2": "コタキナバル：外国人労働者雇用主協会（ペマバ）サバ州支部は、サバ州の無国籍者問題に対処するために直ちに行動を起こすよう政府に要請し、この提案を支持する。",
    "summary_ja": "コタキナバル：外国人労働者雇用主協会（ペマバ）サバ州支部は、サバ州の無国籍者問題に対処するために直ちに行動を起こすよう政府に要請し、この提案を支持する。",
@@ -9881,7 +9853,7 @@
   {
    "title": "MHO backs MyKAS card for stateless people to address documentation crisis",
    "summary": "KUALA LUMPUR: A humanitarian organisation has called on the Home Ministry to extend the MyKAS temporary resident identity card to stateless to address a long-running documentation crisis that poses risks to both the affected individuals and national security.",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQS1E1bGZlZmlwRmd0dmdXVHdVSnUyaVRRanljYXJJRkJ4dE1lcUQyREZEZkJSNTN6eXFnUHlxSE1FdTNQLWdybk9ROEFKOFBIYnF0dFZUc1Z6Z3Radlh5ODRtVkNobXFNWkM5Y1BhVkdrX3VsaGVvbFJPZlFyaEFFbDhiZVpXSzk1OWlzb2Q4aW1GUmF4S2RIelJZT3BldDNRZksxWFRrVV9BTXhrMHJWZ0J3dVVaRnJNZGRBaGJKeWd5WEdXR2xUUmlmd9IBvgFBVV95cUxQT2pXTm5PZlI1Z0FTaUZiRmVCaVUyLUNHUHFaS0tIclRaLWk4WXlMNkJWQkRjS01NZVEyblZETmFzUmE4RFozNnFaeUFtY05TeGZES0dZTDFLR2lJLVZEWHdtWFFjTlB4eGpYdkRsV0ZrS2xGNFdHQ25LOTJZMEJhRDhGdTZ1X1U1Rmdxa1BubmNwd1dLcHB0M0c3aXNUVUpJZzU4cGh6Vk43eW8tOXZEU2NDcmNoZHFabUFXMktn?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPV1ZZZnRRZzBzbGFyOWliLUxoZUZUb0JFOGhrcW45TFhHS094MENGUmd1aGFGRHA5UENMbjcwQlp2NUN4czdidzc0RFpFRzQ1SmhsSENHdUdYTVZ0TDdWNnl0NllfZjNTUUNOcVFyNkJfdnhoaG16aE1rNkhqQ3h5YUFEVkpxYVpGYWJRTjFwY2YxdDBlWVhCR290WXIyZTZpSmtCTGliMElRcVFyT2h5ZEhMeXJRU09N0gG-AUFVX3lxTFBPaldObk9mUjVnQVNpRmJGZUJpVTItQ0dQcVpLS0hyVFotaThZeUw2QlZCRGNLTU1lUTJuVkROYXNSYThEWjM2cVp5QW1jTlN4ZkRLR1lMMUtHaUktVkRYd21YUWNOUHh4alh2RGxXRmtLbEY0V0dDbks5MlkwQmFEOEZ1NnVfVTVGZ3FrUG5uY3B3V0twcHQzRzdpc1RVSklnNThwaHpWTjd5by05dkRTY0NyY2hkcVptQVcyS2c?oc=5",
    "source": "NST Online",
    "date": "2026-05-06T07:00:00Z",
    "lang": "en",
@@ -12983,5 +12955,5 @@
    ]
   }
  ],
- "enriched_at": "2027-01-02T07:00:18Z"
+ "enriched_at": "2027-01-02T18:42:50Z"
 }
