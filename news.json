@@ -1,11 +1,11 @@
 {
- "updated": "2027-01-01T20:17:49Z",
- "count": 348,
+ "updated": "2027-01-02T06:56:59Z",
+ "count": 351,
  "tags": {
-  "入管・摘発": 230,
+  "入管・摘発": 231,
   "市民権": 44,
   "無国籍": 42,
-  "子ども": 24,
+  "子ども": 25,
   "難民": 24,
   "政策・政治": 20,
   "人権・NGO": 12,
@@ -19,7 +19,7 @@
   "Sabah Media": 47,
   "Daily Express Malaysia": 29,
   "The Star": 21,
-  "NST Online": 17,
+  "NST Online": 18,
   "sabahnews.com.my": 15,
   "Jesselton Times": 12,
   "Borneo Post": 11,
@@ -27,10 +27,10 @@
   "Astro Awani": 9,
   "THE MALAYSIA PRESS": 7,
   "Sayang Sabah": 7,
+  "Bernama": 6,
   "Malay Mail": 6,
   "sabahnewstoday.net": 6,
   "MalaysiaGazette": 5,
-  "Bernama": 5,
   "Portal Berita RTM": 5,
   "The Sun Malaysia": 4,
   "Buletin TV3": 4,
@@ -45,6 +45,7 @@
   "Sabah Post": 3,
   "Sinar Harian": 2,
   "Warta Oriental": 2,
+  "BusinessMirror": 2,
   "Utusan Borneo": 2,
   "PressReader": 2,
   "The Vibes": 2,
@@ -55,7 +56,6 @@
   "The Edge Malaysia": 1,
   "DayakDaily": 1,
   "Head Topics": 1,
-  "BusinessMirror": 1,
   "Inquirer.net": 1,
   "Utusan Malaysia": 1,
   "UNHCR - The UN Refugee Agency": 1,
@@ -648,9 +648,8 @@
    "query": "Sabah stateless",
    "id": "9f305360d2a7",
    "tags": [
-    "人権・NGO",
-    "入管・摘発",
-    "無国籍"
+    "無国籍",
+    "人権・NGO"
    ],
    "title_ja": "スハカム氏、無国籍に関する超党派委員会に対するサバ州の提案を歓迎",
    "first_seen": "2026-09-01T11:56:13Z",
@@ -1412,6 +1411,31 @@
     "医療アクセス"
    ],
    "figures": []
+  },
+  {
+   "title": "Undocumented man charged with murdering elderly man in Papar",
+   "summary": "PAPAR: An undocumented man was charged in the magistrate's court with murdering a 75-year-old man in Ulu Bongawan, Sabah, earlier this month.",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaDNJbDRWeHVHWElJdW9vZTN1UWc3R2pGQnlIYXlFZlVzNGUzMTNleVhzM1dSeVhLdU1rMDVKYi01M1d4SFJMemJLMXVhREZ4TWVSSWdqZ0Q3LTRhdFZpbHlqUU9RaFpzYU1Kb29ibXI1TUpKbWVfd0NDVnJybGs4NDVjVDFQcFFxSGhUdkRLUGo2LW1ZZW84MERhUmdhUUctaEFvaU5uamLSAa4BQVVfeXFMUEdGTmpZd3JQZ01KRFA3bFVjclFnVkhFaGlQX2pLTkJtRUM2TERjV2kzeVpYYm5wU1dxNzA0dlZnclRfQXNLUFB3RHZqSlZmekpweHhFQXZhQ3ZwRUVkZlFoLS1sMzg5Y3ZfcHhGem5iUVUxTFpRSUZFQmFwM0ctMUhCaWx0WmhxWUtXMzBhSDJqb3AxNUFlLU0zZEdSMGFsN1ZoZUNISWdteC1qbmln?oc=5",
+   "source": "NST Online",
+   "date": "2026-11-18T08:00:00Z",
+   "lang": "en",
+   "origin": "news",
+   "query": "Sabah undocumented",
+   "id": "e61f040b24b4",
+   "tags": [],
+   "title_ja": "パパールで高齢男性殺害の容疑で不法滞在の男が起訴",
+   "summary_ja": "",
+   "first_seen": "2027-01-02T06:56:56Z",
+   "impact": 0,
+   "issues": [],
+   "figures": [],
+   "url_real": "https://www.nst.com.my/news/regional/2026/11/1580554/undocumented-man-charged-murdering-elderly-man-papar",
+   "image": "https://storage.googleapis.com/origin-awsassets.nst.com.my/images/socialmedia/798D9290F4CC76B775B94F655405756F_data.jpg",
+   "site_name": "NST Online",
+   "body": "PAPAR: An undocumented man was charged in the magistrate's court with murdering a 75-year-old man in Ulu Bongawan, Sabah, earlier this month.\n\nTeddy S Jalao, 33, allegedly murdered Duin Kittchi at an unnumbered house in Kampung Gading, Ulu Bongawan, between 1pm and 5.40pm on Nov 7.\n\nHe was charged under Section 302 of the Penal Code, which carries the death penalty or jail of between 30 and 40 years and at least 12 strokes of the rotan if the death penalty is not imposed.\n\nNo plea was recorded after the charge was read out before magistrate Zuraini Ali Musa.\n\nThe court fixed Dec 21 for further mention. No bail was granted.\n\nDeputy Public Prosecutor Kareena Kaur Gill Karamjit Singh prosecuted, while the accused was unrepresented.",
+   "body_ja": "",
+   "enriched": "ok",
+   "enriched_v": 3
   },
   {
    "title": "MP Sabah: Sediakan pelan tindakan isu tunggakan bil hospital pelarian",
@@ -2477,6 +2501,38 @@
      "raw": "122 children"
     }
    ]
+  },
+  {
+   "title": "Over 1,000 Filipinos, including 122 children, deported from Sabah as crackdown intensifies",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQTUczUDFzTHdkNlFVVGEwMkJZTkpMWWlSWWgxRmVFY3RIc0pGdlVQOFUzVGhfZHFMUG1FU05vTFJJNkxsaU9YV3M3a3FLR1NVOUZfV194Nm03d08zZzRlTWpCNV9TN3gtQnYtdXV6Z25YZEFkaWlpd2VaVjFESldDYkViMjBfS01yM2ZOR3J3eHBjWmhOUXhBeFVOWktQQzd6OTVBc0Rwa2ROd3pjQkljOUxRSEZ5aHBOdGVWQzJDZ09rTFpWVEZ5Tw?oc=5",
+   "source": "BusinessMirror",
+   "date": "2026-11-02T08:00:00Z",
+   "lang": "en",
+   "origin": "news",
+   "query": "Sabah immigration detention OR deportation",
+   "id": "2b5f244bb12e",
+   "tags": [
+    "入管・摘発",
+    "子ども"
+   ],
+   "title_ja": "弾圧激化で122人の子供を含む1,000人以上のフィリピン人がサバ州から強制送還",
+   "summary_ja": "",
+   "first_seen": "2027-01-02T06:56:56Z",
+   "impact": 0,
+   "issues": [
+    "摘発・収容・送還"
+   ],
+   "figures": [
+    {
+     "n": 122,
+     "kind": "送還",
+     "raw": "122 children"
+    }
+   ],
+   "url_real": "https://businessmirror.com.ph/2026/11/02/over-1000-filipinos-including-122-children-deported-from-sabah-as-crackdown-intensifies/?ki-cf-botcl=1",
+   "enriched": "blocked",
+   "enriched_v": 3
   },
   {
    "title": "800 deportees arrive in Zamboanga from Sabah",
@@ -5131,6 +5187,41 @@
    "figures": []
   },
   {
+   "title": "Sabah Immigration Repatriates 4,750 Illegal Immigrants So Far This Year",
+   "summary": "JIM Sabah, illegals, deport, Tawau, Nunukan, SPLP,",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5kMExDM3BxaXpsTnVhQ0J1cEpId25KbEhwQlh2N3pvWXRadkVHTERqSHlpcThQeUthTkpRTVp5Zkh6MmZQVUZMNUxIcEktMkRMRnpuVXBrZ1E0TTZOLV9KY0ZFZTA?oc=5",
+   "source": "Bernama",
+   "date": "2026-08-20T07:00:00Z",
+   "lang": "en",
+   "origin": "news",
+   "query": "Sabah immigration detention OR deportation",
+   "id": "1ae622bf5b3a",
+   "tags": [
+    "入管・摘発"
+   ],
+   "title_ja": "サバ州移民局、今年これまでに不法移民4,750人を送還",
+   "summary_ja": "",
+   "first_seen": "2027-01-02T06:56:56Z",
+   "impact": 0,
+   "issues": [
+    "摘発・収容・送還"
+   ],
+   "figures": [
+    {
+     "n": 4750,
+     "kind": "送還",
+     "raw": "4,750 Illegal Immigrant"
+    }
+   ],
+   "url_real": "https://www.bernama.com/en/general/news.php?id=2597145",
+   "image": "https://www.bernama.com/storage/photos/ce5554f28753da234265dc075320a89b6a8704db83e64",
+   "site_name": "BERNAMA",
+   "body": "The statement said all the Indonesian detainees, aged between three and 68, comprised 107 adult men, 26 adult women, four boys and seven girls, with the children accompanied by their parents or respective escorts.\n\nAll of them, from the Kota Kinabalu, Papar and Sandakan Immigration Detention Depots, were transferred after completing their sentences under the relevant legal provisions and obtaining valid Travel Documents in Lieu of Passport (SPLP).\n\n\"The Immigration Department of Malaysia urges all parties to be more vigilant about their surroundings in the community, refrain from colluding to protect or employ illegal immigrants and immediately report any activities involving illegal immigrants through official channels,\" it said.",
+   "body_ja": "",
+   "enriched": "ok",
+   "enriched_v": 3
+  },
+  {
    "title": "Malaysia, Filipina bincang percepat penghantaran pulang PATI di Sabah",
    "summary": "",
    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQV01UT2M0aWRiTi16ZGVZb1pGVGRqYWNTdE1HUWJ3dXNXVlh2bXJVYnJvM0d5ZVJDUDlrQjRNNS02U1pkNWZEcUJjZ0wzWnRiWVRpWnR1TXZoTlExVm9kbko3bEt0MUs3WHY2dDlDWmF0WTN4R182QmdSSHdxNHR4R1lmbHJhQ2FraGNKekJpOFJqbng2cDV1Ni1YWU9fc0NnS1BPcWcyaTc?oc=5",
@@ -6300,7 +6391,7 @@
    "title_ja": "サバ州入国管理局（JIM）は、過密な収容施設とサバ州のフィリピン国民の死亡に関するソーシャルメディアでのウイルスの主張に関して、正式に否定を発表した。報道は、出回っている画像がジム・サバからのものではないことを明らかにしている",
    "first_seen": "2026-08-30T21:24:05Z",
    "url_real": "https://www.facebook.com/MalaysiaGazette/videos/jim-sabah-nafi-depot-tahanan-sesak-warga-filipina-mati-mgflash-katanya-semua-tah/1569617291421160/",
-   "image": "https://scontent-iad3-2.xx.fbcdn.net/v/t15.5256-10/755867915_2236356793576228_7363731188607789367_n.jpg?_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=596eb7&_nc_ohc=nAF5Ce2dY60Q7kNvwHpWjAu&_nc_oc=AdorCVSO3lHF77dqf8qh4W6MUxCQhyoD8ehQs40hqRRQsr1RX2v5JmGYBbMF2Y8pYHI&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&_nc_gid=oXr4M72A2UezR-7WLqbQWQ&_nc_ss=79389&oh=00_AQb65kbV4hvxnCcAkPw8fMRmneJ_pq0PVlf-Vl5mfI-qvQ&oe=6B3DD96D",
+   "image": "https://scontent-iad3-2.xx.fbcdn.net/v/t15.5256-10/755867915_2236356793576228_7363731188607789367_n.jpg?_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=596eb7&_nc_ohc=L6aKYmKmPREQ7kNvwF16K77&_nc_oc=Adq2xdgplnDGY1Up0Zvo1D2rUK8mJ2smqHLF2B7M93TQ5o39DKVdeVOqtdu5xO2BSJQ&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&_nc_gid=eXZrWpCUF7NgLZivC8CtyA&_nc_ss=79389&oh=00_AQbZxgIHqDiRQBC9wsF6sl5yjiv-N_KpPaUeO4R5aszDnw&oe=6B3E822D",
    "image_alt": "406K views · 4.2K reactions | JIM Sabah Nafi Depot Tahanan Sesak, Warga Filipina Mati  #MGFlash \n\nKatanya, semua tahanan warganegara Filipina yang ditempatkan di Depot Tahanan Imigresen Sabah berada dalam keadaan baik sementara menunggu proses penghantaran pulang ke negara asal. \n\n#malaysiagazette #depottahananimigeresen | Malaysia Gazette",
    "enriched": "nobody",
    "enriched_v": 3,
@@ -7817,7 +7908,7 @@
    "title_ja": "マレーシア国際人道支援機関（MHO）は政府に対し、サバ州の無国籍者専用の身分証明書を直ちに作成し、無国籍者が社会から疎外され続けることを防ぐよう要請した。",
    "first_seen": "2026-10-09T18:28:03Z",
    "url_real": "https://www.facebook.com/MalaysiaGazette/posts/pertubuhan-kemanusiaan-masyarakat-antarabangsa-malaysia-mho-menggesa-kerajaan-se/1512165217621511/",
-   "image": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.99422-6/728819957_27245781978365036_6367236425848268632_n.png?stp=dst-jpg_tt6&cstp=mx1200x1500&ctp=p600x600&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=cae128&_nc_ohc=v5Kr9H6DeuIQ7kNvwHBep8p&_nc_oc=AdqOuvQ4ZnSvIYYSVUQYqnt8bCbidhTgb7k1twxj3GfwjKhWkUUupn-HgFUsz790SKI&_nc_zt=14&_nc_ht=scontent-iad6-1.xx&_nc_gid=8IusIf60Ar6mbtIVzBDEYw&_nc_ss=79389&oh=00_AQYhGXWVdPPvEuGOIWqwr-_J22p7xogZzFvTxa8_-PcBDg&oe=6B3DE26F",
+   "image": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.99422-6/728819957_27245781978365036_6367236425848268632_n.png?stp=dst-jpg_tt6&cstp=mx1200x1500&ctp=p600x600&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=cae128&_nc_ohc=v5Kr9H6DeuIQ7kNvwGTCIgZ&_nc_oc=AdpyARh1vMHLv2Ve6i4E-Vi6DDSOE1l-WMR5EglP2G_uTfJbDUNRVDnnUwkyWPMdeP4&_nc_zt=14&_nc_ht=scontent-iad6-1.xx&_nc_gid=XMYkP3O4GZa4zUC1cVMLVg&_nc_ss=79389&oh=00_AQYk1XyOcpiVDmH3bUNwN0LbjJc73JrIGm4UmggfRGGj4Q&oe=6B3E8B2F",
    "image_alt": "Malaysia Gazette",
    "enriched": "nobody",
    "enriched_v": 3,
@@ -12892,5 +12983,5 @@
    ]
   }
  ],
- "enriched_at": "2027-01-01T20:20:23Z"
+ "enriched_at": "2027-01-02T07:00:18Z"
 }
